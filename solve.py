@@ -9,7 +9,7 @@ SYSTEM = ("You are an expert at logic and aptitude puzzles. Solve the puzzle ste
           "concisely. Finish with a final line of the form 'ANSWER: <answer>'.")
 ANSWER_RE = re.compile(r"ANSWER[*_`]*\s*[:：]\s*(.+)", re.IGNORECASE); NESTED_RE = re.compile(r"[*_`#\s]*(?:final\s+)?ANSWER[*_`]*\s*[:：]\s*(.+)", re.IGNORECASE)
 def extract_answer(text):
-    m = ANSWER_RE.findall(text or ""); a = m[-1].strip().splitlines()[0].strip() if m else ""; n = NESTED_RE.match(a)
+    m = ANSWER_RE.findall(text or ""); a = (m[-1].strip().splitlines() or [""])[0].strip() if m else ""; n = NESTED_RE.match(a)
     while n: a = n.group(1).strip(); n = NESTED_RE.match(a)
     return a[:64]
 def key(a): return re.sub(r"[\s,₹*`\"'\-]+|\.$", "", a.lower()) if not re.fullmatch(r"\s*-\d.*", a) else "-" + re.sub(r"[\s,\-]+|\.$", "", a)
@@ -72,7 +72,7 @@ def main():
         return settled_vote(g, a.first, a.most)
     def run(todo, k, temp, seed):
         P = [dict(prompt_token_ids=ids[i]) for i in todo]; sp = SamplingParams(n=k, temperature=temp, top_p=0.95 if temp else 1.0, max_tokens=a.max_new, seed=seed, stop_token_ids=[tok.convert_tokens_to_ids("<|im_end|>")])
-        for i, o in zip(todo, llm.generate(P, sp, use_tqdm=False)): G[i] += [(extract_answer(c.text), len(c.token_ids), c.text) for c in o.outputs]
+        for i, o in zip(todo, llm.generate(P, sp, use_tqdm=False)): G[i] += [(extract_answer(t), len(c.token_ids), t) for c in o.outputs for t in [c.text.rstrip()]]   # a trailing "ANSWER: " with nothing after it would crash the kit's parser
     allr = list(range(len(rows))); t = time.time(); run(allr, 1, 0.0, 0); per = (time.time() - t) / max(1, len(rows)); write(); print(f"greedy done in {time.time()-t:.0f}s", flush=True); r = 1
     plan = [a.first - 1] + [2] * ((a.most - a.first + 1) // 2)
     for k in plan:
