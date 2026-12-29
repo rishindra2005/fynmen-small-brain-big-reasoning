@@ -32,3 +32,8 @@
 - 20:40 IST: last checks, no training: midpoint of F and t2 (up to 5 votes), F100 with up to 9 votes.
 - 20:52 IST: midpoint of F and t2: 0.772 (diff to F100 -0.016 [-0.037, +0.004]). Rejected.
 - 21:07 IST: F100 with up to 9 votes: 0.781 (1,180 tokens/puzzle) vs 0.789 with up to 5 (827). Replay within that run: 5 votes 0.782, 7 votes 0.787. No gain beyond 5, so the default is 5. FINAL: F100, first 3, most 5.
+- 21:27 IST: wrote 10 puzzle types that are in no training file (build_novel.py). Up to 5 votes: original model 0.700, F100 0.463, F at 0.85 0.460, F at 0.70 0.478. Training made the model worse on unfamiliar types.
+- 21:40 IST: found and fixed a crash in solve.py when the model ends with an empty ANSWER line.
+- 21:56 IST: other prompts on F100, one answer each, new types: current 0.388, careful 0.463, appended 0.393, plain 0.430, no system prompt 0.528 (known types slightly lower). Not used; superseded by the next step.
+- 22:16 IST: replay: if F's first three answers agree keep them, else use the original model. Built as solve.py with the adapter unmerged in vLLM (solve_duo.py).
+- 22:44 IST: FINAL. Adapter on, original model when its three answers disagree, 960 puzzles: known 0.783, harder 0.692, never trained on 0.657, combined 0.704 vs 0.620 for F100 with up to 5 votes (+0.084 [+0.058, +0.111]). 1,652 tokens per puzzle, 1,423 s on an RTX 4070 Laptop.

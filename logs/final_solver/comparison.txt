@@ -1,0 +1,32 @@
+F100, up to 5 votes            seen 0.787 harder 0.721 new 0.463 combined 0.620  change +0.000 [+0.000,+0.000]
+combined (solve_duo)           seen 0.783 harder 0.692 new 0.657 combined 0.704  change +0.084 [+0.058,+0.111]
+pool all answers if split      seen 0.800 harder 0.700 new 0.657 combined 0.711  change +0.091 [+0.065,+0.116]
+original only if it agrees 2+  seen 0.796 harder 0.692 new 0.617 combined 0.689  change +0.070 [+0.043,+0.096]
+tuned only, 3 votes            seen 0.787 harder 0.683 new 0.412 combined 0.583  change -0.037 [-0.062,-0.015]
+x_lift          40  40  40  40  40 / 40
+x_queue         28  33  32  32  23 / 40
+x_bulbs          8  13  14  12   6 / 40
+x_painted       18  20  20  15  12 / 40
+x_coins         22  27  25  22  19 / 40
+x_think         17  38  38  38  18 / 40
+x_circle_out     6  11  11   8   4 / 40
+x_socks         26  31  35  32  25 / 40
+x_skyline        8  24  23  23   6 / 40
+x_stack         12  26  25  25  12 / 40
+arith           26  26  26  26  26 / 30
+blood           26  24  26  25  25 / 30
+calendar        19  21  21  20  20 / 30
+coding          16  16  17  17  15 / 30
+direction       30  29  30  30  30 / 30
+scheduling      23  24  24  24  24 / 30
+seating         24  22  22  23  23 / 30
+series          25  26  26  26  26 / 30
+h_arith         27  29  29  29  27 / 30
+h_blood         29  28  28  28  28 / 30
+h_calendar      17  16  17  18  18 / 30
+h_coding        10  10  10  10  10 / 30
+h_direction     29  28  28  28  29 / 30
+h_scheduling    19  17  17  17  17 / 30
+h_seating       20  15  15  14  14 / 30
+h_series        22  23  24  22  21 / 30
+{'n_params': 1915463488, 'n_answered': 960, 'asked_original': 530, 'mean_generated_tokens': 1651.525, 'wall_seconds': 1423.3}

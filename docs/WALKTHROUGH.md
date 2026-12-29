@@ -25,9 +25,12 @@ Open the notebook `notebook/fynmen_walkthrough.ipynb` (also on Kaggle as *fynmen
 
 ## 3. How one answer is made
 1. `solve.py` puts the puzzle in a fixed prompt. The text is never parsed.
-2. The model writes three solutions: the first greedy, two sampled at temperature 0.6.
-3. If all three agree, that is the answer. If not, it writes more, up to five, and the majority wins. Ties go to the earliest sample.
-4. The answer is whatever follows the last `ANSWER:` the model wrote.
+2. With our adapter **on**, the model writes three solutions: one greedy, two sampled at temperature 0.6.
+3. If all three agree, that is the answer. On familiar puzzles, unanimous answers were right more than nine times in ten.
+4. If they disagree, the adapter is switched **off** and the original model writes three solutions. The majority wins; ties go to the greedy one.
+5. An answer is whatever follows the last `ANSWER:` the model wrote.
+
+Why: our training made the model much better on familiar puzzle types and worse on types it had never seen. Disagreement is the sign that a puzzle is unfamiliar.
 
 ## 4. The training data
 `data/stage1/train.jsonl` has the exact 26,921 rows of the submitted run. To rebuild data from scratch, put the organisers' starter kit in `../starter_kit/small_brain_big_reasoning_starter_kit/` and run:
@@ -42,12 +45,13 @@ Open the notebook `notebook/fynmen_walkthrough.ipynb` (also on Kaggle as *fynmen
 
 `datagen/gen.py` and `gen2.py` are our puzzle generators; `python datagen/check.py gen 200 -q` tests them. They were improved after the submitted run, so a rebuild differs slightly from the included file. Use the included file to reproduce the weights.
 
-## 5. Train and merge
+## 5. Train and assemble
 On Kaggle T4 x2, about 3.4 hours. Download `Qwen/Qwen3.5-2B` to `$BASE_DIR` first.
 ```
 pip install -r requirements-train.txt
 torchrun --nproc_per_node 2 train_submitted.py --model $BASE_DIR --train data/stage1/train.jsonl --val data/stage1/val.jsonl --epochs 1 --lr 2e-4 --rank 32 --step-seqs 24 --val-every 250 --save-every 400 --time-limit 7 --jepa 0.5 --out run1
-python merge.py --base $BASE_DIR --adapter run1/adapter --out weights/base
+python merge.py --base $BASE_DIR --out weights/base     # original model, text part
+cp -r run1/adapter weights/adapter
 ```
 Loss, learning rate and hardware are written to `run1/logs/`; ours are in `logs/stage1_f_joint/`. A rerun on other hardware gives similar, not bit-identical, weights.
 
@@ -56,15 +60,14 @@ These need the starter kit next to the repo, because they use the organisers' sc
 ```
 python score.py out/ --data data/eval/eval.jsonl                 # score per split and puzzle type
 python stats.py out_a/ out_b/ --data data/eval/eval.jsonl        # is the difference real?
-python votes.py out/ --data data/eval/eval.jsonl                 # what fewer votes would have scored
-python probe.py weights/base out/failures.jsonl probe_out         # where in a wrong solution the model was unsure (after score.py)
+python probe.py MERGED_MODEL out/failures.jsonl probe_out        # where in a wrong solution the model was unsure (after score.py)
 ```
 `out/` must come from solving that same evaluation file.
 
 ## If something goes wrong
 | Problem | Fix |
 |---|---|
-| `CUDA out of memory` | close other GPU programs, or add `--max-seqs 96 --mem 0.82` |
+| `CUDA out of memory` | close other GPU programs, or add `--max-seqs 64 --mem 0.82` |
 | T4 or another GPU without bf16 | add `--dtype float16` |
 | `Permission denied: 'nvcc'` | `PATH` contains a folder you cannot read; put your CUDA `bin` folder first in `PATH` |
 | `ninja` not found | `export PATH="$PWD/.venv/bin:$PATH"` |

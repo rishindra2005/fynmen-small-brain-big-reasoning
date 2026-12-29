@@ -54,10 +54,6 @@ class C(S):
         l=VGroup(T("COMPRESS",42,BL,BOLD),T("whatever repeats the puzzle",26,GY),T("“By clue 7, Kabir's exam is on Thursday”",22),M("c7: Kabir = Thu",30,BL)).arrange(DOWN,buff=.4)
         r=VGroup(T("SPELL OUT",42,GR,BOLD),T("whatever computes",26,GY),M("G->Q",24),M("G7->Q17: 17-7=10",30,GR)).arrange(DOWN,buff=.4); VGroup(l,r).arrange(RIGHT,buff=1)
         self.beat("c4",(.35,FadeIn(l,shift=RIGHT*.2),.6),(.7,FadeIn(r,shift=LEFT*.2),.6),pad=.9); self.clear_all()
-        p=[.95,.92,.97,.9,.43,.94,.9]; w=["so","Ravi","is","the","brother","of","Asha"]
-        bars=VGroup(*[Rectangle(width=.9,height=3*v,stroke_width=0,fill_color=RD if v<.5 else BL,fill_opacity=.9) for v in p]).arrange(RIGHT,buff=.6,aligned_edge=DOWN).shift(UP*.3)
-        lab=VGroup(*[T(s,24).next_to(b,DOWN,buff=.2) for s,b in zip(w,bars)]); pc=T("43%",30,RD,BOLD).next_to(bars[4],UP,buff=.15); al=T("“brother” or “sister”?",34,YE,BOLD).to_edge(DOWN,buff=.6); note=T("illustration: how sure the model was of each word",22,GY).to_edge(UP,buff=.5)
-        self.beat("c5",(.08,AnimationGroup(FadeIn(note),LaggedStart(*[AnimationGroup(GrowFromEdge(b,DOWN),FadeIn(t)) for b,t in zip(bars,lab)],lag_ratio=.12)),1.8),(.62,FadeIn(pc),.4),(.75,FadeIn(al),.5),(.9,Indicate(bars[4],color=RD),.8),pad=.5); self.clear_all()
 class D(S):
     def bar(self,v,c,l,h=4):
         r=Rectangle(width=1.3,height=h*v,stroke_width=0,fill_color=c,fill_opacity=.9); return VGroup(r,T(f"{v:.2f}",34,c,BOLD).next_to(r,UP,buff=.12),T(l,24,GY).next_to(r,DOWN,buff=.18))
@@ -95,13 +91,16 @@ class E(S):
 class G(S):
     def construct(self):
         def vote(xs,win): return VGroup(*[(lambda m:VGroup(card(m,GR if x==win else RD,.2),m))(M(x,30)) for x in xs]).arrange(RIGHT,buff=.35)
-        a=vote(["Tue"]*3,"Tue").move_to(UP*2.6+LEFT*2.3); at=T("agree: stop",28,GR,BOLD).next_to(a,RIGHT,buff=.6)
-        b=vote(["Grace","Varun","Grace","Grace","Omkar"],"Grace").move_to(UP*1.2+LEFT*1.4); bt=T("majority: Grace",28,GR,BOLD).next_to(b,RIGHT,buff=.4)
-        s=T("0.74  →  0.79",54,GR,BOLD).shift(DOWN*.35)
-        cmd=VGroup(M("$ python solve.py --input test_inputs.jsonl --output-dir out/ --weights-dir weights/",17,TL),M("$ python validate.py predictions.csv test_inputs.jsonl generations.jsonl",17,TL),M("rows=1240 expected=1240",17,GY),M("VALID",22,GR)).arrange(DOWN,buff=.17,aligned_edge=LEFT).shift(DOWN*2.4)
-        self.beat("g1",(.08,LaggedStart(*[FadeIn(x) for x in a],lag_ratio=.3),.9),(.2,FadeIn(at),.3),(.33,FadeIn(b[:3]),.4),(.42,LaggedStart(*[FadeIn(x) for x in b[3:]],lag_ratio=.5),.6),(.5,FadeIn(bt),.3),(.62,FadeIn(s),.5),(.82,AnimationGroup(FadeIn(card(cmd,GY,.25)),LaggedStart(*[FadeIn(c) for c in cmd],lag_ratio=.4)),1.5),pad=.8); self.clear_all()
-        h=T("Brand-new puzzle types",38,WHITE,BOLD).to_edge(UP,buff=.6); X=VGroup(*[VGroup(Rectangle(width=8*v,height=.8,stroke_width=0,fill_color=c,fill_opacity=.9),T(l,28,c,BOLD)).arrange(RIGHT,buff=.3) for v,l,c in ((.591,"0.59  original",GY),(.595,"0.60  ours (earlier version)",BL))]).arrange(DOWN,buff=.5,aligned_edge=LEFT)
-        z=T("still the hard part",36,YE,BOLD).shift(DOWN*2.4)
-        self.beat("h1",(.1,FadeIn(h),.4),(.3,LaggedStart(*[GrowFromEdge(x,LEFT) for x in X],lag_ratio=.4),1.2),(.8,FadeIn(z),.5)); self.clear_all()
+        def hb(v,c,l): r=Rectangle(width=8*v,height=.85,stroke_width=0,fill_color=c,fill_opacity=.9); return VGroup(r,T(f"{v*100:.0f}%",36,c,BOLD),T(l,26,GY)).arrange(RIGHT,buff=.3)
+        h=T("Reasoning, or remembering?",42,WHITE,BOLD).to_edge(UP,buff=.6); sub=T("10 puzzle types it had never seen",28,GY).next_to(h,DOWN,buff=.25)
+        X=VGroup(hb(.70,GY,"original"),hb(.46,RD,"ours")).arrange(DOWN,buff=.5,aligned_edge=LEFT).shift(DOWN*.4); z=T("training made it narrower",36,YE,BOLD).shift(DOWN*2.7)
+        self.beat("h1",(.05,FadeIn(h),.5),(.42,FadeIn(sub),.4),(.62,FadeIn(X[0],shift=RIGHT*.2),.5),(.76,FadeIn(X[1],shift=RIGHT*.2),.5),(.87,FadeIn(z),.5),pad=.5); self.clear_all()
+        a=vote(["Tue"]*3,"Tue").move_to(UP*1.8+LEFT*2.4); at=T("agree: right 9 times in 10",30,GR,BOLD).next_to(a,RIGHT,buff=.6); b=vote(["Grace","Varun","Omkar"],"").move_to(DOWN*.4+LEFT*2.4); bt=T("disagree: somewhere new?",30,RD,BOLD).next_to(b,RIGHT,buff=.6); VGroup(a,at,b,bt).move_to(ORIGIN)
+        self.beat("g1",(.15,LaggedStart(*[FadeIn(x) for x in a],lag_ratio=.4),1.1),(.45,FadeIn(at),.5),(.72,LaggedStart(*[FadeIn(x) for x in b],lag_ratio=.3),.8),(.85,FadeIn(bt),.5),pad=.4); self.clear_all()
+        base=(lambda m:VGroup(card(m,BL,.45),m))(T("original model",34,BL,BOLD)).shift(LEFT*3.4+UP*1.6); add=(lambda m:VGroup(card(m,YE,.25),m))(T("+ our add-on",28,YE,BOLD)).next_to(base,DOWN,buff=.12); sz=T("1.88B + 0.03B parameters",22,GY).next_to(add,DOWN,buff=.25)
+        q1=T("3 answers agree  →  keep",30,GR,BOLD); q2=T("disagree  →  add-on off, ask the original",30,BL,BOLD); VGroup(q1,q2).arrange(DOWN,buff=.45,aligned_edge=LEFT).move_to(RIGHT*2.9+UP*1.3)
+        r=T("new puzzles   46%  →  66%",48,GR,BOLD).shift(DOWN*1.1)
+        cmd=VGroup(M("$ python solve.py --input test_inputs.jsonl --output-dir out/ --weights-dir weights/",17,TL),M("$ python validate.py predictions.csv test_inputs.jsonl generations.jsonl",17,TL),M("VALID",20,GR)).arrange(DOWN,buff=.15,aligned_edge=LEFT).shift(DOWN*2.8)
+        self.beat("h3",(.02,AnimationGroup(FadeIn(base),FadeIn(add),FadeIn(sz)),.5),(.2,add.animate.set_opacity(.15),.5),(.3,AnimationGroup(add.animate.set_opacity(1),FadeIn(q1)),.5),(.45,FadeIn(q2),.5),(.66,FadeIn(r),.5),(.86,AnimationGroup(FadeIn(card(cmd,GY,.22)),FadeIn(cmd)),.6),pad=1.2); self.clear_all()
         e1=T("A small brain doesn't need to think longer.",42,GY); e2=T("It needs to write down the right steps.",46,YE,BOLD); VGroup(e1,e2).arrange(DOWN,buff=.5).shift(UP*.4); c=VGroup(T("Risheendra MN",34,WHITE,BOLD),T("Team fynmen  ·  Small Brain, Big Reasoning",26,GY)).arrange(DOWN,buff=.2).to_edge(DOWN,buff=.7)
         self.beat("h2",(.22,FadeIn(e1),.6),(.6,Write(e2),1),(.88,FadeIn(c),.4),pad=1.5)

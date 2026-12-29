@@ -3,12 +3,12 @@ import json
 C=[]; md=lambda s:C.append(dict(cell_type="markdown",metadata={},source=s.strip("\n"))); py=lambda s:C.append(dict(cell_type="code",metadata={},source=s.strip("\n"),outputs=[],execution_count=None))
 md("""
 # Small brain, big reasoning
-**Risheendra MN, team fynmen.** A 1.88-billion-parameter model that solves logic and aptitude puzzles by writing short, explicit steps. No calculator, no code, no search: only its own words.
+**Risheendra MN, team fynmen.** Qwen3.5-2B with a small add-on (1.92 billion parameters in total) that solves logic and aptitude puzzles by writing short, explicit steps. No calculator, no code, no search: only its own words.
 
 This notebook
 1. sets up the model,
 2. solves a set of puzzles it was not trained on,
-3. shows how it reasons, and how voting settles doubtful answers,
+3. shows how it reasons, and what it does when it is unsure,
 4. shows how it was trained.
 
 **To run it:** GPU **T4 x2**, internet **on**, then *Run All*.
@@ -31,20 +31,23 @@ print("environment ready")
 py("""
 # find the attached datasets, wherever Kaggle mounts them
 CODE = os.path.dirname(glob.glob("/kaggle/input/**/solve.py", recursive=True)[0])
-WEIGHTS = os.path.dirname(glob.glob("/kaggle/input/**/model.safetensors", recursive=True)[0])
-os.makedirs("/tmp/weights", exist_ok=True)
-if not os.path.exists("/tmp/weights/base"): os.symlink(WEIGHTS, "/tmp/weights/base")
+WEIGHTS = os.path.dirname(glob.glob("/kaggle/input/**/adapter_model.safetensors", recursive=True)[0])
+# the solver expects weights/base (original model) and weights/adapter (our training)
+for f in os.listdir(WEIGHTS):
+    d = "/tmp/weights/" + ("adapter" if f.startswith("adapter") else "base"); os.makedirs(d, exist_ok=True)
+    if not os.path.exists(f"{d}/{f}"): os.symlink(f"{WEIGHTS}/{f}", f"{d}/{f}")
 rows = lambda p: [json.loads(l) for l in open(p)]
 print("code:", CODE); print("weights:", WEIGHTS)
 """)
-md("## 2. Solve some puzzles\n48 puzzles, two from each of 24 types, taken from our own test set. The solver sees only the question. Each puzzle gets three answers; if they disagree, up to five.")
+md("## 2. Solve some puzzles\n48 puzzles, two from each of 24 types, taken from our own test set. The solver sees only the question. Our add-on answers each puzzle three times. If the answers disagree, it is switched off and the original model answers instead.")
 py("""
 env = "CUDA_VISIBLE_DEVICES=0 PATH=/tmp/env/bin:$PATH"
-sh(f"{env} python {CODE}/solve.py --input {CODE}/examples/puzzles.jsonl --output-dir /kaggle/working/out --weights-dir /tmp/weights --dtype float16 --max-seqs 128")
+sh(f"{env} python {CODE}/solve.py --input {CODE}/examples/puzzles.jsonl --output-dir /kaggle/working/out --weights-dir /tmp/weights --dtype float16")
 
 info = json.load(open("/kaggle/working/out/run_info.json"))
-assert info["weight_sha256"]["base/model.safetensors"] == "5e6885da519d3bf6b6b706b5fb70811f0ff8f831fb24ae7146ee0c3f20ad3cee"
-print(f"{info['n_params']:,} parameters, weights hash matches")
+assert info["weight_sha256"]["base/model.safetensors"] == "c1a5c3ae408fb25123e3ed98a2da14922600009b392a63a9e83457d9c0971521"
+assert info["weight_sha256"]["adapter/adapter_model.safetensors"] == "30d513c39ab885bdeb48fddda565b16fc4793c58cb595a7b77e3b0f64a5d3a50"
+print(f"{info['n_params']:,} parameters, weights hashes match")
 print(f"{info['n_answered']} of {info['n_puzzles']} answered, {info['mean_generated_tokens']:.0f} tokens per puzzle, {info['wall_seconds']:.0f} s including loading")
 """)
 md("### How did it do?")
@@ -56,7 +59,7 @@ P = dict(csv.reader(open("/kaggle/working/out/predictions.csv")))
 G = collections.defaultdict(list)
 for g in rows("/kaggle/working/out/generations.jsonl"): G[g["id"]].append(g)
 
-T = pd.DataFrame([dict(id=i, type=a["family"], split=a["split"], model=P[i], answer=a["answer"], correct=norm(P[i]) == norm(a["answer"]), samples=len(G[i])) for i, a in A.items()])
+T = pd.DataFrame([dict(id=i, type=a["family"], split=a["split"], model=P[i], answer=a["answer"], correct=norm(P[i]) == norm(a["answer"]), answered_by="original" if any(g["model"] == "original" for g in G[i]) else "tuned") for i, a in A.items()])
 print(f"{T.correct.sum()} of {len(T)} correct")
 T.drop(columns="id")
 """)
@@ -69,18 +72,18 @@ def show(i, k=0):
 
 seen = set()
 for r in T[T.correct].itertuples():
-    if r.type in ("coding", "h_direction", "blood", "u_ages") and r.type not in seen: seen.add(r.type); show(r.id)
+    if r.answered_by == "tuned" and r.type in ("coding", "h_direction", "blood", "u_ages") and r.type not in seen: seen.add(r.type); show(r.id)
 """)
-md("### When it is unsure, it votes\nIf the first three answers disagree, more are written and the majority wins. Below: puzzles where the samples disagreed, right or wrong.")
+md("### When it is unsure, it asks the original model\nTraining made the model better at familiar puzzles and worse at new ones. Three different answers are the sign of a new one. Then the add-on is switched off.")
 py("""
 def answer(t): return t.rsplit("ANSWER:", 1)[-1].strip() if "ANSWER:" in t else "(none)"
-V = pd.DataFrame([dict(type=r.type, samples=" | ".join(answer(g["text"]) for g in G[r.id]), final=r.model, answer=r.answer, correct=r.correct) for r in T.itertuples() if r.samples > 3])
+V = pd.DataFrame([dict(type=r.type, tuned=" | ".join(answer(g["text"]) for g in G[r.id] if g["model"] == "tuned"), original=" | ".join(answer(g["text"]) for g in G[r.id] if g["model"] == "original"), final=r.model, answer=r.answer, correct=r.correct) for r in T.itertuples() if r.answered_by == "original"], columns=["type", "tuned", "original", "final", "answer", "correct"])
 pd.set_option("display.max_colwidth", 120); V
 """)
 md("### A mistake, in full\nMost wrong solutions break at one step and then follow it faithfully.")
 py("""
 wrong = T[~T.correct]
-show(wrong.iloc[0].id) if len(wrong) else print("no mistakes this time")
+show(wrong.iloc[0].id, k=len(G[wrong.iloc[0].id]) - 3) if len(wrong) else print("no mistakes this time")
 """)
 md("""
 ## 4. How it was trained
@@ -101,22 +104,23 @@ py("""
 with open(f"{CODE}/data/stage1/train.jsonl") as f: ex = next(r for r in map(json.loads, f) if r["family"] == "h_coding")
 display(Markdown(ex["question"])); print(ex["solution"])
 """)
-md("## 5. Measured results\nScore on our own 1,240 puzzles, with the competition's formula (seen^0.3 x harder^0.3 x unseen^0.4), up to five votes unless marked.")
+md("## 5. Measured results\n880 puzzles: 240 known, 240 harder, and 400 of 10 types that appear in no training file.")
 py("""
-R = [("Submitted model", "f100-eval2"), ("Nine votes instead of five", "f100-most9-eval2"), ("Last four layers trained further", "last4layers-eval2"),
-     ("Half of the targeted update", "midpoint-eval2"), ("Trained further on weak types", "targeted-eval2")]
-S = pd.DataFrame([(n, json.load(open(f"{CODE}/logs/experiments/{f}.json"))["vote"]["objective"]) for n, f in R] + [("Original Qwen, one answer", json.load(open(f"{CODE}/logs/experiments/b-base-eval2.json"))["greedy"]["objective"])], columns=["model", "score"])[::-1]
-fig, ax = plt.subplots(figsize=(8, 3.4), facecolor="white")
-b = ax.barh(S.model, S.score, height=.55, color=["#257de0" if m == "Submitted model" else "#b9c0c9" for m in S.model])
-ax.bar_label(b, fmt="%.3f", padding=5, color="#191919"); ax.set_xlim(0, 1); ax.set_xticks([]); ax.spines[["top", "right", "bottom"]].set_visible(False); ax.tick_params(left=False, colors="#191919"); plt.show()
+S = pd.DataFrame(dict(split=["Known types", "Harder", "Never trained on"], tuned=[0.787, 0.721, 0.463], both=[0.783, 0.692, 0.657]))
+fig, ax = plt.subplots(figsize=(8, 3.6), facecolor="white"); w = .36
+for k, (c, col, lab) in enumerate((("tuned", "#257de0", "our training only"), ("both", "#f47230", "submitted: original model steps in when unsure"))):
+    b = ax.bar([i + (k - .5) * (w + .02) for i in range(3)], S[c], w, color=col, label=lab); ax.bar_label(b, fmt="%.2f", padding=3, color="#191919")
+ax.set_xticks(range(3), S.split); ax.set_ylim(0, 1.05); ax.set_yticks([]); ax.spines[["top", "right", "left"]].set_visible(False); ax.tick_params(bottom=False, colors="#191919")
+ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(.5, -.1), ncol=2); plt.show()
 """)
+md("Combined with the competition's formula: **0.620** for our training alone, **0.704** for the submitted version. On the never-trained types, the original model alone scores 0.700.")
 md("""
 **What we learned**
 * **Short is not enough.** When one written step hides three operations, a small model guesses. Compress what repeats the puzzle; spell out what computes.
 * **Lower loss is not better reasoning.** Two of the rejected models had lower validation loss than the one we submitted.
-* **New puzzle types are still hard.** An earlier version, tested on types it had never trained on, only matched the original model when each gave one answer (0.595 against 0.591).
+* **Training can teach recognition instead of reasoning.** On types it had never seen, our trained model scored 0.46 and the original 0.70. So we let the original decide whenever ours disagrees with itself.
 
-These are our own test sets, and the submitted model was trained on all of their puzzle types (not on these puzzles). On a second set of 480 puzzles it scored 0.763. Differences of a few hundredths are within noise.
+These are our own test sets. The rule was found on the same puzzles, so the true gain may be smaller. Differences of a few hundredths are within noise.
 
 **More:** the attached code dataset has the full report (`report/report.pdf`), step-by-step guides (`docs/WALKTHROUGH.md`), all training data and the logs.
 """)
