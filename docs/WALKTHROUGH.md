@@ -67,7 +67,7 @@ python probe.py MERGED_MODEL out/failures.jsonl probe_out        # where in a wr
 ## If something goes wrong
 | Problem | Fix |
 |---|---|
-| `CUDA out of memory` | close other GPU programs, or add `--max-seqs 64 --mem 0.82` |
+| `CUDA out of memory` | close other GPU programs, or add `--max-seqs 48` |
 | T4 or another GPU without bf16 | add `--dtype float16` |
 | `Permission denied: 'nvcc'` | `PATH` contains a folder you cannot read; put your CUDA `bin` folder first in `PATH` |
 | `ninja` not found | `export PATH="$PWD/.venv/bin:$PATH"` |

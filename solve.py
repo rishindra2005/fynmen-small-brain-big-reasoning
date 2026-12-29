@@ -39,7 +39,7 @@ def decide(tuned, orig):
 def main():
     ap = argparse.ArgumentParser(); A = ap.add_argument; A("--input", required=True); A("--output-dir", required=True); A("--weights-dir", required=True)
     A("--samples", type=int, default=3, help="answers per model, the first one greedy"); A("--temperature", type=float, default=0.6); A("--max-new", type=int, default=1024)
-    A("--time-limit", type=float, default=95, help="minutes; no new round starts if it could pass this"); A("--mem", type=float, default=0.85); A("--max-seqs", type=int, default=96); A("--dtype", default="bfloat16", help="use float16 on GPUs without bf16, e.g. T4")
+    A("--time-limit", type=float, default=95, help="minutes; no new round starts if it could pass this"); A("--mem", type=float, default=0.8); A("--max-seqs", type=int, default=96); A("--dtype", default="bfloat16", help="use float16 on GPUs without bf16, e.g. T4")
     a = ap.parse_args(); t0 = time.time(); os.makedirs(a.output_dir, exist_ok=True); model, adapter = os.path.join(a.weights_dir, "base"), os.path.abspath(os.path.join(a.weights_dir, "adapter")); sha, n_params = weight_info(a.weights_dir); assert n_params <= 2_000_000_000
     import torch, transformers, vllm; from vllm import LLM, SamplingParams; from vllm.lora.request import LoRARequest; from transformers import AutoTokenizer
     rows = [json.loads(l) for l in open(a.input, encoding="utf-8") if l.strip()]; tok = AutoTokenizer.from_pretrained(model)
@@ -60,7 +60,11 @@ def main():
         if k < 1 or not todo: return
         if (time.time() - t0) / 60 + 1.5 * per * k * len(todo) / 60 > a.time_limit: print("time limit: skip", name, flush=True); return
         t = time.time(); P = [dict(prompt_token_ids=ids[i]) for i in todo]; sp = SamplingParams(n=k, temperature=temp, top_p=0.95 if temp else 1.0, max_tokens=a.max_new, seed=seed, stop_token_ids=[tok.convert_tokens_to_ids("<|im_end|>")])
-        for i, o in zip(todo, llm.generate(P, sp, use_tqdm=False, lora_request=req)): G[i] += [(extract_answer(t), len(c.token_ids), t) for c in o.outputs for t in [c.text.rstrip()]]   # a trailing "ANSWER: " with nothing after it would crash the kit's parser
+        try: out = llm.generate(P, sp, use_tqdm=False, lora_request=req)
+        except Exception as e:
+            if not any(tuned): raise
+            print("engine failed, keeping the answers so far:", repr(e)[:300], flush=True); a.time_limit = -1; return
+        for i, o in zip(todo, out): G[i] += [(extract_answer(t), len(c.token_ids), t) for c in o.outputs for t in [c.text.rstrip()]]   # a trailing "ANSWER: " with nothing after it would crash the kit's parser
         per = max(per, (time.time() - t) / (k * len(todo))); write(); print(f"{name}: {len(todo)} puzzles x {k} in {time.time()-t:.0f}s", flush=True)
     every = list(range(len(rows))); run("tuned, greedy", tuned, every, 1, 0.0, 0, lora); run("tuned, sampled", tuned, every, a.samples - 1, a.temperature, 1, lora)
     split = [i for i in every if not unanimous(tuned[i])]; run("original, greedy", orig, split, 1, 0.0, 0, None); run("original, sampled", orig, split, a.samples - 1, a.temperature, 1, None)
