@@ -1,5 +1,7 @@
 # Team fynmen. Small Brain, Big Reasoning: Qwen3.5-2B with short, explicit reasoning
 
+**Risheendra MN**, team fynmen
+
 A 1.88B-parameter text-only model (Qwen3.5-2B, vision and MTP weights removed) fine-tuned to solve logic and aptitude puzzles in a few short lines, with adaptive voting at inference. No tools, solvers, retrieval or puzzle-dependent code are used at inference: `solve.py` passes the puzzle text to the model and reads back the last `ANSWER:` line.
 
 - **Weights:** https://huggingface.co/risheendra/fynmen-qwen3.5-2b-puzzles (fixed revision: `v1.0, commit c7272ece75c90fb655f06728894ef230b78007ec`) · parameters **1,881,825,088** (tied embeddings counted once) · SHA-256 of `base/model.safetensors`: `5e6885da519d3bf6b6b706b5fb70811f0ff8f831fb24ae7146ee0c3f20ad3cee`

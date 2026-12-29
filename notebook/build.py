@@ -3,7 +3,7 @@ import json
 C=[]; md=lambda s:C.append(dict(cell_type="markdown",metadata={},source=s.strip("\n"))); py=lambda s:C.append(dict(cell_type="code",metadata={},source=s.strip("\n"),outputs=[],execution_count=None))
 md("""
 # Small brain, big reasoning
-**Team fynmen.** A 1.88-billion-parameter model that solves logic and aptitude puzzles by writing short, explicit steps. No calculator, no code, no search: only its own words.
+**Risheendra MN, team fynmen.** A 1.88-billion-parameter model that solves logic and aptitude puzzles by writing short, explicit steps. No calculator, no code, no search: only its own words.
 
 This notebook
 1. sets up the model,

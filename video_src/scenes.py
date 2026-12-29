@@ -29,8 +29,8 @@ class A(S):
         cols=VGroup(*[VGroup(*[Circle(.13,color=BL,fill_opacity=random.uniform(.15,1),stroke_width=1.5) for _ in range(n)]).arrange(DOWN,buff=.22) for n in (5,8,8,5)]).arrange(RIGHT,buff=1.1).shift(UP*.5)
         ed=VGroup(*[Line(p.get_center(),q.get_center(),stroke_width=1,stroke_opacity=.25,color=BL) for x,y in zip(cols,cols[1:]) for p in x for q in y])
         no=VGroup(*[VGroup(T(w,28,GY),Cross(stroke_color=RD,stroke_width=4).scale(.25)).arrange(RIGHT,buff=.2) for w in ("calculator","code","search")]).arrange(RIGHT,buff=.9).to_edge(DOWN,buff=.9)
-        ti=T("Can a small brain reason?",50,YE,BOLD).to_edge(DOWN,buff=.8)
-        self.beat("a3",(0,AnimationGroup(FadeIn(ed),FadeIn(cols)),.8),(.3,LaggedStart(*[FadeIn(n) for n in no],lag_ratio=.5),1.5),(.82,FadeOut(no),.25),(.86,Write(ti),.8),pad=.6); self.clear_all()
+        ti=VGroup(T("Can a small brain reason?",50,YE,BOLD),T("by Risheendra MN  ·  Team fynmen",26,GY)).arrange(DOWN,buff=.25).to_edge(DOWN,buff=.6)
+        self.beat("a3",(0,AnimationGroup(FadeIn(ed),FadeIn(cols)),.8),(.3,LaggedStart(*[FadeIn(n) for n in no],lag_ratio=.5),1.5),(.82,FadeOut(no),.25),(.86,Write(ti),.8),pad=1.4); self.clear_all()
 class B(S):
     def construct(self):
         t=VGroup(T("Qwen3.5-2B",46,BL,BOLD),T("1,881,825,088 parameters",28,GY)).arrange(DOWN,buff=.18).to_edge(UP,buff=.5)
@@ -103,5 +103,5 @@ class G(S):
         h=T("Brand-new puzzle types",38,WHITE,BOLD).to_edge(UP,buff=.6); X=VGroup(*[VGroup(Rectangle(width=8*v,height=.8,stroke_width=0,fill_color=c,fill_opacity=.9),T(l,28,c,BOLD)).arrange(RIGHT,buff=.3) for v,l,c in ((.591,"0.59  original",GY),(.595,"0.60  ours (earlier version)",BL))]).arrange(DOWN,buff=.5,aligned_edge=LEFT)
         z=T("still the hard part",36,YE,BOLD).shift(DOWN*2.4)
         self.beat("h1",(.1,FadeIn(h),.4),(.3,LaggedStart(*[GrowFromEdge(x,LEFT) for x in X],lag_ratio=.4),1.2),(.8,FadeIn(z),.5)); self.clear_all()
-        e1=T("A small brain doesn't need to think longer.",42,GY); e2=T("It needs to write down the right steps.",46,YE,BOLD); VGroup(e1,e2).arrange(DOWN,buff=.5).shift(UP*.4); c=T("Team fynmen  ·  Small Brain, Big Reasoning",26,GY).to_edge(DOWN,buff=.8)
+        e1=T("A small brain doesn't need to think longer.",42,GY); e2=T("It needs to write down the right steps.",46,YE,BOLD); VGroup(e1,e2).arrange(DOWN,buff=.5).shift(UP*.4); c=VGroup(T("Risheendra MN",34,WHITE,BOLD),T("Team fynmen  ·  Small Brain, Big Reasoning",26,GY)).arrange(DOWN,buff=.2).to_edge(DOWN,buff=.7)
         self.beat("h2",(.22,FadeIn(e1),.6),(.6,Write(e2),1),(.88,FadeIn(c),.4),pad=1.5)

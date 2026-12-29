@@ -66,5 +66,6 @@ python probe.py weights/base out/failures.jsonl probe_out         # where in a w
 |---|---|
 | `CUDA out of memory` | close other GPU programs, or add `--max-seqs 96 --mem 0.82` |
 | T4 or another GPU without bf16 | add `--dtype float16` |
+| `Permission denied: 'nvcc'` | `PATH` contains a folder you cannot read; put your CUDA `bin` folder first in `PATH` |
 | `ninja` not found | `export PATH="$PWD/.venv/bin:$PATH"` |
 | `No module named 'evaluate'` | the starter kit is not next to the repo (needed for guide 6 only) |

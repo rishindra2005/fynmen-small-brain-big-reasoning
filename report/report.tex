@@ -1,7 +1,7 @@
 \documentclass[10pt,a4paper]{article}
 \usepackage[margin=1.9cm]{geometry}\usepackage{booktabs,tabularx,hyperref,enumitem,microtype}
 \setlist{nosep,leftmargin=*}\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}
-\title{\vspace{-1.6cm}\textbf{Explicit steps, short traces:\\teaching a 1.9B model to solve aptitude puzzles}}\author{Team fynmen}\date{29 December 2026}
+\title{\vspace{-1.6cm}\textbf{Explicit steps, short traces:\\teaching a 1.9B model to solve aptitude puzzles}}\author{Risheendra MN\\{\normalsize Team fynmen}}\date{29 December 2026}
 \begin{document}\maketitle\vspace{-0.7cm}
 \section{Approach}
 \textbf{Model.} Qwen3.5-2B, text-only, thinking off: 1,881,825,088 parameters, no vision or MTP weights. In a zero-shot comparison on 205 puzzles it reached 41.5\% [34.9, 48.3], against 36.1\% for Ouro-1.4B and 30.2\% for LFM3. The gap to Ouro is within noise; Qwen was also the only one of the three that ran unpatched on the organisers' vLLM version. With thinking on, Qwen hit the 1,024-token limit on 97\% of puzzles.
