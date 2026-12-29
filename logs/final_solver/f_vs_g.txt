@@ -1,0 +1,37 @@
+samples per puzzle so far Counter({3: 880}) original answers missing 35
+F in solver        seen 0.783 harder 0.692 new 0.657 combined 0.704  change +0.000 [+0.000,+0.000]
+G in solver        seen 0.808 harder 0.762 new 0.608 combined 0.709  change +0.005 [-0.018,+0.027]
+F alone, 3 votes   seen 0.787 harder 0.683 new 0.412 combined 0.583  change -0.121 [-0.147,-0.097]
+G alone, 3 votes   seen 0.812 harder 0.767 new 0.333 combined 0.559  change -0.145 [-0.177,-0.114]
+seen F agrees 163 / 240 right 0.902
+seen G agrees 184 / 240 right 0.929
+harder F agrees 145 / 240 right 0.952
+harder G agrees 159 / 240 right 0.931
+unseen F agrees 98 / 400 right 0.867
+unseen G agrees 125 / 400 right 0.632
+x_lift          40  40  40  40 / 40
+x_queue         33  25  23   7 / 40
+x_bulbs         13  14   6   6 / 40
+x_painted       20  21  12  11 / 40
+x_coins         27  29  19  10 / 40
+x_think         38  39  18  24 / 40
+x_circle_out    11   9   4   5 / 40
+x_socks         31  33  25  21 / 40
+x_skyline       24  11   6   2 / 40
+x_stack         26  22  12   7 / 40
+arith           26  28  26  27 / 30
+blood           24  26  25  27 / 30
+calendar        21  25  20  25 / 30
+coding          16  18  15  17 / 30
+direction       29  29  30  30 / 30
+scheduling      24  22  24  22 / 30
+seating         22  21  23  22 / 30
+series          26  25  26  25 / 30
+h_arith         29  26  27  25 / 30
+h_blood         28  26  28  26 / 30
+h_calendar      16  19  18  21 / 30
+h_coding        10  22  10  23 / 30
+h_direction     28  27  29  27 / 30
+h_scheduling    17  21  17  21 / 30
+h_seating       15  19  14  18 / 30
+h_series        23  23  21  23 / 30

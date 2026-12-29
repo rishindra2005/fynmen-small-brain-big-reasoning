@@ -38,6 +38,8 @@ B: more varied data, contrastive JEPA (1.00) & T2 & .738 & .717 & .658 & .699 & 
 B: same (0.85) & T2 & .733 & .717 & .686 & .709 & 210\\
 B: average with F & T2 & .742 & .725 & .742$^\dagger$ & .737 & 199\\\midrule
 F: all types, cosine JEPA, stage 1 (1.00) & T2 & .787 & .721 & .846$^\dagger$ & .789 & 212\\
+G: second round of training (1.00) & T2 & .812 & .767 & .843$^\dagger$ & .811 & 211\\
+G: same (0.85) & T2 & .783 & .762 & .842$^\dagger$ & .800 & 223\\
 F: last four layers continued & T2 & .775 & .708 & .836$^\dagger$ & .777 & 216\\
 F: targeted stage 2, all layers & T2 & .733 & .750 & .808$^\dagger$ & .767 & 202\\
 F: halfway between F and the targeted run & T2 & .754 & .717 & .832$^\dagger$ & .772 & 204\\
@@ -54,6 +56,8 @@ Two observations rescue it. F's agreement with itself is informative: when its f
 F, up to five votes & .787 & .721 & .463 & .620\\
 \textbf{Submitted: F, original model on disagreement} & .783 & .692 & .657 & \textbf{.704}\\\bottomrule\end{tabular}\end{center}
 The gain is $+0.084$ [$+0.058$, $+0.111$]. We found the rule by replaying saved answers to these same puzzles, so its size is probably optimistic; the T3 gap that motivates it is not a matter of tuning.
+
+\textbf{More training, more recognition.} A second Kaggle round (G: 754 more steps on 19,420 fresh rows with the improved traces) is our best model on T2 (.811), and codes on the harder set rose from 10/30 to 23/30. On T3 it is worse: with three votes and no fallback, F scores .412 and G .333. G is also more confidently wrong there: when its three answers agree on a T3 puzzle it is right 63\% of the time, against 87\% for F. Inside the submitted solver, G gives .808 / .762 / .608, objective .709 against .704 for F, a change of $+0.005$ [$-0.018$, $+0.027$]. (This is a replay with the original model's saved answers; for 35 of the 880 puzzles none were saved and G's own majority was used.) We had decided beforehand to switch only if new types did not get worse, so we kept F.
 
 \begin{itemize}
 \item \textbf{Held-out types.} Training on kit data only lowered the unseen score from .662 to .544 within 36 steps. With varied data the loss disappeared, but we did not beat the base model: greedy against greedy, B scores .595 and the base .591. With voting B reaches .686 (.668 without clock angles). We did not run the base model with voting, so this is not evidence that training improved transfer; T3 shows the opposite. The gains on kit families (.329 to .733) are far outside the noise.
@@ -78,11 +82,12 @@ harder / other & 10/30 & 17/30 & 19/30 & 20/30 & 15/40 & 27/40\\\bottomrule\end{
 \textbf{Finding shaky steps.} \texttt{probe.py} re-scores a wrong answer, finds the token with the smallest margin over its runner-up, and traces that decision back with gradient$\times$input. The shaky tokens were informative (choosing ``brother'' over ``sister'' at 43\%, or a wrong sum at 16\%). The word-level attributions were diffuse, and we used them only as hints. During training we also logged the least certain tokens of validation traces, which exposed the ``answer first'' flaw in our odd-one-out traces.
 
 \section{Compute}
-Stage 1 (the run behind the submitted weights) took 3.4 hours on two T4s, 6.7 GPU-hours, for 1,121 steps and 3.8M target tokens. All our Kaggle sessions together, including the ablations and their scoring, took 15.8 session-hours of the free weekly quota of 30. The rejected continuations ran on an RTX 4070 Laptop GPU (6 and 37 minutes). Submitted inference takes 1423\,s for 960 puzzles on an RTX 4070 Laptop GPU (8\,GB), about 49 minutes for 2,000, at 1652 tokens per puzzle; 530 of the 960 went to the original model.
+Stage 1 (the run behind the submitted weights) took 3.4 hours on two T4s, 6.7 GPU-hours, for 1,121 steps and 3.8M target tokens. The rejected round G took 4.3 GPU-hours. All our Kaggle sessions together, including the ablations and their scoring but not G, took 15.8 session-hours of the free weekly quota of 30. The rejected continuations ran on an RTX 4070 Laptop GPU (6 and 37 minutes). Submitted inference takes 1423\,s for 960 puzzles on an RTX 4070 Laptop GPU (8\,GB), about 49 minutes for 2,000, at 1652 tokens per puzzle; 530 of the 960 went to the original model.
 
 \section{Limitations}
 Our proxies are not the hidden test. T3 has only 10 types, written by us in one evening. We chose settings on the same sets we report, which makes the best rows slightly optimistic. Scheduling, seating and code puzzles remain the weakest seen families.
 
+\enlargethispage{3\baselineskip}
 \section*{Sources}
 {\small Compact solver-written traces, LoRA rank 32 and the minimum-probability token analysis follow ideas from public write-ups of the NVIDIA Nemotron reasoning challenge; no code was copied. LLM-JEPA: arXiv 2509.14252. Data: starter kit, Reasoning Gym (Apache-2.0), Udgam Logic Puzzles (CC-BY-4.0), GSM8K (MIT), AQuA-RAT (Apache-2.0). Models: Qwen3.5-2B (Apache-2.0). An AI coding assistant (Claude) helped write the code and this report.}
 \end{document}

@@ -23,7 +23,7 @@ python solve.py --input test_inputs.jsonl --output-dir out/ --weights-dir weight
    - puzzles from Reasoning Gym and Udgam solved by the *base model itself*; only solutions whose answer is correct are kept (`self_solve.py`);
    - filtered GSM8K and AQuA-RAT solutions whose final answer matches and whose simple equations are all true (`open_sets.py`).
    `explicit.py` rewrites traces so that no single step hides several operations (letter positions, compass turns, day sums, clock carries) and recomputes the steps it rewrites (8,071 of the 50,000 kit solutions). Steps outside those patterns are not checked. The submitted run used an earlier version of these traces (letter positions and part of the month arithmetic); the evidence-first code traces, weekday numbers and clock carries are only in `data/topup` and `data/targeted`.
-2. **Training** (`train.py`): LoRA (r=32) with cross-entropy plus a cosine LLM-JEPA term, on a random half of the steps, that pulls the hidden state after the question towards the hidden state after its own solution. It gave no measurable benefit (see the report). All puzzle types, Kaggle T4 x2, fp16. Two later continuations of this run scored lower and were rejected; their code, data and logs are included as experiments.
+2. **Training** (`train.py`): LoRA (r=32) with cross-entropy plus a cosine LLM-JEPA term, on a random half of the steps, that pulls the hidden state after the question towards the hidden state after its own solution. It gave no measurable benefit (see the report). All puzzle types, Kaggle T4 x2, fp16. Three later continuations of this run were rejected; their code, data and logs are included as experiments.
 3. **Assemble** (`merge.py`): text-only original model next to the LoRA adapter, not merged.
 
 ## Reproduce the weights
@@ -63,9 +63,12 @@ The rule was chosen after seeing answers to these puzzles, so treat the size of 
 | Experiment | Code | Data | Records | Result on our 1,240-puzzle set |
 |---|---|---|---|---|
 | Submitted adapter, always on | `train_submitted.py` | `data/stage1` | `logs/stage1_f_joint`, `logs/experiments/f100-eval2.json` | **0.789** |
+| Second round of training (G) | `train.py` | `data/topup` | `logs/experiments/stage2_g`, `logs/experiments/g100-eval2.json` | 0.811 |
 | Last four layers continued | `train_tpu.py`, `cuda_mixed.sh` | `data/topup` | `logs/experiments/last4layers*` | 0.777 |
 | Targeted continuation, all layers | `train_local.py`, `stage2.sh`, `build_targeted.py` | `data/targeted` | `logs/experiments/targeted*` | 0.767 |
 | Halfway merge of the two | `last_checks.sh` | | `logs/experiments/midpoint-eval2.json` | 0.772 |
+
+G is the best model here but the worst on types it never saw (0.333 against 0.412 with three votes). Inside the submitted solver the two tie (0.709 against 0.704, range -0.018 to +0.027), with G lower on new types (0.608 against 0.657), so we kept the first run: `g_report.py`, `logs/final_solver/f_vs_g.txt`.
 
 This table is older: its 1,240-puzzle set contains only types the adapter was trained on, and all rows are single models with up to five votes (`solve_single.py`). `EXPERIMENTS.md` is the running log, kept as written.
 

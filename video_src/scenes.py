@@ -95,6 +95,8 @@ class G(S):
         h=T("Reasoning, or remembering?",42,WHITE,BOLD).to_edge(UP,buff=.6); sub=T("10 puzzle types it had never seen",28,GY).next_to(h,DOWN,buff=.25)
         X=VGroup(hb(.70,GY,"original"),hb(.46,RD,"ours")).arrange(DOWN,buff=.5,aligned_edge=LEFT).shift(DOWN*.4); z=T("training made it narrower",36,YE,BOLD).shift(DOWN*2.7)
         self.beat("h1",(.05,FadeIn(h),.5),(.42,FadeIn(sub),.4),(.62,FadeIn(X[0],shift=RIGHT*.2),.5),(.76,FadeIn(X[1],shift=RIGHT*.2),.5),(.87,FadeIn(z),.5),pad=.5); self.clear_all()
+        h=T("A second round of training",42,WHITE,BOLD).to_edge(UP,buff=.8); X=VGroup(T("familiar puzzles   79%  →  81%",42,GR,BOLD),T("new puzzles   41%  →  33%",42,RD,BOLD)).arrange(DOWN,buff=.7); z=T("left out",36,YE,BOLD).shift(DOWN*2.4); n=T("three votes, original model not used",22,GY).to_edge(DOWN,buff=.5)
+        self.beat("h4",(.02,FadeIn(h),.5),(.27,AnimationGroup(FadeIn(X[0]),FadeIn(n)),.5),(.5,FadeIn(X[1]),.5),(.88,FadeIn(z),.4),pad=.4); self.clear_all()
         a=vote(["Tue"]*3,"Tue").move_to(UP*1.8+LEFT*2.4); at=T("agree: right 9 times in 10",30,GR,BOLD).next_to(a,RIGHT,buff=.6); b=vote(["Grace","Varun","Omkar"],"").move_to(DOWN*.4+LEFT*2.4); bt=T("disagree: somewhere new?",30,RD,BOLD).next_to(b,RIGHT,buff=.6); VGroup(a,at,b,bt).move_to(ORIGIN)
         self.beat("g1",(.15,LaggedStart(*[FadeIn(x) for x in a],lag_ratio=.4),1.1),(.45,FadeIn(at),.5),(.72,LaggedStart(*[FadeIn(x) for x in b],lag_ratio=.3),.8),(.85,FadeIn(bt),.5),pad=.4); self.clear_all()
         base=(lambda m:VGroup(card(m,BL,.45),m))(T("original model",34,BL,BOLD)).shift(LEFT*3.4+UP*1.6); add=(lambda m:VGroup(card(m,YE,.25),m))(T("+ our add-on",28,YE,BOLD)).next_to(base,DOWN,buff=.12); sz=T("1.88B + 0.03B parameters",22,GY).next_to(add,DOWN,buff=.25)

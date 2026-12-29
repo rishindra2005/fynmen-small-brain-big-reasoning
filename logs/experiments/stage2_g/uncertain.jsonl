@@ -1,0 +1,750 @@
+{"step": 0, "id": "h_series-val-9", "fam": "h_series", "pos": 13, "n": 76, "p": 0.0, "target": " +", "model": ",", "before": "Compare with cubes: 125 = 5^3"}
+{"step": 0, "id": "calendar-5a48a54982ea", "fam": "calendar", "pos": 13, "n": 72, "p": 0.0, "target": ":", "model": " =", "before": "08:40 + 2 h 25 min"}
+{"step": 0, "id": "h_calendar-val-8", "fam": "h_calendar", "pos": 114, "n": 139, "p": 0.0, "target": "=", "model": " +", "before": "7 = 2.\nTotal 4 + 2 = 6; mod 7 = 6.\nWednesday"}
+{"step": 0, "id": "calendar-7e967e4aeb21", "fam": "calendar", "pos": 127, "n": 145, "p": 0.0, "target": "=", "model": ".", "before": "0 odd days.\n17 December 2000 is earlier, so count 0 back from Sunday: Sunday"}
+{"step": 0, "id": "h_calendar-val-2", "fam": "h_calendar", "pos": 124, "n": 149, "p": 0.0, "target": "=", "model": " +", "before": "7 = 1.\nTotal 1 + 1 = 2; mod 7 = 2.\nFriday"}
+{"step": 0, "id": "h_calendar-val-7", "fam": "h_calendar", "pos": 144, "n": 162, "p": 0.0, "target": "=", "model": " +", "before": "7 = 3.\nTotal 5 + 3 = 8; mod 7 = 1.\nSunday"}
+{"step": 0, "id": "h_calendar-val-9", "fam": "h_calendar", "pos": 163, "n": 190, "p": 0.0, "target": "=", "model": " +", "before": "7 = 0.\nTotal 5 + 0 = 5; mod 7 = 5.\nSaturday"}
+{"step": 0, "id": "h_calendar-val-3", "fam": "h_calendar", "pos": 13, "n": 181, "p": 0.0, "target": ":", "model": " =", "before": "10:15 + 0 h 30 min"}
+{"step": 0, "id": "calendar-18667b9b960c", "fam": "calendar", "pos": 204, "n": 229, "p": 0.0, "target": "=", "model": " +", "before": " 6, so 6 odd days.\n20 February 2035 is 6 after Wednesday: Wednesday"}
+{"step": 0, "id": "calendar-098298510ca3", "fam": "calendar", "pos": 179, "n": 288, "p": 0.0, "target": ").", "model": ")", "before": " 31 (Aug) + 30 (Sep) + 31 (Oct) + 9 (Nov"}
+{"step": 0, "id": "calendar-d55303a31c7c", "fam": "calendar", "pos": 311, "n": 329, "p": 0.0, "target": "=", "model": ".", "before": "8 -> 1 (mod 7).\n10 December 2021 is 1 after Thursday: Thursday"}
+{"step": 0, "id": "calendar-f7a6eaa69495", "fam": "calendar", "pos": 241, "n": 340, "p": 0.0, "target": ").", "model": ")", "before": " 30 (Jun) + 31 (Jul) + 31 (Aug) + 6 (Sep"}
+{"step": 0, "id": "coding-791a923d66f1", "fam": "coding", "pos": 78, "n": 319, "p": 0.0, "target": " No", "model": "\n", "before": "7), E5->S19-26 (-12), Y25->Q17 (-8)."}
+{"step": 0, "id": "calendar-e1bef2e758a2", "fam": "calendar", "pos": 84, "n": 102, "p": 0.0, "target": "=", "model": " +", "before": " 3, so 3 odd days.\n14 April 2035 is 3 after Wednesday: Wednesday"}
+{"step": 0, "id": "calendar-a7b356328dd8", "fam": "calendar", "pos": 49, "n": 130, "p": 0.0, "target": ").", "model": ")", "before": "1-14=17 (rest of Mar) + 30 (Apr) + 10 (May"}
+{"step": 0, "id": "h_calendar-val-4", "fam": "h_calendar", "pos": 152, "n": 170, "p": 0.0, "target": "=", "model": " +", "before": "7 = 0.\nTotal 3 + 0 = 3; mod 7 = 3.\nTuesday"}
+{"step": 0, "id": "h_calendar-val-5", "fam": "h_calendar", "pos": 154, "n": 179, "p": 0.0, "target": "=", "model": " +", "before": "7 = 1.\nTotal 2 + 1 = 3; mod 7 = 3.\nFriday"}
+{"step": 0, "id": "h_calendar-val-6", "fam": "h_calendar", "pos": 161, "n": 179, "p": 0.0, "target": "=", "model": " +", "before": "7 = 5.\nTotal 3 + 5 = 8; mod 7 = 1.\nSunday"}
+{"step": 0, "id": "calendar-ba11402ed8a0", "fam": "calendar", "pos": 184, "n": 202, "p": 0.0, "target": "=", "model": ".", "before": " 0 odd days.\n4 June 1995 is earlier, so count 0 back from Sunday: Sunday"}
+{"step": 0, "id": "calendar-d94b53c06783", "fam": "calendar", "pos": 278, "n": 308, "p": 0.0, "target": " back", "model": " days", "before": "6 -> 6 (mod 7).\n11 September 1964 is earlier, so count 6"}
+{"step": 0, "id": "h_calendar-val-0", "fam": "h_calendar", "pos": 13, "n": 259, "p": 0.0, "target": ":", "model": " =", "before": "06:05 + 0 h 15 min"}
+{"step": 0, "id": "h_calendar-val-1", "fam": "h_calendar", "pos": 12, "n": 264, "p": 0.0, "target": ":", "model": " =", "before": "09:17 + 3 h 5 min"}
+{"step": 0, "id": "coding-b1a6e6cd7496", "fam": "coding", "pos": 118, "n": 319, "p": 0.0, "target": ":", "model": "=", "before": " (2x+2), T=20->42 (2x+2).\nCheck PENCIL: P"}
+{"step": 0, "id": "coding-c0faf2edcf78", "fam": "coding", "pos": 81, "n": 329, "p": 0.0001, "target": " L", "model": " O", "before": "23, D4->W23, E5->V22, R18->I9, so"}
+{"step": 0, "id": "coding-8d48de5a1b78", "fam": "coding", "pos": 101, "n": 183, "p": 0.0001, "target": ",", "model": ".", "before": "4), N=14->18 (+4).\nRule: each letter is replaced by its value + 4"}
+{"step": 0, "id": "h_scheduling-val-4", "fam": "h_scheduling", "pos": 70, "n": 239, "p": 0.0001, "target": " Security", "model": " Logistics", "before": "\nc5: Logistics in Mon/Tue/Wed, Kochi in Tue/Wed/Thu.\nc4:"}
+{"step": 0, "id": "h_scheduling-val-2", "fam": "h_scheduling", "pos": 179, "n": 406, "p": 0.0008, "target": "3", "model": "5", "before": "hopal in Tue/Wed/Thu/Fri.\nc7: Wei in Tue/Wed/Thu.\nc"}
+{"step": 0, "id": "n_word_test-val-9", "fam": "n_word_test", "pos": 2, "n": 21, "p": 0.001, "target": " A", "model": " E", "before": "Sorted:"}
+{"step": 0, "id": "scheduling-676d93df4208", "fam": "scheduling", "pos": 45, "n": 165, "p": 0.0013, "target": "8", "model": "1", "before": " Manager = Fri.\nc1: Aditya cannot be on Wed, Tarun cannot be on Wed.\nc"}
+{"step": 0, "id": "coding-bb09b0c8fa02", "fam": "coding", "pos": 64, "n": 189, "p": 0.0032, "target": "5", "model": "7", "before": " CLOUD (5 letters): sum 55, code 160; PENCIL (6 letters): sum "}
+{"step": 0, "id": "coding-3c7f6c710c26", "fam": "coding", "pos": 134, "n": 208, "p": 0.0032, "target": ":", "model": "=", "before": " the value being its position in the alphabet (A=1, ..., Z=26).\nFor LOTUS: L"}
+{"step": 0, "id": "h_scheduling-val-7", "fam": "h_scheduling", "pos": 415, "n": 517, "p": 0.0035, "target": " Fat", "model": " Kab", "before": ": Tanvi in Fri/Sat.\nc7: Tanvi = Fri, Harini = Sat.\nleft:"}
+{"step": 0, "id": "coding-7114559f0ca6", "fam": "coding", "pos": 126, "n": 169, "p": 0.0085, "target": "U", "model": "G", "before": " for each number (read the letter counting from Z): 25->25->B, 6->6->"}
+{"step": 0, "id": "h_seating-val-6", "fam": "h_seating", "pos": 153, "n": 279, "p": 0.0111, "target": "Pr", "model": "I", "before": "; so Aditya = 5.\nc1 (Aditya=5): Wei = 8.\n"}
+{"step": 0, "id": "h_seating-val-4", "fam": "h_seating", "pos": 31, "n": 293, "p": 0.0119, "target": "An", "model": "c", "before": " in seat 1; clockwise = left.\nc7 (Harini=1): Yash = 2.\n"}
+{"step": 0, "id": "h_direction-val-6", "fam": "h_direction", "pos": 114, "n": 135, "p": 0.0121, "target": "1", "model": "3", "before": "34, -10).\nNorth 10: (34, 0).\nDistance = sqrt("}
+{"step": 0, "id": "h_scheduling-val-0", "fam": "h_scheduling", "pos": 46, "n": 329, "p": 0.0141, "target": "3", "model": "2", "before": "1: Ravi in Mon/Tue/Wed/Thu, Drama in Tue/Wed/Thu/Fri.\nc"}
+{"step": 0, "id": "h_scheduling-val-8", "fam": "h_scheduling", "pos": 357, "n": 398, "p": 0.0144, "target": "9", "model": "5", "before": "jun = Sat.\nc3: Karthik = Mon.\nc6: Zoya = Fri.\nc"}
+{"step": 0, "id": "n_one_truth-val-4", "fam": "n_one_truth", "pos": 26, "n": 77, "p": 0.0147, "target": " T", "model": " F", "before": " exactly 1 true.\nIf Kabir: T F F F = 1 true. Fits.\nIf Dev:"}
+{"step": 0, "id": "n_dice-val-8", "fam": "n_dice", "pos": 0, "n": 25, "p": 0.0159, "target": "Opp", "model": "2", "before": ""}
+{"step": 0, "id": "h_scheduling-val-3", "fam": "h_scheduling", "pos": 149, "n": 268, "p": 0.0183, "target": " =", "model": " in", "before": "/Wed.\nc9: Pune in Mon/Tue, Jaipur in Tue/Wed.\nc1: Chess"}
+{"step": 0, "id": "scheduling-e58ab71cc553", "fam": "scheduling", "pos": 73, "n": 207, "p": 0.0189, "target": " Thu", "model": " Wed", "before": "ed/Thu.\nc5: Tester in Tue/Thu/Fri.\nc6: Diya cannot be on"}
+{"step": 0, "id": "h_scheduling-val-1", "fam": "h_scheduling", "pos": 309, "n": 343, "p": 0.0194, "target": "left", "model": "c", "before": " Tue.\nc2: Hiring = Mon.\nleft: Sales = Tue.\nleft: Marketing = Thu.\n"}
+{"step": 0, "id": "n_dice-val-7", "fam": "n_dice", "pos": 0, "n": 25, "p": 0.0196, "target": "Opp", "model": "3", "before": ""}
+{"step": 0, "id": "h_scheduling-val-6", "fam": "h_scheduling", "pos": 143, "n": 219, "p": 0.0208, "target": "4", "model": "6", "before": ", Isha = Fri.\nc2: Rohan = Sat.\nc5: Hindi = Thu.\nc"}
+{"step": 0, "id": "seating-93f522ad7a31", "fam": "seating", "pos": 83, "n": 383, "p": 0.0256, "target": " can", "model": " could", "before": "2: since Neha is in seat 1, Imran must be in seat 5.\nSiddharth"}
+{"step": 0, "id": "coding-b003dd1a73be", "fam": "coding", "pos": 170, "n": 204, "p": 0.0286, "target": "4", "model": "9", "before": " reverse letter values (Z=1, ..., A=26)).\nNow SUMMER: 8+6+1"}
+{"step": 0, "id": "n_dice-val-1", "fam": "n_dice", "pos": 0, "n": 25, "p": 0.0317, "target": "Opp", "model": "1", "before": ""}
+{"step": 0, "id": "h_series-val-7", "fam": "h_series", "pos": 0, "n": 53, "p": 0.0317, "target": "Each", "model": "D", "before": ""}
+{"step": 0, "id": "n_route-val-5", "fam": "n_route", "pos": 50, "n": 81, "p": 0.032, "target": " no", "model": " Far", "before": "0+18=18, Dalton 0+20=20.\nFix Hilton (10):"}
+{"step": 0, "id": "coding-def0a8f42d69", "fam": "coding", "pos": 162, "n": 194, "p": 0.032, "target": "1", "model": "8", "before": "=26) + (number of letters).\nNow CARPET: 24+26+9+1"}
+{"step": 0, "id": "n_dice-val-0", "fam": "n_dice", "pos": 0, "n": 25, "p": 0.0353, "target": "Opp", "model": "The", "before": ""}
+{"step": 0, "id": "n_boxes-val-8", "fam": "n_boxes", "pos": 18, "n": 82, "p": 0.0356, "target": "grey", "model": "pink", "before": "blue = 1.\ngreen: 1 + 2 = 3.\n"}
+{"step": 0, "id": "scheduling-031c60696ebe", "fam": "scheduling", "pos": 29, "n": 65, "p": 0.0373, "target": "5", "model": "2", "before": " kind per day.\nc1: Siddharth = Tue.\nc3: Farhan = Wed.\nc"}
+{"step": 0, "id": "seating-74dbc96e8b44", "fam": "seating", "pos": 83, "n": 301, "p": 0.0419, "target": "2", "model": "3", "before": "4: since Arjun is in seat 1, Bhavna must be in seat 7.\nClue "}
+{"step": 0, "id": "blood-6a611ff720f1", "fam": "blood", "pos": 116, "n": 131, "p": 0.0447, "target": " (", "model": "\n", "before": " is Vikram's son, so Meera is Vikram's wife.\nTherefore Meera is Vikram's wife."}
+{"step": 0, "id": "scheduling-123e5880cd35", "fam": "scheduling", "pos": 77, "n": 125, "p": 0.0454, "target": "2", "model": "1", "before": " Kochi in Wed/Thu/Fri.\nc4: Kochi = Fri, Imran = Tue.\nc"}
+{"step": 0, "id": "h_seating-val-7", "fam": "h_seating", "pos": 47, "n": 201, "p": 0.0455, "target": "R", "model": "I", "before": "1): Pooja = 3.\nc3 (Swati=1): Tarun = 2.\n"}
+{"step": 0, "id": "n_dice-val-5", "fam": "n_dice", "pos": 0, "n": 25, "p": 0.048, "target": "Opp", "model": "The", "before": ""}
+{"step": 0, "id": "h_arith-val-4", "fam": "h_arith", "pos": 62, "n": 78, "p": 0.0489, "target": "2", "model": "3", "before": " 72 = 279.\n92 x 100 / 279 = 3"}
+{"step": 0, "id": "scheduling-ddb97dc47858", "fam": "scheduling", "pos": 50, "n": 123, "p": 0.0508, "target": "/", "model": "/W", "before": "\nc9: Manager = Fri.\nc1: Pune cannot be on Tue.\nc3: Pune in Mon"}
+{"step": 0, "id": "n_analogy-val-8", "fam": "n_analogy", "pos": 25, "n": 88, "p": 0.057, "target": "6", "model": "2", "before": "ZYK to AEO: Z26+1=27-26=1 A, Y25+"}
+{"step": 0, "id": "blood-07772ca2b9a7", "fam": "blood", "pos": 0, "n": 165, "p": 0.0634, "target": "The", "model": "Chain", "before": ""}
+{"step": 0, "id": "h_scheduling-val-5", "fam": "h_scheduling", "pos": 199, "n": 256, "p": 0.0639, "target": "4", "model": "6", "before": "5: Painting = Tue.\nc2: Rohan = Wed.\nc1: Music = Wed.\nc"}
+{"step": 0, "id": "n_analogy-val-6", "fam": "n_analogy", "pos": 29, "n": 82, "p": 0.0646, "target": "3", "model": "5", "before": "NJ: S19+6=25 Y, K11+3=14 N, G7+"}
+{"step": 0, "id": "n_route-val-8", "fam": "n_route", "pos": 65, "n": 82, "p": 0.0716, "target": ".", "model": ",", "before": "+23=23.\nFix Elmsley (13): Dalton 13+6=19"}
+{"step": 0, "id": "scheduling-8d40b52c51e4", "fam": "scheduling", "pos": 47, "n": 77, "p": 0.0719, "target": "6", "model": "7", "before": " = Tue.\nc4: Chess = Wed.\nc1: Yoga = Thu, Drama = Fri.\nc"}
+{"step": 0, "id": "h_seating-val-1", "fam": "h_seating", "pos": 47, "n": 159, "p": 0.072, "target": "Ar", "model": "N", "before": "): Shreya = 3.\nc4 (Shreya=3): Asha = 2.\n"}
+{"step": 0, "id": "n_analogy-val-5", "fam": "n_analogy", "pos": 10, "n": 89, "p": 0.0758, "target": "6", "model": "1", "before": "VCV to BEA: V22+"}
+{"step": 0, "id": "h_coding-val-2", "fam": "h_coding", "pos": 21, "n": 144, "p": 0.0763, "target": "1", "model": "4", "before": "TIGER -> WHJDU: T20+3=23 W, I9-"}
+{"step": 0, "id": "blood-53c3e2fc9980", "fam": "blood", "pos": 28, "n": 136, "p": 0.0788, "target": " sister", "model": " sibling", "before": ": Varun - Nisha - Kavya - Meera - Fatima.\nKavya is Meera's"}
+{"step": 0, "id": "n_knights-val-6", "fam": "n_knights", "pos": 115, "n": 167, "p": 0.0813, "target": " Tar", "model": " Ad", "before": " is false but Swati is T. No.\nAditi=T Swati=T Shreya=F Tarun=F:"}
+{"step": 0, "id": "blood-ed9dc1994a10", "fam": "blood", "pos": 1, "n": 102, "p": 0.0827, "target": " of", "model": ":", "before": "Chain"}
+{"step": 0, "id": "n_analogy-val-1", "fam": "n_analogy", "pos": 30, "n": 77, "p": 0.0834, "target": "6", "model": "4", "before": ": P16+1=17 Q, Q17+3=20 T, M13+"}
+{"step": 0, "id": "series-fe544fbfe4c6", "fam": "series", "pos": 57, "n": 148, "p": 0.0845, "target": "6", "model": "1", "before": " 7; 4 + 7 = 11; 7 + 11 = 18; "}
+{"step": 0, "id": "h_seating-val-8", "fam": "h_seating", "pos": 113, "n": 247, "p": 0.085, "target": "4", "model": "1", "before": "): Rahul = 3.\nHana: free 1,2,4,5; c2 rules out "}
+{"step": 0, "id": "n_one_truth-val-0", "fam": "n_one_truth", "pos": 14, "n": 65, "p": 0.0851, "target": " F", "model": " T", "before": "Need exactly 1 true.\nIf Aarav: F T"}
+{"step": 0, "id": "seating-2f62a6a65928", "fam": "seating", "pos": 73, "n": 289, "p": 0.0863, "target": "I", "model": "Cl", "before": "Clue 4: since Tarun is in seat 3, Gauri must be in seat 5.\n"}
+{"step": 0, "id": "blood-1ac512404997", "fam": "blood", "pos": 17, "n": 94, "p": 0.089, "target": "R", "model": "Pri", "before": "Chain of links: Ravi - Priya - Swati - Nikhil.\n"}
+{"step": 0, "id": "n_knights-val-1", "fam": "n_knights", "pos": 364, "n": 386, "p": 0.0939, "target": " every", "model": " Ash", "before": " statement is false but Hana is T. No.\nPriya=F Hana=F Harini=T Asha=T:"}
+{"step": 0, "id": "n_knights-val-7", "fam": "n_knights", "pos": 75, "n": 148, "p": 0.0944, "target": " Z", "model": " R", "before": " Yash's statement is false but Yash is T. No.\nYash=T Ravi=F Zoya=T:"}
+{"step": 0, "id": "n_syllogism-val-8", "fam": "n_syllogism", "pos": 32, "n": 112, "p": 0.1009, "target": "not", "model": "app", "before": "; Some pens are not farmers.\n(1) Some apples are not farmers: counterexample with only these kinds: ["}
+{"step": 0, "id": "series-e02f5cdda92d", "fam": "series", "pos": 67, "n": 175, "p": 0.101, "target": "5", "model": "3", "before": " 2 + 3 = 17; 17 x 2 + 3 = 37; "}
+{"step": 0, "id": "h_seating-val-2", "fam": "h_seating", "pos": 45, "n": 159, "p": 0.1042, "target": "Le", "model": "c", "before": "anya=1): Rahul = 3.\nc4 (Rahul=3): Harsh = 6.\n"}
+{"step": 0, "id": "n_syllogism-val-2", "fam": "n_syllogism", "pos": 76, "n": 100, "p": 0.1112, "target": "po", "model": "not", "before": "2) All poets are pilots: counterexample with only these kinds: [poets, not chairs, not pilots] ["}
+{"step": 0, "id": "scheduling-4dcca846eed2", "fam": "scheduling", "pos": 32, "n": 93, "p": 0.1161, "target": " Tue", "model": " Mon", "before": ".\nc1: Tanvi = Tue.\nc3: Lucknow = Wed.\nc4: Mumbai ="}
+{"step": 0, "id": "h_coding-val-5", "fam": "h_coding", "pos": 12, "n": 160, "p": 0.1175, "target": "4", "model": "1", "before": "VALLEY -> ZGTVQM: V22+"}
+{"step": 0, "id": "n_analogy-val-0", "fam": "n_analogy", "pos": 32, "n": 75, "p": 0.1217, "target": "1", "model": "2", "before": "6+3=29-26=3 C, C3+1=4 D, M13+"}
+{"step": 0, "id": "n_analogy-val-7", "fam": "n_analogy", "pos": 17, "n": 69, "p": 0.1252, "target": "5", "model": "4", "before": "AGN to FLQ: A1+5=6 F, G7+"}
+{"step": 0, "id": "n_dice-val-4", "fam": "n_dice", "pos": 13, "n": 25, "p": 0.1273, "target": "1", "model": "^", "before": "Inner cube: (8 - 2)^3 = 2"}
+{"step": 0, "id": "n_analogy-val-4", "fam": "n_analogy", "pos": 29, "n": 79, "p": 0.1278, "target": "4", "model": "5", "before": "XF: Q17+5=22 V, T20+4=24 X, B2+"}
+{"step": 0, "id": "seating-2add4c6ce952", "fam": "seating", "pos": 123, "n": 235, "p": 0.1278, "target": "Le", "model": "Cl", "before": "\nClue 1: since Ravi is in seat 4, Harini must be in seat 5.\n"}
+{"step": 0, "id": "blood-cbbc66591632", "fam": "blood", "pos": 60, "n": 76, "p": 0.131, "target": " (", "model": "\n", "before": " son, so Gauri is Gaurav's wife.\nTherefore Gauri is Gaurav's wife."}
+{"step": 0, "id": "series-d49a5b436d39", "fam": "series", "pos": 6, "n": 112, "p": 0.1328, "target": " x", "model": " +", "before": "Rule: two operations alternate:"}
+{"step": 0, "id": "seating-847569c201f2", "fam": "seating", "pos": 105, "n": 310, "p": 0.1366, "target": "Ar", "model": "Cl", "before": "Clue 2: since Rohan is in seat 1, Kavya must be in seat 4.\n"}
+{"step": 0, "id": "series-17b17dbfcf4f", "fam": "series", "pos": 5, "n": 104, "p": 0.1387, "target": " the", "model": " ", "before": "Rule: each term is"}
+{"step": 0, "id": "h_coding-val-0", "fam": "h_coding", "pos": 11, "n": 166, "p": 0.1424, "target": "->", "model": "+", "before": "MARKET -> QCLSYJ: M13"}
+{"step": 0, "id": "coding-36dfd50e5d82", "fam": "coding", "pos": 190, "n": 212, "p": 0.1439, "target": " RO", "model": " ROC", "before": "2=11 K, C3+2=5 E, R18+2=20 T, giving"}
+{"step": 0, "id": "h_coding-val-8", "fam": "h_coding", "pos": 27, "n": 190, "p": 0.1461, "target": "2", "model": "1", "before": " -> VUGTQH: F O R E S T reversed is T S E R O F; T20+"}
+{"step": 0, "id": "scheduling-2460eca0fefd", "fam": "scheduling", "pos": 79, "n": 158, "p": 0.1471, "target": " Vik", "model": " Biology", "before": " Mon.\nc6: Ishaan cannot be on Fri, Vikram cannot be on Mon.\nc7:"}
+{"step": 0, "id": "h_coding-val-9", "fam": "h_coding", "pos": 12, "n": 159, "p": 0.1518, "target": "4", "model": "1", "before": "WINTER -> ALPUEQ: W23+"}
+{"step": 0, "id": "h_coding-val-4", "fam": "h_coding", "pos": 8, "n": 174, "p": 0.1533, "target": " R", "model": "2", "before": "TRAIN -> OJBSU: T"}
+{"step": 0, "id": "n_syllogism-val-5", "fam": "n_syllogism", "pos": 30, "n": 61, "p": 0.1537, "target": " not", "model": " wizards", "before": " are singers; All wizards are apples.\nAll singers are apples: counterexample with only these kinds: [singers,"}
+{"step": 0, "id": "n_count-val-8", "fam": "n_count", "pos": 16, "n": 46, "p": 0.1543, "target": " P", "model": " A", "before": "5 letters: 5! = 120.\nRepeats:"}
+{"step": 0, "id": "n_boxes-val-1", "fam": "n_boxes", "pos": 6, "n": 69, "p": 0.1558, "target": "black", "model": "red", "before": "green = 2.\n"}
+{"step": 0, "id": "seating-ba923fb0d199", "fam": "seating", "pos": 70, "n": 220, "p": 0.1588, "target": "4", "model": "1", "before": "3.\nDiya could only use the free seats 1, 2, 4 and 5; seats "}
+{"step": 0, "id": "h_scheduling-val-9", "fam": "h_scheduling", "pos": 120, "n": 170, "p": 0.1714, "target": " B", "model": " Drama", "before": " Mon.\nc2: Cooking = Mon.\nc4: Chess = Tue, Chennai = Tue.\nleft:"}
+{"step": 0, "id": "n_word_test-val-5", "fam": "n_word_test", "pos": 23, "n": 36, "p": 0.1752, "target": ",", "model": " =", "before": "Word:   P L A N E T\nSorted: A E L N P T\nSame place: N"}
+{"step": 0, "id": "calendar-d7518cd20d7d", "fam": "calendar", "pos": 15, "n": 68, "p": 0.1856, "target": "6", "model": "5", "before": "The 1st is a Friday, so the first Wednesday is the "}
+{"step": 0, "id": "n_route-val-4", "fam": "n_route", "pos": 37, "n": 72, "p": 0.189, "target": " El", "model": " Gar", "before": " Alton 0+4=4.\nFix Alton (4): Corby 4+5=9,"}
+{"step": 0, "id": "arith-4c7c9619aa9b", "fam": "arith", "pos": 27, "n": 39, "p": 0.1918, "target": "0", "model": " x", "before": " = runs / balls x 100 = 33 / 33 x 100 = 1"}
+{"step": 0, "id": "h_coding-val-6", "fam": "h_coding", "pos": 20, "n": 165, "p": 0.1968, "target": "+", "model": "-", "before": "GARDEN -> JFYMPA: G7+3=10 J, A1"}
+{"step": 0, "id": "seating-e1aed524b907", "fam": "seating", "pos": 72, "n": 264, "p": 0.1968, "target": "4", "model": "3", "before": "2, 3, 4 and 5; seat 1 would break clue 1; seats 2, "}
+{"step": 0, "id": "n_route-val-7", "fam": "n_route", "pos": 51, "n": 100, "p": 0.1969, "target": " Hilton", "model": " El", "before": "+20=20, Alton 0+17=17.\nFix Dalton (11):"}
+{"step": 0, "id": "series-c7863afee25c", "fam": "series", "pos": 0, "n": 159, "p": 0.1972, "target": "Compare", "model": "D", "before": ""}
+{"step": 0, "id": "n_knights-val-4", "fam": "n_knights", "pos": 105, "n": 128, "p": 0.1975, "target": " every", "model": " G", "before": "i's statement is false but Gauri is T. No.\nGauri=T Dev=F Yash=F:"}
+{"step": 0, "id": "h_seating-val-5", "fam": "h_seating", "pos": 100, "n": 266, "p": 0.2093, "target": "Im", "model": "S", "before": "): Yash = 4.\nc3 (Sneha=2): Karthik = 7.\n"}
+{"step": 0, "id": "n_one_truth-val-6", "fam": "n_one_truth", "pos": 13, "n": 78, "p": 0.2094, "target": " F", "model": " T", "before": "Need exactly 3 true.\nIf Elena: F T F"}
+{"step": 0, "id": "n_boxes-val-5", "fam": "n_boxes", "pos": 6, "n": 82, "p": 0.2189, "target": "grey", "model": "blue", "before": "pink = 3.\n"}
+{"step": 0, "id": "h_coding-val-7", "fam": "h_coding", "pos": 26, "n": 186, "p": 0.2189, "target": "3", "model": "1", "before": "LEY -> BHOODY: V A L L E Y reversed is Y E L L A V; Y25+"}
+{"step": 0, "id": "seating-6fa5bc8d50d4", "fam": "seating", "pos": 237, "n": 302, "p": 0.2196, "target": " (", "model": ",", "before": "5.\nClue 3: since Asha is in seat 5, Harini must be in seat 6"}
+{"step": 0, "id": "n_route-val-1", "fam": "n_route", "pos": 14, "n": 85, "p": 0.2209, "target": " Dalton", "model": " Barton", "before": "Start Alton = 0.\nFix Alton (0):"}
+{"step": 0, "id": "n_dice-val-9", "fam": "n_dice", "pos": 0, "n": 13, "p": 0.2219, "target": "Corner", "model": "Corner", "before": ""}
+{"step": 0, "id": "h_seating-val-3", "fam": "h_seating", "pos": 69, "n": 222, "p": 0.2241, "target": "1", "model": "4", "before": "3 rules out 6,7; c4 rules out 1; so Suresh = 2.\nc"}
+{"step": 0, "id": "blood-5c96a3186e35", "fam": "blood", "pos": 49, "n": 64, "p": 0.2242, "target": " (", "model": "\n", "before": " is Tanvi's father, so Arjun is Tanvi's brother.\nTherefore Arjun is Tanvi's brother."}
+{"step": 0, "id": "seating-23dc84cb0d46", "fam": "seating", "pos": 84, "n": 273, "p": 0.2337, "target": "2", "model": "3", "before": "1: since Karthik is in seat 1, Priya must be in seat 2.\nClue "}
+{"step": 0, "id": "blood-1e930a35ebc9", "fam": "blood", "pos": 20, "n": 108, "p": 0.2412, "target": "B", "model": "S", "before": "Chain of links: Bhavna - Suresh - Nisha - Aditya.\n"}
+{"step": 0, "id": "n_one_truth-val-9", "fam": "n_one_truth", "pos": 12, "n": 56, "p": 0.2509, "target": " F", "model": " T", "before": "Need exactly 1 true.\nIf Rahul: T F"}
+{"step": 0, "id": "n_word_test-val-4", "fam": "n_word_test", "pos": 11, "n": 30, "p": 0.2535, "target": " WINDOW", "model": " W", "before": "Order: ORANGE, RIVER, ROCKET,"}
+{"step": 0, "id": "n_knights-val-3", "fam": "n_knights", "pos": 23, "n": 122, "p": 0.2573, "target": " G", "model": " Neh", "before": "T = knight, F = knave. Try the cases.\nNeha=T Gaurav=T:"}
+{"step": 0, "id": "coding-d891049ec63e", "fam": "coding", "pos": 28, "n": 183, "p": 0.2583, "target": "apple", "model": "early", "before": " keeps one code, a word's code must appear in every statement containing that word and in no statement without it.\n'"}
+{"step": 0, "id": "n_dice-val-3", "fam": "n_dice", "pos": 0, "n": 30, "p": 0.2588, "target": "Face", "model": "Face", "before": ""}
+{"step": 0, "id": "n_one_truth-val-3", "fam": "n_one_truth", "pos": 12, "n": 61, "p": 0.2598, "target": " F", "model": " T", "before": "Need exactly 2 true.\nIf Yash: F"}
+{"step": 0, "id": "scheduling-210a4b5f1bef", "fam": "scheduling", "pos": 64, "n": 103, "p": 0.2687, "target": "5", "model": "2", "before": " in Tue/Wed.\nc6: Lucknow = Wed.\nc4: Farhan = Tue.\nc"}
+{"step": 0, "id": "n_chain-val-8", "fam": "n_chain", "pos": 49, "n": 64, "p": 0.2689, "target": " -", "model": " (-", "before": "9 = -6.\nZ = -6 - 5 = -11.\nB = -11 +"}
+{"step": 0, "id": "n_inequality-val-6", "fam": "n_inequality", "pos": 14, "n": 31, "p": 0.275, "target": " M", "model": " A", "before": "Chain: A > Q > M > G >= E.\nSo"}
+{"step": 0, "id": "n_dice-val-2", "fam": "n_dice", "pos": 0, "n": 13, "p": 0.2792, "target": "Corner", "model": "Corner", "before": ""}
+{"step": 0, "id": "n_knights-val-8", "fam": "n_knights", "pos": 25, "n": 169, "p": 0.2926, "target": " Sne", "model": " Maria", "before": "T = truth-teller, F = liar. Try the cases.\nMaria=T Sneha=T Kavya=T:"}
+{"step": 0, "id": "n_one_truth-val-2", "fam": "n_one_truth", "pos": 13, "n": 64, "p": 0.2942, "target": " F", "model": " T", "before": "Need exactly 2 true.\nIf Gauri: T"}
+{"step": 0, "id": "seating-e47556f7c099", "fam": "seating", "pos": 108, "n": 326, "p": 0.3028, "target": "Sw", "model": "Tan", "before": "ue 4: since Siddharth is in seat 1, Pooja must be in seat 2.\n"}
+{"step": 0, "id": "n_one_truth-val-7", "fam": "n_one_truth", "pos": 42, "n": 92, "p": 0.3038, "target": " F", "model": " T", "before": "3 true.\nIf Divya: T F T T F = 3 true.\nIf Dev: T T F"}
+{"step": 0, "id": "h_series-val-4", "fam": "h_series", "pos": 0, "n": 56, "p": 0.3046, "target": "Products", "model": "D", "before": ""}
+{"step": 0, "id": "n_boxes-val-2", "fam": "n_boxes", "pos": 18, "n": 82, "p": 0.3062, "target": "black", "model": "green", "before": "blue = 4.\ngrey: 4 + 1 = 5.\n"}
+{"step": 0, "id": "seating-e58e490c5fa3", "fam": "seating", "pos": 61, "n": 275, "p": 0.3072, "target": " seat", "model": " seats", "before": "oya could only use the free seats 1, 2, 3, 4, 5 and 6;"}
+{"step": 0, "id": "blood-2f515ff013c1", "fam": "blood", "pos": 60, "n": 87, "p": 0.3073, "target": " son", "model": " father", "before": ".\nThe father of Yash's grandson is Yash's son-in-law.\nThe man near the gate is the"}
+{"step": 0, "id": "n_dice-val-6", "fam": "n_dice", "pos": 0, "n": 32, "p": 0.3101, "target": "Face", "model": "Face", "before": ""}
+{"step": 0, "id": "n_ranking-val-9", "fam": "n_ranking", "pos": 188, "n": 198, "p": 0.319, "target": " Har", "model": " S", "before": " > Isha > Harini > Suresh > Aditya > Varun.\n4th from the end is"}
+{"step": 0, "id": "h_seating-val-9", "fam": "h_seating", "pos": 77, "n": 220, "p": 0.3286, "target": "6", "model": "2", "before": " 2,3,4,6,7; c2 rules out 3,4; c5 rules out "}
+{"step": 0, "id": "n_route-val-3", "fam": "n_route", "pos": 37, "n": 73, "p": 0.3324, "target": " Dalton", "model": " Far", "before": " Alton 0+18=18, Hilton 0+4=4.\nFix Hilton (4):"}
+{"step": 0, "id": "n_boxes-val-9", "fam": "n_boxes", "pos": 6, "n": 82, "p": 0.3384, "target": "red", "model": "blue", "before": "black = 3.\n"}
+{"step": 250, "id": "h_calendar-val-7", "fam": "h_calendar", "pos": 89, "n": 162, "p": 0.0, "target": "1", "model": "3", "before": " = 5.\n21 August 2048 to 11 January 2049: "}
+{"step": 250, "id": "h_calendar-val-9", "fam": "h_calendar", "pos": 93, "n": 190, "p": 0.0, "target": "2", "model": "3", "before": " 7 = 5.\n9 October 1997 to 9 July 1998: "}
+{"step": 250, "id": "h_direction-val-6", "fam": "h_direction", "pos": 97, "n": 135, "p": 0.0, "target": "North", "model": "Distance", "before": "0: (24, -10).\nEast 10: (34, -10).\n"}
+{"step": 250, "id": "h_calendar-val-4", "fam": "h_calendar", "pos": 83, "n": 170, "p": 0.0, "target": "7", "model": "3", "before": " = 3.\n25 October 2019 to 10 July 2020: "}
+{"step": 250, "id": "h_calendar-val-5", "fam": "h_calendar", "pos": 72, "n": 179, "p": 0.0, "target": "7", "model": "3", "before": " = 2.\n25 January 2015 to 11 January 2016: "}
+{"step": 250, "id": "h_calendar-val-6", "fam": "h_calendar", "pos": 91, "n": 179, "p": 0.0, "target": "1", "model": "3", "before": " = 3.\n13 July 2050 to 10 April 2051: "}
+{"step": 250, "id": "h_calendar-val-2", "fam": "h_calendar", "pos": 87, "n": 149, "p": 0.0001, "target": "2", "model": "3", "before": " 7 = 1.\n5 September 2048 to 4 October 2048: "}
+{"step": 250, "id": "h_coding-val-9", "fam": "h_coding", "pos": 0, "n": 159, "p": 0.0001, "target": "W", "model": "Compare", "before": ""}
+{"step": 250, "id": "h_series-val-9", "fam": "h_series", "pos": 13, "n": 76, "p": 0.0003, "target": " +", "model": ",", "before": "Compare with cubes: 125 = 5^3"}
+{"step": 250, "id": "h_coding-val-6", "fam": "h_coding", "pos": 0, "n": 165, "p": 0.0003, "target": "G", "model": "Compare", "before": ""}
+{"step": 250, "id": "h_coding-val-7", "fam": "h_coding", "pos": 0, "n": 186, "p": 0.0003, "target": "VAL", "model": "Compare", "before": ""}
+{"step": 250, "id": "n_analogy-val-4", "fam": "n_analogy", "pos": 0, "n": 79, "p": 0.0004, "target": "Q", "model": "Compare", "before": ""}
+{"step": 250, "id": "h_coding-val-5", "fam": "h_coding", "pos": 0, "n": 160, "p": 0.0004, "target": "VAL", "model": "Compare", "before": ""}
+{"step": 250, "id": "h_scheduling-val-2", "fam": "h_scheduling", "pos": 306, "n": 406, "p": 0.0004, "target": " Thu", "model": " Mon", "before": ": Tara in Wed/Thu.\nonly one left for Fri: Gaurav = Fri.\nonly one left for"}
+{"step": 250, "id": "n_analogy-val-1", "fam": "n_analogy", "pos": 0, "n": 77, "p": 0.0006, "target": "P", "model": "Compare", "before": ""}
+{"step": 250, "id": "h_coding-val-8", "fam": "h_coding", "pos": 0, "n": 190, "p": 0.0006, "target": "FORE", "model": "Compare", "before": ""}
+{"step": 250, "id": "h_direction-val-1", "fam": "h_direction", "pos": 60, "n": 149, "p": 0.0006, "target": "East", "model": "South", "before": "3).\nEast 2: (-1, -3).\nNorth 8: (-1, 5).\n"}
+{"step": 250, "id": "h_coding-val-4", "fam": "h_coding", "pos": 8, "n": 174, "p": 0.0007, "target": " R", "model": "2", "before": "TRAIN -> OJBSU: T"}
+{"step": 250, "id": "h_coding-val-0", "fam": "h_coding", "pos": 12, "n": 166, "p": 0.0008, "target": "N", "model": "Q", "before": "MARKET -> QCLSYJ: M13->"}
+{"step": 250, "id": "n_analogy-val-0", "fam": "n_analogy", "pos": 0, "n": 75, "p": 0.001, "target": "Z", "model": "Compare", "before": ""}
+{"step": 250, "id": "n_analogy-val-5", "fam": "n_analogy", "pos": 0, "n": 89, "p": 0.001, "target": "VC", "model": "Compare", "before": ""}
+{"step": 250, "id": "h_scheduling-val-7", "fam": "h_scheduling", "pos": 195, "n": 517, "p": 0.001, "target": " Har", "model": " Tan", "before": "Thu/Fri/Sat.\nc6: Tanvi in Wed/Thu/Fri/Sat.\nc7:"}
+{"step": 250, "id": "h_scheduling-val-0", "fam": "h_scheduling", "pos": 46, "n": 329, "p": 0.0013, "target": "3", "model": "2", "before": "1: Ravi in Mon/Tue/Wed/Thu, Drama in Tue/Wed/Thu/Fri.\nc"}
+{"step": 250, "id": "h_coding-val-2", "fam": "h_coding", "pos": 0, "n": 144, "p": 0.0016, "target": "T", "model": "Compare", "before": ""}
+{"step": 250, "id": "scheduling-676d93df4208", "fam": "scheduling", "pos": 45, "n": 165, "p": 0.0016, "target": "8", "model": "1", "before": " Manager = Fri.\nc1: Aditya cannot be on Wed, Tarun cannot be on Wed.\nc"}
+{"step": 250, "id": "h_scheduling-val-5", "fam": "h_scheduling", "pos": 168, "n": 256, "p": 0.0017, "target": " Chess", "model": " An", "before": ": Rohan in Tue/Wed/Thu, Music in Tue/Wed/Thu.\nonly one left for Mon:"}
+{"step": 250, "id": "scheduling-031c60696ebe", "fam": "scheduling", "pos": 29, "n": 65, "p": 0.0024, "target": "5", "model": "2", "before": " kind per day.\nc1: Siddharth = Tue.\nc3: Farhan = Wed.\nc"}
+{"step": 250, "id": "series-17b17dbfcf4f", "fam": "series", "pos": 32, "n": 104, "p": 0.0035, "target": "3", "model": "8", "before": " of the two terms before it.\nCheck on the known terms: 4 + 8 = 12; "}
+{"step": 250, "id": "h_series-val-7", "fam": "h_series", "pos": 0, "n": 53, "p": 0.0037, "target": "Each", "model": "D", "before": ""}
+{"step": 250, "id": "coding-7114559f0ca6", "fam": "coding", "pos": 126, "n": 169, "p": 0.0039, "target": "U", "model": "G", "before": " for each number (read the letter counting from Z): 25->25->B, 6->6->"}
+{"step": 250, "id": "series-e02f5cdda92d", "fam": "series", "pos": 84, "n": 175, "p": 0.0043, "target": "7", "model": "5", "before": " 3 = 37; 5th term should be 37 x 2 + 3 = 7"}
+{"step": 250, "id": "n_word_test-val-9", "fam": "n_word_test", "pos": 2, "n": 21, "p": 0.0047, "target": " A", "model": " E", "before": "Sorted:"}
+{"step": 250, "id": "coding-bb09b0c8fa02", "fam": "coding", "pos": 163, "n": 189, "p": 0.0047, "target": "6", "model": "7", "before": " (number of letters).\nNow HORSE: 8+15+18+19+5 = "}
+{"step": 250, "id": "h_arith-val-4", "fam": "h_arith", "pos": 62, "n": 78, "p": 0.0059, "target": "2", "model": "3", "before": " 72 = 279.\n92 x 100 / 279 = 3"}
+{"step": 250, "id": "h_scheduling-val-3", "fam": "h_scheduling", "pos": 149, "n": 268, "p": 0.0067, "target": " =", "model": " in", "before": "/Wed.\nc9: Pune in Mon/Tue, Jaipur in Tue/Wed.\nc1: Chess"}
+{"step": 250, "id": "arith-5a5757e7ab42", "fam": "arith", "pos": 91, "n": 128, "p": 0.0076, "target": "2", "model": "1", "before": "80 = 276.\nBalls left = 6 x 50 - 60 = "}
+{"step": 250, "id": "seating-93f522ad7a31", "fam": "seating", "pos": 83, "n": 383, "p": 0.0088, "target": " can", "model": " could", "before": "2: since Neha is in seat 1, Imran must be in seat 5.\nSiddharth"}
+{"step": 250, "id": "n_route-val-8", "fam": "n_route", "pos": 65, "n": 82, "p": 0.0094, "target": ".", "model": ",", "before": "+23=23.\nFix Elmsley (13): Dalton 13+6=19"}
+{"step": 250, "id": "h_scheduling-val-4", "fam": "h_scheduling", "pos": 70, "n": 239, "p": 0.0094, "target": " Security", "model": " Logistics", "before": "\nc5: Logistics in Mon/Tue/Wed, Kochi in Tue/Wed/Thu.\nc4:"}
+{"step": 250, "id": "n_dice-val-4", "fam": "n_dice", "pos": 13, "n": 25, "p": 0.0148, "target": "1", "model": "^", "before": "Inner cube: (8 - 2)^3 = 2"}
+{"step": 250, "id": "h_seating-val-4", "fam": "h_seating", "pos": 31, "n": 293, "p": 0.0153, "target": "An", "model": "c", "before": " in seat 1; clockwise = left.\nc7 (Harini=1): Yash = 2.\n"}
+{"step": 250, "id": "coding-b003dd1a73be", "fam": "coding", "pos": 0, "n": 204, "p": 0.0176, "target": "Plain", "model": "Use", "before": ""}
+{"step": 250, "id": "h_scheduling-val-8", "fam": "h_scheduling", "pos": 357, "n": 398, "p": 0.0185, "target": "9", "model": "5", "before": "jun = Sat.\nc3: Karthik = Mon.\nc6: Zoya = Fri.\nc"}
+{"step": 250, "id": "h_seating-val-2", "fam": "h_seating", "pos": 45, "n": 159, "p": 0.0186, "target": "Le", "model": "R", "before": "anya=1): Rahul = 3.\nc4 (Rahul=3): Harsh = 6.\n"}
+{"step": 250, "id": "n_syllogism-val-2", "fam": "n_syllogism", "pos": 76, "n": 100, "p": 0.0192, "target": "po", "model": "not", "before": "2) All poets are pilots: counterexample with only these kinds: [poets, not chairs, not pilots] ["}
+{"step": 250, "id": "series-6809dfc54214", "fam": "series", "pos": 0, "n": 168, "p": 0.0197, "target": "Terms", "model": "Rule", "before": ""}
+{"step": 250, "id": "h_calendar-val-8", "fam": "h_calendar", "pos": 81, "n": 139, "p": 0.0237, "target": "6", "model": "9", "before": " = 4.\n3 October 2038 to 19 October 2038: 1"}
+{"step": 250, "id": "n_route-val-5", "fam": "n_route", "pos": 50, "n": 81, "p": 0.0276, "target": " no", "model": " Far", "before": "0+18=18, Dalton 0+20=20.\nFix Hilton (10):"}
+{"step": 250, "id": "h_series-val-6", "fam": "h_series", "pos": 41, "n": 75, "p": 0.0293, "target": ".", "model": ",", "before": " 134 = 5^3 + 9, 225 = 6^3 + 9"}
+{"step": 250, "id": "coding-def0a8f42d69", "fam": "coding", "pos": 167, "n": 194, "p": 0.03, "target": "7", "model": "1", "before": " (number of letters).\nNow CARPET: 24+26+9+11+22+"}
+{"step": 250, "id": "n_analogy-val-7", "fam": "n_analogy", "pos": 0, "n": 69, "p": 0.0301, "target": "AG", "model": "Compare", "before": ""}
+{"step": 250, "id": "scheduling-ddb97dc47858", "fam": "scheduling", "pos": 96, "n": 123, "p": 0.0316, "target": " in", "model": " =", "before": "c4: Rahul in Mon/Tue, Engineer in Tue/Wed.\nc8: Engineer = Wed, Nisha"}
+{"step": 250, "id": "h_seating-val-7", "fam": "h_seating", "pos": 47, "n": 201, "p": 0.0346, "target": "R", "model": "I", "before": "1): Pooja = 3.\nc3 (Swati=1): Tarun = 2.\n"}
+{"step": 250, "id": "coding-d891049ec63e", "fam": "coding", "pos": 127, "n": 183, "p": 0.0362, "target": " and", "model": " also", "before": "us', 'zi', 'mus', 'sal'. 'sal' is already the code for 'apple'. 'mus'"}
+{"step": 250, "id": "n_word_test-val-5", "fam": "n_word_test", "pos": 23, "n": 36, "p": 0.0363, "target": ",", "model": " =", "before": "Word:   P L A N E T\nSorted: A E L N P T\nSame place: N"}
+{"step": 250, "id": "h_seating-val-6", "fam": "h_seating", "pos": 153, "n": 279, "p": 0.037, "target": "Pr", "model": "I", "before": "; so Aditya = 5.\nc1 (Aditya=5): Wei = 8.\n"}
+{"step": 250, "id": "n_boxes-val-8", "fam": "n_boxes", "pos": 18, "n": 82, "p": 0.0378, "target": "grey", "model": "pink", "before": "blue = 1.\ngreen: 1 + 2 = 3.\n"}
+{"step": 250, "id": "h_scheduling-val-1", "fam": "h_scheduling", "pos": 251, "n": 343, "p": 0.0438, "target": "3", "model": "2", "before": "c6: Logistics = Wed.\nc9: Marketing in Tue/Thu, Grace in Wed/Fri.\nc"}
+{"step": 250, "id": "n_knights-val-7", "fam": "n_knights", "pos": 75, "n": 148, "p": 0.0443, "target": " Z", "model": " R", "before": " Yash's statement is false but Yash is T. No.\nYash=T Ravi=F Zoya=T:"}
+{"step": 250, "id": "n_analogy-val-6", "fam": "n_analogy", "pos": 0, "n": 82, "p": 0.0451, "target": "SK", "model": "Compare", "before": ""}
+{"step": 250, "id": "blood-1ac512404997", "fam": "blood", "pos": 17, "n": 94, "p": 0.0478, "target": "R", "model": "Pri", "before": "Chain of links: Ravi - Priya - Swati - Nikhil.\n"}
+{"step": 250, "id": "scheduling-e58ab71cc553", "fam": "scheduling", "pos": 54, "n": 207, "p": 0.0491, "target": "5", "model": "1", "before": " Leela in Tue/Thu/Fri.\nc3: Pooja in Mon/Wed/Thu.\nc"}
+{"step": 250, "id": "h_blood-val-3", "fam": "h_blood", "pos": 1, "n": 80, "p": 0.0511, "target": ":", "model": " of", "before": "Chain"}
+{"step": 250, "id": "scheduling-2460eca0fefd", "fam": "scheduling", "pos": 125, "n": 158, "p": 0.0534, "target": "left", "model": "c", "before": " Wed, Physics = Thu.\nc3: Manav = Wed.\nc4: Neha = Thu.\n"}
+{"step": 250, "id": "n_knights-val-1", "fam": "n_knights", "pos": 252, "n": 386, "p": 0.0541, "target": " Pri", "model": " every", "before": " statement is false but Priya is T. No.\nPriya=F Hana=T Harini=T Asha=T:"}
+{"step": 250, "id": "blood-07772ca2b9a7", "fam": "blood", "pos": 73, "n": 165, "p": 0.0547, "target": "G", "model": "Div", "before": "ya is Yash's wife and Yash is Vikram's father, so Diya is Vikram's mother.\n"}
+{"step": 250, "id": "n_analogy-val-8", "fam": "n_analogy", "pos": 25, "n": 88, "p": 0.0556, "target": "6", "model": "2", "before": "ZYK to AEO: Z26+1=27-26=1 A, Y25+"}
+{"step": 250, "id": "h_scheduling-val-6", "fam": "h_scheduling", "pos": 143, "n": 219, "p": 0.0576, "target": "4", "model": "6", "before": ", Isha = Fri.\nc2: Rohan = Sat.\nc5: Hindi = Thu.\nc"}
+{"step": 250, "id": "series-d49a5b436d39", "fam": "series", "pos": 0, "n": 112, "p": 0.0596, "target": "Rule", "model": "Alternate", "before": ""}
+{"step": 250, "id": "n_dice-val-6", "fam": "n_dice", "pos": 0, "n": 32, "p": 0.0663, "target": "Face", "model": "Edges", "before": ""}
+{"step": 250, "id": "coding-c0faf2edcf78", "fam": "coding", "pos": 272, "n": 329, "p": 0.0677, "target": " I", "model": " IL", "before": ", O15->L12, O15->L12, T20->G7, giving"}
+{"step": 250, "id": "n_dice-val-3", "fam": "n_dice", "pos": 0, "n": 30, "p": 0.0679, "target": "Face", "model": "Edges", "before": ""}
+{"step": 250, "id": "n_syllogism-val-5", "fam": "n_syllogism", "pos": 37, "n": 61, "p": 0.0757, "target": "s", "model": "not", "before": ".\nAll singers are apples: counterexample with only these kinds: [singers, not wizards, not apples] ["}
+{"step": 250, "id": "coding-791a923d66f1", "fam": "coding", "pos": 13, "n": 319, "p": 0.0773, "target": "In", "model": "Compare", "before": "Work out the rule from MONKEY -> CIORSQ.\n"}
+{"step": 250, "id": "n_knights-val-8", "fam": "n_knights", "pos": 121, "n": 169, "p": 0.0799, "target": " Sne", "model": " every", "before": "=F: Maria's statement is false but Maria is T. No.\nMaria=F Sneha=T Kavya=T:"}
+{"step": 250, "id": "calendar-d94b53c06783", "fam": "calendar", "pos": 88, "n": 308, "p": 0.0836, "target": " (", "model": ",", "before": " year from 1965 to 1975: 1968, 1972"}
+{"step": 250, "id": "blood-53c3e2fc9980", "fam": "blood", "pos": 28, "n": 136, "p": 0.0842, "target": " sister", "model": " sibling", "before": ": Varun - Nisha - Kavya - Meera - Fatima.\nKavya is Meera's"}
+{"step": 250, "id": "n_boxes-val-5", "fam": "n_boxes", "pos": 6, "n": 82, "p": 0.0844, "target": "grey", "model": "blue", "before": "pink = 3.\n"}
+{"step": 250, "id": "seating-6fa5bc8d50d4", "fam": "seating", "pos": 237, "n": 302, "p": 0.0851, "target": " (", "model": ".", "before": "5.\nClue 3: since Asha is in seat 5, Harini must be in seat 6"}
+{"step": 250, "id": "seating-e1aed524b907", "fam": "seating", "pos": 138, "n": 264, "p": 0.0863, "target": " seat", "model": " seats", "before": " must be in seat 2.\nTarun could only use the free seats 1, 4 and 5;"}
+{"step": 250, "id": "scheduling-8d40b52c51e4", "fam": "scheduling", "pos": 47, "n": 77, "p": 0.0868, "target": "6", "model": "7", "before": " = Tue.\nc4: Chess = Wed.\nc1: Yoga = Thu, Drama = Fri.\nc"}
+{"step": 250, "id": "h_series-val-4", "fam": "h_series", "pos": 0, "n": 56, "p": 0.0887, "target": "Products", "model": "D", "before": ""}
+{"step": 250, "id": "series-fe544fbfe4c6", "fam": "series", "pos": 57, "n": 148, "p": 0.09, "target": "6", "model": "1", "before": " 7; 4 + 7 = 11; 7 + 11 = 18; "}
+{"step": 250, "id": "calendar-18667b9b960c", "fam": "calendar", "pos": 158, "n": 229, "p": 0.0901, "target": ".", "model": ",", "before": ", 209, 239, 270, 301, 321"}
+{"step": 250, "id": "h_direction-val-3", "fam": "h_direction", "pos": 89, "n": 135, "p": 0.0901, "target": "East", "model": "West", "before": ").\nEast 12: (2, -1).\nNorth 5: (2, 4).\n"}
+{"step": 250, "id": "scheduling-123e5880cd35", "fam": "scheduling", "pos": 68, "n": 125, "p": 0.0947, "target": " Fri", "model": " Thu", "before": "/Thu/Fri.\nc3: Kochi in Wed/Thu/Fri.\nc4: Kochi ="}
+{"step": 250, "id": "n_knights-val-6", "fam": "n_knights", "pos": 115, "n": 167, "p": 0.0951, "target": " Tar", "model": " Ad", "before": " is false but Swati is T. No.\nAditi=T Swati=T Shreya=F Tarun=F:"}
+{"step": 250, "id": "calendar-f7a6eaa69495", "fam": "calendar", "pos": 303, "n": 340, "p": 0.1001, "target": "5", "model": "1", "before": "244, 250. Total = 250; 250 mod 7 = "}
+{"step": 250, "id": "seating-74dbc96e8b44", "fam": "seating", "pos": 83, "n": 301, "p": 0.1051, "target": "2", "model": "3", "before": "4: since Arjun is in seat 1, Bhavna must be in seat 7.\nClue "}
+{"step": 250, "id": "h_blood-val-8", "fam": "h_blood", "pos": 1, "n": 116, "p": 0.1144, "target": ":", "model": " of", "before": "Chain"}
+{"step": 250, "id": "h_seating-val-8", "fam": "h_seating", "pos": 113, "n": 247, "p": 0.118, "target": "4", "model": "1", "before": "): Rahul = 3.\nHana: free 1,2,4,5; c2 rules out "}
+{"step": 250, "id": "coding-36dfd50e5d82", "fam": "coding", "pos": 190, "n": 212, "p": 0.1251, "target": " RO", "model": " ROC", "before": "2=11 K, C3+2=5 E, R18+2=20 T, giving"}
+{"step": 250, "id": "h_blood-val-1", "fam": "h_blood", "pos": 1, "n": 72, "p": 0.1277, "target": ":", "model": " of", "before": "Chain"}
+{"step": 250, "id": "calendar-098298510ca3", "fam": "calendar", "pos": 226, "n": 288, "p": 0.1278, "target": "1", "model": "0", "before": "32, 141. Total = 141 days; 141 mod 7 = "}
+{"step": 250, "id": "n_route-val-7", "fam": "n_route", "pos": 51, "n": 100, "p": 0.1319, "target": " Hilton", "model": " El", "before": "+20=20, Alton 0+17=17.\nFix Dalton (11):"}
+{"step": 250, "id": "calendar-d55303a31c7c", "fam": "calendar", "pos": 272, "n": 329, "p": 0.1332, "target": "6", "model": "5", "before": "34, 244. Total = 244 days; 244 mod 7 = "}
+{"step": 250, "id": "n_count-val-8", "fam": "n_count", "pos": 16, "n": 46, "p": 0.1401, "target": " P", "model": " A", "before": "5 letters: 5! = 120.\nRepeats:"}
+{"step": 250, "id": "seating-e58e490c5fa3", "fam": "seating", "pos": 61, "n": 275, "p": 0.1479, "target": " seat", "model": " seats", "before": "oya could only use the free seats 1, 2, 3, 4, 5 and 6;"}
+{"step": 250, "id": "n_syllogism-val-7", "fam": "n_syllogism", "pos": 75, "n": 99, "p": 0.153, "target": "pil", "model": "not", "before": "2) All pilots are wizards: counterexample with only these kinds: [pilots, not roses, not wizards] ["}
+{"step": 250, "id": "h_seating-val-1", "fam": "h_seating", "pos": 47, "n": 159, "p": 0.153, "target": "Ar", "model": "N", "before": "): Shreya = 3.\nc4 (Shreya=3): Asha = 2.\n"}
+{"step": 250, "id": "scheduling-4dcca846eed2", "fam": "scheduling", "pos": 28, "n": 93, "p": 0.1645, "target": "4", "model": "2", "before": " each kind per day.\nc1: Tanvi = Tue.\nc3: Lucknow = Wed.\nc"}
+{"step": 250, "id": "seating-23dc84cb0d46", "fam": "seating", "pos": 84, "n": 273, "p": 0.1688, "target": "2", "model": "3", "before": "1: since Karthik is in seat 1, Priya must be in seat 2.\nClue "}
+{"step": 250, "id": "h_blood-val-2", "fam": "h_blood", "pos": 1, "n": 76, "p": 0.1689, "target": ":", "model": " of", "before": "Chain"}
+{"step": 250, "id": "calendar-d7518cd20d7d", "fam": "calendar", "pos": 15, "n": 68, "p": 0.1699, "target": "6", "model": "4", "before": "The 1st is a Friday, so the first Wednesday is the "}
+{"step": 250, "id": "n_route-val-4", "fam": "n_route", "pos": 37, "n": 72, "p": 0.1706, "target": " El", "model": " Gar", "before": " Alton 0+4=4.\nFix Alton (4): Corby 4+5=9,"}
+{"step": 250, "id": "n_word_test-val-4", "fam": "n_word_test", "pos": 11, "n": 30, "p": 0.1709, "target": " WINDOW", "model": " W", "before": "Order: ORANGE, RIVER, ROCKET,"}
+{"step": 250, "id": "h_direction-val-8", "fam": "h_direction", "pos": 84, "n": 159, "p": 0.1733, "target": "West", "model": "East", "before": "13: (-10, -12).\nSouth 2: (-10, -14).\n"}
+{"step": 250, "id": "h_seating-val-3", "fam": "h_seating", "pos": 86, "n": 222, "p": 0.1749, "target": "3", "model": "2", "before": "uresh = 2.\nc1 (Suresh=2): Karthik = 7.\nc"}
+{"step": 250, "id": "h_seating-val-9", "fam": "h_seating", "pos": 107, "n": 220, "p": 0.1805, "target": "c", "model": "Me", "before": " Siddharth = 2.\nc6 (Siddharth=2): Neha = 6.\n"}
+{"step": 250, "id": "n_clock-val-3", "fam": "n_clock", "pos": 1, "n": 18, "p": 0.1898, "target": " x", "model": "1", "before": "2"}
+{"step": 250, "id": "h_blood-val-9", "fam": "h_blood", "pos": 1, "n": 78, "p": 0.2043, "target": ":", "model": " of", "before": "Chain"}
+{"step": 250, "id": "seating-ba923fb0d199", "fam": "seating", "pos": 70, "n": 220, "p": 0.2109, "target": "4", "model": "2", "before": "3.\nDiya could only use the free seats 1, 2, 4 and 5; seats "}
+{"step": 250, "id": "calendar-5226c0454003", "fam": "calendar", "pos": 20, "n": 87, "p": 0.212, "target": "1", "model": "0", "before": "After the first leg (4 hours 35 minutes): 05:25 -> "}
+{"step": 250, "id": "n_one_truth-val-6", "fam": "n_one_truth", "pos": 11, "n": 78, "p": 0.2156, "target": " T", "model": " F", "before": "Need exactly 3 true.\nIf Elena: F"}
+{"step": 250, "id": "seating-2f62a6a65928", "fam": "seating", "pos": 73, "n": 289, "p": 0.2185, "target": "I", "model": "Who", "before": "Clue 4: since Tarun is in seat 3, Gauri must be in seat 5.\n"}
+{"step": 250, "id": "n_boxes-val-1", "fam": "n_boxes", "pos": 6, "n": 69, "p": 0.2218, "target": "black", "model": "red", "before": "green = 2.\n"}
+{"step": 250, "id": "n_route-val-9", "fam": "n_route", "pos": 83, "n": 111, "p": 0.2253, "target": ".", "model": ",", "before": " Hilton (13): Farley 13+3=16, Dalton 13+4=17"}
+{"step": 250, "id": "n_syllogism-val-8", "fam": "n_syllogism", "pos": 32, "n": 112, "p": 0.226, "target": "not", "model": "app", "before": "; Some pens are not farmers.\n(1) Some apples are not farmers: counterexample with only these kinds: ["}
+{"step": 250, "id": "n_syllogism-val-0", "fam": "n_syllogism", "pos": 39, "n": 109, "p": 0.2267, "target": "d", "model": "not", "before": "(1) No pilots are dancers: counterexample with only these kinds: [dancers, robots, not pilots] ["}
+{"step": 250, "id": "coding-b1a6e6cd7496", "fam": "coding", "pos": 47, "n": 319, "p": 0.2273, "target": "2", "model": "4", "before": " alphabet positions (A=1, ..., Z=26).\nP=16->34 (2x+"}
+{"step": 250, "id": "n_one_truth-val-9", "fam": "n_one_truth", "pos": 24, "n": 56, "p": 0.2281, "target": " F", "model": " T", "before": "Need exactly 1 true.\nIf Rahul: T F F = 1 true. Fits.\nIf Dev:"}
+{"step": 250, "id": "n_boxes-val-9", "fam": "n_boxes", "pos": 6, "n": 82, "p": 0.2297, "target": "red", "model": "blue", "before": "black = 3.\n"}
+{"step": 250, "id": "blood-1e930a35ebc9", "fam": "blood", "pos": 20, "n": 108, "p": 0.2301, "target": "B", "model": "S", "before": "Chain of links: Bhavna - Suresh - Nisha - Aditya.\n"}
+{"step": 250, "id": "coding-930ee4006529", "fam": "coding", "pos": 159, "n": 162, "p": 0.233, "target": "ILL", "model": "ILLA", "before": "1->1->A, 7->7->G, 5->5->E.\nANSWER: V"}
+{"step": 250, "id": "n_clock-val-5", "fam": "n_clock", "pos": 1, "n": 18, "p": 0.2351, "target": " x", "model": "8", "before": "2"}
+{"step": 250, "id": "h_seating-val-5", "fam": "h_seating", "pos": 100, "n": 266, "p": 0.2408, "target": "Im", "model": "S", "before": "): Yash = 4.\nc3 (Sneha=2): Karthik = 7.\n"}
+{"step": 250, "id": "series-c7863afee25c", "fam": "series", "pos": 0, "n": 159, "p": 0.2459, "target": "Compare", "model": "D", "before": ""}
+{"step": 250, "id": "scheduling-210a4b5f1bef", "fam": "scheduling", "pos": 64, "n": 103, "p": 0.259, "target": "5", "model": "2", "before": " in Tue/Wed.\nc6: Lucknow = Wed.\nc4: Farhan = Tue.\nc"}
+{"step": 250, "id": "h_blood-val-6", "fam": "h_blood", "pos": 1, "n": 114, "p": 0.2598, "target": ":", "model": " of", "before": "Chain"}
+{"step": 250, "id": "n_chain-val-8", "fam": "n_chain", "pos": 49, "n": 64, "p": 0.2628, "target": " -", "model": " (-", "before": "9 = -6.\nZ = -6 - 5 = -11.\nB = -11 +"}
+{"step": 250, "id": "seating-e47556f7c099", "fam": "seating", "pos": 108, "n": 326, "p": 0.2685, "target": "Sw", "model": "Tan", "before": "ue 4: since Siddharth is in seat 1, Pooja must be in seat 2.\n"}
+{"step": 250, "id": "n_knights-val-2", "fam": "n_knights", "pos": 129, "n": 178, "p": 0.2694, "target": " Roh", "model": " every", "before": "han's statement is false but Farhan is T. No.\nFarhan=F Rohan=T Gauri=T:"}
+{"step": 250, "id": "h_series-val-8", "fam": "h_series", "pos": 2, "n": 75, "p": 0.272, "target": ":", "model": " between", "before": "Differences"}
+{"step": 250, "id": "n_inequality-val-8", "fam": "n_inequality", "pos": 9, "n": 31, "p": 0.272, "target": " >", "model": " >=", "before": "Chain: C > A >= T >= B"}
+{"step": 250, "id": "seating-31c6f621560e", "fam": "seating", "pos": 114, "n": 271, "p": 0.2778, "target": "6", "model": "2", "before": "2, 3, 5 and 6; seats 3 and 5 would break clue 1; seat "}
+{"step": 250, "id": "n_ranking-val-9", "fam": "n_ranking", "pos": 188, "n": 198, "p": 0.2807, "target": " Har", "model": " S", "before": " > Isha > Harini > Suresh > Aditya > Varun.\n4th from the end is"}
+{"step": 250, "id": "h_scheduling-val-9", "fam": "h_scheduling", "pos": 107, "n": 170, "p": 0.2868, "target": "4", "model": "6", "before": "left: Pune = Thu.\nc5: Meera = Mon.\nc2: Cooking = Mon.\nc"}
+{"step": 250, "id": "h_series-val-5", "fam": "h_series", "pos": 34, "n": 55, "p": 0.2898, "target": "4", "model": "7", "before": ": 5 + 11 = 16, 11 + 16 = 27.\n"}
+{"step": 250, "id": "n_one_truth-val-2", "fam": "n_one_truth", "pos": 13, "n": 64, "p": 0.294, "target": " F", "model": " T", "before": "Need exactly 2 true.\nIf Gauri: T"}
+{"step": 250, "id": "n_one_truth-val-4", "fam": "n_one_truth", "pos": 11, "n": 77, "p": 0.2967, "target": " T", "model": " F", "before": "Need exactly 1 true.\nIf Kabir:"}
+{"step": 250, "id": "n_one_truth-val-8", "fam": "n_one_truth", "pos": 43, "n": 79, "p": 0.2971, "target": " T", "model": " F", "before": "4 true.\nIf Priya: T T T T = 4 true.\nIf Varun: F F F"}
+{"step": 250, "id": "blood-6a611ff720f1", "fam": "blood", "pos": 116, "n": 131, "p": 0.3103, "target": " (", "model": "\n", "before": " is Vikram's son, so Meera is Vikram's wife.\nTherefore Meera is Vikram's wife."}
+{"step": 250, "id": "scheduling-579966799269", "fam": "scheduling", "pos": 58, "n": 91, "p": 0.3147, "target": " Designer", "model": " Im", "before": "\nc2: Swati = Thu.\nc4: Analyst = Mon, Varun = Mon.\nleft:"}
+{"step": 250, "id": "n_knights-val-4", "fam": "n_knights", "pos": 105, "n": 128, "p": 0.3172, "target": " every", "model": " G", "before": "i's statement is false but Gauri is T. No.\nGauri=T Dev=F Yash=F:"}
+{"step": 250, "id": "n_route-val-1", "fam": "n_route", "pos": 14, "n": 85, "p": 0.3181, "target": " Dalton", "model": " Barton", "before": "Start Alton = 0.\nFix Alton (0):"}
+{"step": 250, "id": "h_blood-val-0", "fam": "h_blood", "pos": 1, "n": 113, "p": 0.3346, "target": ":", "model": " of", "before": "Chain"}
+{"step": 250, "id": "h_seating-val-0", "fam": "h_seating", "pos": 108, "n": 214, "p": 0.3348, "target": "5", "model": "3", "before": "): Divya = 4.\nAarav: free 1,3,5; c3 rules out "}
+{"step": 250, "id": "seating-477446ca549a", "fam": "seating", "pos": 93, "n": 209, "p": 0.3522, "target": "4", "model": "5", "before": " 3.\nDev could only use the free seats 1, 4 and 5; seats 1 and "}
+{"step": 250, "id": "n_knights-val-3", "fam": "n_knights", "pos": 73, "n": 122, "p": 0.3623, "target": " Neh", "model": " every", "before": ": Neha's statement is false but Neha is T. No.\nNeha=F Gaurav=T:"}
+{"step": 250, "id": "h_blood-val-4", "fam": "h_blood", "pos": 162, "n": 170, "p": 0.3692, "target": " niece", "model": " niece", "before": "Gauri is Manav's cousin; Manav is Yash's son; so Gauri is Yash's"}
+{"step": 500, "id": "h_calendar-val-2", "fam": "h_calendar", "pos": 87, "n": 149, "p": 0.0, "target": "2", "model": "3", "before": " 7 = 1.\n5 September 2048 to 4 October 2048: "}
+{"step": 500, "id": "h_coding-val-9", "fam": "h_coding", "pos": 0, "n": 159, "p": 0.0, "target": "W", "model": "Compare", "before": ""}
+{"step": 500, "id": "h_calendar-val-7", "fam": "h_calendar", "pos": 89, "n": 162, "p": 0.0, "target": "1", "model": "3", "before": " = 5.\n21 August 2048 to 11 January 2049: "}
+{"step": 500, "id": "h_calendar-val-9", "fam": "h_calendar", "pos": 93, "n": 190, "p": 0.0, "target": "2", "model": "3", "before": " 7 = 5.\n9 October 1997 to 9 July 1998: "}
+{"step": 500, "id": "h_calendar-val-4", "fam": "h_calendar", "pos": 83, "n": 170, "p": 0.0, "target": "7", "model": "3", "before": " = 3.\n25 October 2019 to 10 July 2020: "}
+{"step": 500, "id": "h_calendar-val-5", "fam": "h_calendar", "pos": 72, "n": 179, "p": 0.0, "target": "7", "model": "3", "before": " = 2.\n25 January 2015 to 11 January 2016: "}
+{"step": 500, "id": "h_calendar-val-6", "fam": "h_calendar", "pos": 91, "n": 179, "p": 0.0, "target": "1", "model": "3", "before": " = 3.\n13 July 2050 to 10 April 2051: "}
+{"step": 500, "id": "h_direction-val-8", "fam": "h_direction", "pos": 110, "n": 159, "p": 0.0, "target": "North", "model": "East", "before": " 6: (-16, -14).\nSouth 2: (-16, -16).\n"}
+{"step": 500, "id": "n_analogy-val-1", "fam": "n_analogy", "pos": 0, "n": 77, "p": 0.0001, "target": "P", "model": "Compare", "before": ""}
+{"step": 500, "id": "n_analogy-val-4", "fam": "n_analogy", "pos": 0, "n": 79, "p": 0.0001, "target": "Q", "model": "Compare", "before": ""}
+{"step": 500, "id": "n_analogy-val-5", "fam": "n_analogy", "pos": 0, "n": 89, "p": 0.0001, "target": "VC", "model": "Compare", "before": ""}
+{"step": 500, "id": "h_coding-val-6", "fam": "h_coding", "pos": 0, "n": 165, "p": 0.0001, "target": "G", "model": "Compare", "before": ""}
+{"step": 500, "id": "h_coding-val-8", "fam": "h_coding", "pos": 9, "n": 190, "p": 0.0001, "target": " O", "model": "6", "before": "FOREST -> VUGTQH: F"}
+{"step": 500, "id": "h_coding-val-4", "fam": "h_coding", "pos": 8, "n": 174, "p": 0.0002, "target": " R", "model": "2", "before": "TRAIN -> OJBSU: T"}
+{"step": 500, "id": "h_coding-val-7", "fam": "h_coding", "pos": 0, "n": 186, "p": 0.0002, "target": "VAL", "model": "Compare", "before": ""}
+{"step": 500, "id": "h_coding-val-5", "fam": "h_coding", "pos": 0, "n": 160, "p": 0.0003, "target": "VAL", "model": "Compare", "before": ""}
+{"step": 500, "id": "h_coding-val-2", "fam": "h_coding", "pos": 0, "n": 144, "p": 0.0004, "target": "T", "model": "Compare", "before": ""}
+{"step": 500, "id": "n_word_test-val-9", "fam": "n_word_test", "pos": 2, "n": 21, "p": 0.0005, "target": " A", "model": " E", "before": "Sorted:"}
+{"step": 500, "id": "h_coding-val-0", "fam": "h_coding", "pos": 12, "n": 166, "p": 0.0005, "target": "N", "model": "Q", "before": "MARKET -> QCLSYJ: M13->"}
+{"step": 500, "id": "h_scheduling-val-2", "fam": "h_scheduling", "pos": 179, "n": 406, "p": 0.0005, "target": "3", "model": "5", "before": "hopal in Tue/Wed/Thu/Fri.\nc7: Wei in Tue/Wed/Thu.\nc"}
+{"step": 500, "id": "n_analogy-val-0", "fam": "n_analogy", "pos": 0, "n": 75, "p": 0.0006, "target": "Z", "model": "Compare", "before": ""}
+{"step": 500, "id": "h_direction-val-6", "fam": "h_direction", "pos": 114, "n": 135, "p": 0.0021, "target": "1", "model": "3", "before": "34, -10).\nNorth 10: (34, 0).\nDistance = sqrt("}
+{"step": 500, "id": "scheduling-676d93df4208", "fam": "scheduling", "pos": 45, "n": 165, "p": 0.0021, "target": "8", "model": "1", "before": " Manager = Fri.\nc1: Aditya cannot be on Wed, Tarun cannot be on Wed.\nc"}
+{"step": 500, "id": "n_syllogism-val-2", "fam": "n_syllogism", "pos": 76, "n": 100, "p": 0.0036, "target": "po", "model": "not", "before": "2) All poets are pilots: counterexample with only these kinds: [poets, not chairs, not pilots] ["}
+{"step": 500, "id": "h_direction-val-7", "fam": "h_direction", "pos": 60, "n": 93, "p": 0.0048, "target": "West", "model": "South", "before": "5).\nNorth 5: (2, 0).\nEast 5: (7, 0).\n"}
+{"step": 500, "id": "h_scheduling-val-7", "fam": "h_scheduling", "pos": 415, "n": 517, "p": 0.0054, "target": " Fat", "model": " Kab", "before": ": Tanvi in Fri/Sat.\nc7: Tanvi = Fri, Harini = Sat.\nleft:"}
+{"step": 500, "id": "n_analogy-val-6", "fam": "n_analogy", "pos": 0, "n": 82, "p": 0.0074, "target": "SK", "model": "Compare", "before": ""}
+{"step": 500, "id": "h_arith-val-4", "fam": "h_arith", "pos": 62, "n": 78, "p": 0.0079, "target": "2", "model": "3", "before": " 72 = 279.\n92 x 100 / 279 = 3"}
+{"step": 500, "id": "n_analogy-val-7", "fam": "n_analogy", "pos": 0, "n": 69, "p": 0.0086, "target": "AG", "model": "Compare", "before": ""}
+{"step": 500, "id": "h_scheduling-val-8", "fam": "h_scheduling", "pos": 357, "n": 398, "p": 0.0093, "target": "9", "model": "5", "before": "jun = Sat.\nc3: Karthik = Mon.\nc6: Zoya = Fri.\nc"}
+{"step": 500, "id": "coding-7114559f0ca6", "fam": "coding", "pos": 126, "n": 169, "p": 0.0118, "target": "U", "model": "S", "before": " for each number (read the letter counting from Z): 25->25->B, 6->6->"}
+{"step": 500, "id": "h_calendar-val-8", "fam": "h_calendar", "pos": 81, "n": 139, "p": 0.0159, "target": "6", "model": "9", "before": " = 4.\n3 October 2038 to 19 October 2038: 1"}
+{"step": 500, "id": "scheduling-031c60696ebe", "fam": "scheduling", "pos": 29, "n": 65, "p": 0.0167, "target": "5", "model": "2", "before": " kind per day.\nc1: Siddharth = Tue.\nc3: Farhan = Wed.\nc"}
+{"step": 500, "id": "n_syllogism-val-5", "fam": "n_syllogism", "pos": 37, "n": 61, "p": 0.0177, "target": "s", "model": "not", "before": ".\nAll singers are apples: counterexample with only these kinds: [singers, not wizards, not apples] ["}
+{"step": 500, "id": "h_seating-val-4", "fam": "h_seating", "pos": 31, "n": 293, "p": 0.0188, "target": "An", "model": "c", "before": " in seat 1; clockwise = left.\nc7 (Harini=1): Yash = 2.\n"}
+{"step": 500, "id": "h_scheduling-val-3", "fam": "h_scheduling", "pos": 241, "n": 268, "p": 0.0196, "target": "c", "model": "V", "before": " Wed, Vikram = Thu.\nc2: Gaurav = Wed.\nleft: Elena = Tue.\n"}
+{"step": 500, "id": "h_scheduling-val-6", "fam": "h_scheduling", "pos": 143, "n": 219, "p": 0.0201, "target": "4", "model": "6", "before": ", Isha = Fri.\nc2: Rohan = Sat.\nc5: Hindi = Thu.\nc"}
+{"step": 500, "id": "n_route-val-8", "fam": "n_route", "pos": 65, "n": 82, "p": 0.0219, "target": ".", "model": ",", "before": "+23=23.\nFix Elmsley (13): Dalton 13+6=19"}
+{"step": 500, "id": "coding-b003dd1a73be", "fam": "coding", "pos": 167, "n": 204, "p": 0.0234, "target": "6", "model": "2", "before": " (sum of reverse letter values (Z=1, ..., A=26)).\nNow SUMMER: 8+"}
+{"step": 500, "id": "scheduling-e58ab71cc553", "fam": "scheduling", "pos": 73, "n": 207, "p": 0.0262, "target": " Thu", "model": " Wed", "before": "ed/Thu.\nc5: Tester in Tue/Thu/Fri.\nc6: Diya cannot be on"}
+{"step": 500, "id": "h_series-val-9", "fam": "h_series", "pos": 13, "n": 76, "p": 0.0331, "target": " +", "model": ",", "before": "Compare with cubes: 125 = 5^3"}
+{"step": 500, "id": "h_seating-val-6", "fam": "h_seating", "pos": 153, "n": 279, "p": 0.0335, "target": "Pr", "model": "c", "before": "; so Aditya = 5.\nc1 (Aditya=5): Wei = 8.\n"}
+{"step": 500, "id": "series-17b17dbfcf4f", "fam": "series", "pos": 32, "n": 104, "p": 0.0343, "target": "3", "model": "8", "before": " of the two terms before it.\nCheck on the known terms: 4 + 8 = 12; "}
+{"step": 500, "id": "coding-bb09b0c8fa02", "fam": "coding", "pos": 30, "n": 189, "p": 0.0353, "target": "3", "model": "5", "before": "1, B=2, ..., Z=26.\nLetter sums vs codes: FIELD (5 letters): sum "}
+{"step": 500, "id": "n_syllogism-val-7", "fam": "n_syllogism", "pos": 75, "n": 99, "p": 0.0391, "target": "pil", "model": "not", "before": "2) All pilots are wizards: counterexample with only these kinds: [pilots, not roses, not wizards] ["}
+{"step": 500, "id": "h_direction-val-9", "fam": "h_direction", "pos": 101, "n": 126, "p": 0.0402, "target": "North", "model": "South", "before": "14: (1, -25).\nEast 13: (14, -25).\n"}
+{"step": 500, "id": "n_dice-val-4", "fam": "n_dice", "pos": 13, "n": 25, "p": 0.0406, "target": "1", "model": "^", "before": "Inner cube: (8 - 2)^3 = 2"}
+{"step": 500, "id": "n_analogy-val-8", "fam": "n_analogy", "pos": 0, "n": 88, "p": 0.0414, "target": "ZY", "model": "Compare", "before": ""}
+{"step": 500, "id": "h_scheduling-val-1", "fam": "h_scheduling", "pos": 309, "n": 343, "p": 0.0447, "target": "left", "model": "c", "before": " Tue.\nc2: Hiring = Mon.\nleft: Sales = Tue.\nleft: Marketing = Thu.\n"}
+{"step": 500, "id": "scheduling-2460eca0fefd", "fam": "scheduling", "pos": 91, "n": 158, "p": 0.0474, "target": "/F", "model": "/", "before": " Fri, Vikram cannot be on Mon.\nc7: Vikram in Tue/Wed/Thu, Biology in Wed"}
+{"step": 500, "id": "n_count-val-8", "fam": "n_count", "pos": 0, "n": 46, "p": 0.0485, "target": "5", "model": "Total", "before": ""}
+{"step": 500, "id": "blood-53c3e2fc9980", "fam": "blood", "pos": 28, "n": 136, "p": 0.0524, "target": " sister", "model": " sibling", "before": ": Varun - Nisha - Kavya - Meera - Fatima.\nKavya is Meera's"}
+{"step": 500, "id": "coding-d891049ec63e", "fam": "coding", "pos": 127, "n": 183, "p": 0.0534, "target": " and", "model": " also", "before": "us', 'zi', 'mus', 'sal'. 'sal' is already the code for 'apple'. 'mus'"}
+{"step": 500, "id": "h_seating-val-7", "fam": "h_seating", "pos": 47, "n": 201, "p": 0.0573, "target": "R", "model": "I", "before": "1): Pooja = 3.\nc3 (Swati=1): Tarun = 2.\n"}
+{"step": 500, "id": "n_knights-val-7", "fam": "n_knights", "pos": 75, "n": 148, "p": 0.0602, "target": " Z", "model": " R", "before": " Yash's statement is false but Yash is T. No.\nYash=T Ravi=F Zoya=T:"}
+{"step": 500, "id": "h_scheduling-val-0", "fam": "h_scheduling", "pos": 124, "n": 329, "p": 0.0604, "target": "3", "model": "7", "before": "Thu, Kolkata in Tue/Wed/Thu.\nc2: Harini in Wed/Thu/Fri.\nc"}
+{"step": 500, "id": "n_word_test-val-5", "fam": "n_word_test", "pos": 23, "n": 36, "p": 0.0619, "target": ",", "model": " =", "before": "Word:   P L A N E T\nSorted: A E L N P T\nSame place: N"}
+{"step": 500, "id": "coding-def0a8f42d69", "fam": "coding", "pos": 167, "n": 194, "p": 0.0673, "target": "7", "model": "1", "before": " (number of letters).\nNow CARPET: 24+26+9+11+22+"}
+{"step": 500, "id": "seating-93f522ad7a31", "fam": "seating", "pos": 83, "n": 383, "p": 0.0685, "target": " can", "model": " could", "before": "2: since Neha is in seat 1, Imran must be in seat 5.\nSiddharth"}
+{"step": 500, "id": "n_knights-val-6", "fam": "n_knights", "pos": 86, "n": 167, "p": 0.0696, "target": " Sw", "model": " Ad", "before": " is false but Aditi is T. No.\nAditi=T Swati=T Shreya=F Tarun=T:"}
+{"step": 500, "id": "seating-74dbc96e8b44", "fam": "seating", "pos": 83, "n": 301, "p": 0.0704, "target": "2", "model": "3", "before": "4: since Arjun is in seat 1, Bhavna must be in seat 7.\nClue "}
+{"step": 500, "id": "h_scheduling-val-5", "fam": "h_scheduling", "pos": 199, "n": 256, "p": 0.0768, "target": "4", "model": "6", "before": "5: Painting = Tue.\nc2: Rohan = Wed.\nc1: Music = Wed.\nc"}
+{"step": 500, "id": "h_seating-val-1", "fam": "h_seating", "pos": 47, "n": 159, "p": 0.0782, "target": "Ar", "model": "c", "before": "): Shreya = 3.\nc4 (Shreya=3): Asha = 2.\n"}
+{"step": 500, "id": "series-e02f5cdda92d", "fam": "series", "pos": 67, "n": 175, "p": 0.0814, "target": "5", "model": "3", "before": " 2 + 3 = 17; 17 x 2 + 3 = 37; "}
+{"step": 500, "id": "n_knights-val-1", "fam": "n_knights", "pos": 364, "n": 386, "p": 0.0817, "target": " every", "model": " Har", "before": " statement is false but Hana is T. No.\nPriya=F Hana=F Harini=T Asha=T:"}
+{"step": 500, "id": "series-fe544fbfe4c6", "fam": "series", "pos": 57, "n": 148, "p": 0.0821, "target": "6", "model": "1", "before": " 7; 4 + 7 = 11; 7 + 11 = 18; "}
+{"step": 500, "id": "h_seating-val-8", "fam": "h_seating", "pos": 113, "n": 247, "p": 0.0823, "target": "4", "model": "1", "before": "): Rahul = 3.\nHana: free 1,2,4,5; c2 rules out "}
+{"step": 500, "id": "scheduling-8d40b52c51e4", "fam": "scheduling", "pos": 47, "n": 77, "p": 0.0879, "target": "6", "model": "7", "before": " = Tue.\nc4: Chess = Wed.\nc1: Yoga = Thu, Drama = Fri.\nc"}
+{"step": 500, "id": "h_scheduling-val-4", "fam": "h_scheduling", "pos": 158, "n": 239, "p": 0.0894, "target": "3", "model": "5", "before": "9: Isha = Wed.\nc6: Logistics = Wed.\nc4: Security = Thu.\nc"}
+{"step": 500, "id": "n_route-val-5", "fam": "n_route", "pos": 50, "n": 81, "p": 0.0917, "target": " no", "model": " Far", "before": "0+18=18, Dalton 0+20=20.\nFix Hilton (10):"}
+{"step": 500, "id": "seating-2f62a6a65928", "fam": "seating", "pos": 73, "n": 289, "p": 0.0924, "target": "I", "model": "Cl", "before": "Clue 4: since Tarun is in seat 3, Gauri must be in seat 5.\n"}
+{"step": 500, "id": "n_boxes-val-8", "fam": "n_boxes", "pos": 18, "n": 82, "p": 0.0925, "target": "grey", "model": "pink", "before": "blue = 1.\ngreen: 1 + 2 = 3.\n"}
+{"step": 500, "id": "n_dice-val-6", "fam": "n_dice", "pos": 0, "n": 32, "p": 0.0927, "target": "Face", "model": "Edges", "before": ""}
+{"step": 500, "id": "h_seating-val-3", "fam": "h_seating", "pos": 48, "n": 222, "p": 0.0941, "target": "6", "model": "5", "before": ",4,5,6,7; c1 rules out 3,4,5; c3 rules out "}
+{"step": 500, "id": "series-d49a5b436d39", "fam": "series", "pos": 28, "n": 112, "p": 0.1023, "target": " on", "model": ":", "before": " operations alternate: x 2, then - 3, then x 2, then - 3, ....\nCheck"}
+{"step": 500, "id": "n_dice-val-3", "fam": "n_dice", "pos": 0, "n": 30, "p": 0.103, "target": "Face", "model": "Edges", "before": ""}
+{"step": 500, "id": "n_word_test-val-4", "fam": "n_word_test", "pos": 11, "n": 30, "p": 0.1081, "target": " WINDOW", "model": " W", "before": "Order: ORANGE, RIVER, ROCKET,"}
+{"step": 500, "id": "h_seating-val-2", "fam": "h_seating", "pos": 45, "n": 159, "p": 0.1089, "target": "Le", "model": "c", "before": "anya=1): Rahul = 3.\nc4 (Rahul=3): Harsh = 6.\n"}
+{"step": 500, "id": "calendar-d55303a31c7c", "fam": "calendar", "pos": 272, "n": 329, "p": 0.1119, "target": "6", "model": "5", "before": "34, 244. Total = 244 days; 244 mod 7 = "}
+{"step": 500, "id": "calendar-f7a6eaa69495", "fam": "calendar", "pos": 303, "n": 340, "p": 0.1128, "target": "5", "model": "1", "before": "244, 250. Total = 250; 250 mod 7 = "}
+{"step": 500, "id": "scheduling-123e5880cd35", "fam": "scheduling", "pos": 77, "n": 125, "p": 0.1205, "target": "2", "model": "1", "before": " Kochi in Wed/Thu/Fri.\nc4: Kochi = Fri, Imran = Tue.\nc"}
+{"step": 500, "id": "h_direction-val-3", "fam": "h_direction", "pos": 78, "n": 135, "p": 0.131, "target": "North", "model": "South", "before": "\nSouth 5: (-10, -1).\nEast 12: (2, -1).\n"}
+{"step": 500, "id": "n_one_truth-val-1", "fam": "n_one_truth", "pos": 12, "n": 79, "p": 0.1311, "target": " T", "model": " F", "before": "Need exactly 3 true.\nIf Varun: T"}
+{"step": 500, "id": "n_knights-val-4", "fam": "n_knights", "pos": 105, "n": 128, "p": 0.1327, "target": " every", "model": " G", "before": "i's statement is false but Gauri is T. No.\nGauri=T Dev=F Yash=F:"}
+{"step": 500, "id": "coding-c0faf2edcf78", "fam": "coding", "pos": 272, "n": 329, "p": 0.1329, "target": " I", "model": " IL", "before": ", O15->L12, O15->L12, T20->G7, giving"}
+{"step": 500, "id": "series-c7863afee25c", "fam": "series", "pos": 8, "n": 159, "p": 0.1346, "target": "1", "model": "2", "before": "Compare with squares: 4 = "}
+{"step": 500, "id": "scheduling-ddb97dc47858", "fam": "scheduling", "pos": 96, "n": 123, "p": 0.1384, "target": " in", "model": " =", "before": "c4: Rahul in Mon/Tue, Engineer in Tue/Wed.\nc8: Engineer = Wed, Nisha"}
+{"step": 500, "id": "coding-36dfd50e5d82", "fam": "coding", "pos": 190, "n": 212, "p": 0.1393, "target": " RO", "model": " ROC", "before": "2=11 K, C3+2=5 E, R18+2=20 T, giving"}
+{"step": 500, "id": "n_boxes-val-5", "fam": "n_boxes", "pos": 6, "n": 82, "p": 0.1416, "target": "grey", "model": "blue", "before": "pink = 3.\n"}
+{"step": 500, "id": "blood-1ac512404997", "fam": "blood", "pos": 17, "n": 94, "p": 0.1557, "target": "R", "model": "Pri", "before": "Chain of links: Ravi - Priya - Swati - Nikhil.\n"}
+{"step": 500, "id": "n_route-val-4", "fam": "n_route", "pos": 37, "n": 72, "p": 0.1599, "target": " El", "model": " Gar", "before": " Alton 0+4=4.\nFix Alton (4): Corby 4+5=9,"}
+{"step": 500, "id": "scheduling-210a4b5f1bef", "fam": "scheduling", "pos": 64, "n": 103, "p": 0.1599, "target": "5", "model": "2", "before": " in Tue/Wed.\nc6: Lucknow = Wed.\nc4: Farhan = Tue.\nc"}
+{"step": 500, "id": "h_seating-val-5", "fam": "h_seating", "pos": 132, "n": 266, "p": 0.1651, "target": "S", "model": "c", "before": "3,5,6; c4 rules out 1,3,5; so Imran = 6.\n"}
+{"step": 500, "id": "calendar-098298510ca3", "fam": "calendar", "pos": 226, "n": 288, "p": 0.1682, "target": "1", "model": "2", "before": "32, 141. Total = 141 days; 141 mod 7 = "}
+{"step": 500, "id": "h_scheduling-val-9", "fam": "h_scheduling", "pos": 99, "n": 170, "p": 0.1728, "target": "2", "model": "6", "before": " = Wed, Rahul = Tue.\nleft: Pune = Thu.\nc5: Meera = Mon.\nc"}
+{"step": 500, "id": "seating-e1aed524b907", "fam": "seating", "pos": 81, "n": 264, "p": 0.1732, "target": " (", "model": ".", "before": "5; seat 1 would break clue 1; seats 2, 4 and 5 would break clue 3"}
+{"step": 500, "id": "h_seating-val-9", "fam": "h_seating", "pos": 77, "n": 220, "p": 0.1754, "target": "6", "model": "2", "before": " 2,3,4,6,7; c2 rules out 3,4; c5 rules out "}
+{"step": 500, "id": "seating-847569c201f2", "fam": "seating", "pos": 105, "n": 310, "p": 0.1811, "target": "Ar", "model": "Cl", "before": "Clue 2: since Rohan is in seat 1, Kavya must be in seat 4.\n"}
+{"step": 500, "id": "n_one_truth-val-6", "fam": "n_one_truth", "pos": 13, "n": 78, "p": 0.1824, "target": " F", "model": " T", "before": "Need exactly 3 true.\nIf Elena: F T F"}
+{"step": 500, "id": "seating-6fa5bc8d50d4", "fam": "seating", "pos": 182, "n": 302, "p": 0.1908, "target": "A", "model": "Cl", "before": "Clue 5: since Isha is in seat 7, Pooja must be in seat 4.\n"}
+{"step": 500, "id": "coding-791a923d66f1", "fam": "coding", "pos": 13, "n": 319, "p": 0.2027, "target": "In", "model": "Compare", "before": "Work out the rule from MONKEY -> CIORSQ.\n"}
+{"step": 500, "id": "n_ranking-val-9", "fam": "n_ranking", "pos": 188, "n": 198, "p": 0.2062, "target": " Har", "model": " Roh", "before": " > Isha > Harini > Suresh > Aditya > Varun.\n4th from the end is"}
+{"step": 500, "id": "seating-e47556f7c099", "fam": "seating", "pos": 136, "n": 326, "p": 0.2069, "target": "6", "model": "7", "before": " only use the free seats 3, 5, 6 and 7; seats 3, 5 and "}
+{"step": 500, "id": "n_boxes-val-1", "fam": "n_boxes", "pos": 6, "n": 69, "p": 0.214, "target": "black", "model": "red", "before": "green = 2.\n"}
+{"step": 500, "id": "calendar-5226c0454003", "fam": "calendar", "pos": 20, "n": 87, "p": 0.22, "target": "1", "model": "0", "before": "After the first leg (4 hours 35 minutes): 05:25 -> "}
+{"step": 500, "id": "n_syllogism-val-0", "fam": "n_syllogism", "pos": 39, "n": 109, "p": 0.2247, "target": "d", "model": "not", "before": "(1) No pilots are dancers: counterexample with only these kinds: [dancers, robots, not pilots] ["}
+{"step": 500, "id": "h_seating-val-0", "fam": "h_seating", "pos": 108, "n": 214, "p": 0.2268, "target": "5", "model": "3", "before": "): Divya = 4.\nAarav: free 1,3,5; c3 rules out "}
+{"step": 500, "id": "n_boxes-val-9", "fam": "n_boxes", "pos": 6, "n": 82, "p": 0.2282, "target": "red", "model": "blue", "before": "black = 3.\n"}
+{"step": 500, "id": "seating-477446ca549a", "fam": "seating", "pos": 93, "n": 209, "p": 0.2309, "target": "4", "model": "5", "before": " 3.\nDev could only use the free seats 1, 4 and 5; seats 1 and "}
+{"step": 500, "id": "n_knights-val-2", "fam": "n_knights", "pos": 155, "n": 178, "p": 0.2343, "target": " every", "model": " Far", "before": "an's statement is false but Rohan is T. No.\nFarhan=F Rohan=T Gauri=F:"}
+{"step": 500, "id": "seating-ba923fb0d199", "fam": "seating", "pos": 70, "n": 220, "p": 0.2401, "target": "4", "model": "2", "before": "3.\nDiya could only use the free seats 1, 2, 4 and 5; seats "}
+{"step": 500, "id": "seating-2add4c6ce952", "fam": "seating", "pos": 123, "n": 235, "p": 0.2444, "target": "Le", "model": "Cl", "before": "\nClue 1: since Ravi is in seat 4, Harini must be in seat 5.\n"}
+{"step": 500, "id": "n_syllogism-val-8", "fam": "n_syllogism", "pos": 32, "n": 112, "p": 0.2457, "target": "not", "model": "app", "before": "; Some pens are not farmers.\n(1) Some apples are not farmers: counterexample with only these kinds: ["}
+{"step": 500, "id": "scheduling-4dcca846eed2", "fam": "scheduling", "pos": 32, "n": 93, "p": 0.248, "target": " Tue", "model": " Mon", "before": ".\nc1: Tanvi = Tue.\nc3: Lucknow = Wed.\nc4: Mumbai ="}
+{"step": 500, "id": "n_count-val-7", "fam": "n_count", "pos": 2, "n": 32, "p": 0.2516, "target": " x", "model": " *", "before": "16"}
+{"step": 500, "id": "blood-07772ca2b9a7", "fam": "blood", "pos": 0, "n": 165, "p": 0.2531, "target": "The", "model": "Chain", "before": ""}
+{"step": 500, "id": "coding-930ee4006529", "fam": "coding", "pos": 159, "n": 162, "p": 0.268, "target": "ILL", "model": "ILLA", "before": "1->1->A, 7->7->G, 5->5->E.\nANSWER: V"}
+{"step": 500, "id": "blood-6a611ff720f1", "fam": "blood", "pos": 22, "n": 131, "p": 0.2838, "target": "S", "model": "Har", "before": "Chain of links: Meera - Harsh - Siddharth - Gaurav - Vikram.\n"}
+{"step": 500, "id": "h_blood-val-0", "fam": "h_blood", "pos": 75, "n": 113, "p": 0.2847, "target": " aunt", "model": " sister", "before": "Priya is Pooja's sister; Pooja is Fatima's mother; so Priya is Fatima's"}
+{"step": 500, "id": "n_route-val-7", "fam": "n_route", "pos": 51, "n": 100, "p": 0.2856, "target": " Hilton", "model": " El", "before": "+20=20, Alton 0+17=17.\nFix Dalton (11):"}
+{"step": 500, "id": "h_arith-val-5", "fam": "h_arith", "pos": 64, "n": 78, "p": 0.2873, "target": "0", "model": "\n", "before": "7 = 162.\n60 x 100 / 162 = 37."}
+{"step": 500, "id": "n_inequality-val-8", "fam": "n_inequality", "pos": 9, "n": 31, "p": 0.2877, "target": " >", "model": " >=", "before": "Chain: C > A >= T >= B"}
+{"step": 500, "id": "n_route-val-1", "fam": "n_route", "pos": 24, "n": 85, "p": 0.299, "target": " Barton", "model": " El", "before": "Start Alton = 0.\nFix Alton (0): Dalton 0+18=18,"}
+{"step": 500, "id": "n_ranking-val-8", "fam": "n_ranking", "pos": 27, "n": 162, "p": 0.3005, "target": ">", "model": ">S", "before": " clue as bigger > smaller: Sanjay>Tanvi, Tanvi>Divya, Divya>Hana, Leela"}
+{"step": 500, "id": "blood-ed9dc1994a10", "fam": "blood", "pos": 1, "n": 102, "p": 0.3174, "target": " of", "model": ":", "before": "Chain"}
+{"step": 500, "id": "scheduling-92665200de41", "fam": "scheduling", "pos": 57, "n": 91, "p": 0.3231, "target": " R", "model": " Painting", "before": ".\nc5: Cooking = Wed.\nc1: Drama = Tue, Riya = Tue.\nleft:"}
+{"step": 500, "id": "n_one_truth-val-9", "fam": "n_one_truth", "pos": 10, "n": 56, "p": 0.3343, "target": " T", "model": " F", "before": "Need exactly 1 true.\nIf Rahul:"}
+{"step": 500, "id": "n_chain-val-8", "fam": "n_chain", "pos": 49, "n": 64, "p": 0.3362, "target": " -", "model": " (-", "before": "9 = -6.\nZ = -6 - 5 = -11.\nB = -11 +"}
+{"step": 500, "id": "n_knights-val-8", "fam": "n_knights", "pos": 146, "n": 169, "p": 0.3407, "target": " every", "model": " every", "before": " Sneha's statement is false but Sneha is T. No.\nMaria=F Sneha=T Kavya=F:"}
+{"step": 500, "id": "n_one_truth-val-0", "fam": "n_one_truth", "pos": 14, "n": 65, "p": 0.3416, "target": " F", "model": " T", "before": "Need exactly 1 true.\nIf Aarav: F T"}
+{"step": 500, "id": "calendar-d7518cd20d7d", "fam": "calendar", "pos": 15, "n": 68, "p": 0.3429, "target": "6", "model": "6", "before": "The 1st is a Friday, so the first Wednesday is the "}
+{"step": 500, "id": "h_direction-val-2", "fam": "h_direction", "pos": 60, "n": 116, "p": 0.3484, "target": "North", "model": "South", "before": "2).\nSouth 3: (-9, -5).\nEast 2: (-7, -5).\n"}
+{"step": 500, "id": "seating-23dc84cb0d46", "fam": "seating", "pos": 84, "n": 273, "p": 0.3486, "target": "2", "model": "3", "before": "1: since Karthik is in seat 1, Priya must be in seat 2.\nClue "}
+{"step": 500, "id": "scheduling-0930719c47e6", "fam": "scheduling", "pos": 37, "n": 65, "p": 0.3555, "target": "1", "model": "5", "before": " Swimming = Tue.\nc4: Ishaan = Wed.\nc2: Harini = Thu.\nc"}
+{"step": 500, "id": "n_schedule_len-val-1", "fam": "n_schedule_len", "pos": 30, "n": 105, "p": 0.3557, "target": "C", "model": "D", "before": " 1 = 1.\nB: starts after A (1), 1 + 1 = 2.\n"}
+{"step": 500, "id": "seating-e58e490c5fa3", "fam": "seating", "pos": 61, "n": 275, "p": 0.3623, "target": " seat", "model": " seats", "before": "oya could only use the free seats 1, 2, 3, 4, 5 and 6;"}
+{"step": 500, "id": "seating-31c6f621560e", "fam": "seating", "pos": 114, "n": 271, "p": 0.3665, "target": "6", "model": "2", "before": "2, 3, 5 and 6; seats 3 and 5 would break clue 1; seat "}
+{"step": 500, "id": "blood-1e930a35ebc9", "fam": "blood", "pos": 20, "n": 108, "p": 0.3687, "target": "B", "model": "S", "before": "Chain of links: Bhavna - Suresh - Nisha - Aditya.\n"}
+{"step": 500, "id": "coding-b1a6e6cd7496", "fam": "coding", "pos": 317, "n": 319, "p": 0.3976, "target": " HOUSE", "model": " HO", "before": "1->U, 40->19->S, 12->5->E.\nANSWER:"}
+{"step": 500, "id": "n_route-val-3", "fam": "n_route", "pos": 46, "n": 73, "p": 0.3998, "target": ",", "model": ".", "before": "8, Hilton 0+4=4.\nFix Hilton (4): Dalton 4+10=14"}
+{"step": 500, "id": "series-06911d2e9888", "fam": "series", "pos": 121, "n": 201, "p": 0.4008, "target": " L", "model": " L", "before": " A.\nSecond letters as alphabet positions: B=2, C=3, E=5, H=8,"}
+{"step": 500, "id": "n_count-val-0", "fam": "n_count", "pos": 2, "n": 32, "p": 0.4089, "target": " x", "model": " x", "before": "25"}
+{"step": 500, "id": "h_blood-val-3", "fam": "h_blood", "pos": 1, "n": 80, "p": 0.4149, "target": ":", "model": " of", "before": "Chain"}
+{"step": 500, "id": "h_series-val-4", "fam": "h_series", "pos": 0, "n": 56, "p": 0.4223, "target": "Products", "model": "D", "before": ""}
+{"step": 500, "id": "n_one_truth-val-2", "fam": "n_one_truth", "pos": 12, "n": 64, "p": 0.4262, "target": " T", "model": " F", "before": "Need exactly 2 true.\nIf Gauri:"}
+{"step": 500, "id": "n_analogy-val-9", "fam": "n_analogy", "pos": 1, "n": 75, "p": 0.4281, "target": " n", "model": " ", "before": "Rule"}
+{"step": 500, "id": "n_one_truth-val-4", "fam": "n_one_truth", "pos": 11, "n": 77, "p": 0.4325, "target": " T", "model": " F", "before": "Need exactly 1 true.\nIf Kabir:"}
+{"step": 500, "id": "h_series-val-7", "fam": "h_series", "pos": 0, "n": 53, "p": 0.448, "target": "Each", "model": "D", "before": ""}
+{"step": 500, "id": "n_dice-val-9", "fam": "n_dice", "pos": 0, "n": 13, "p": 0.4769, "target": "Corner", "model": "Corner", "before": ""}
+{"step": 500, "id": "n_clock-val-3", "fam": "n_clock", "pos": 1, "n": 18, "p": 0.4795, "target": " x", "model": " x", "before": "2"}
+{"step": 750, "id": "h_calendar-val-2", "fam": "h_calendar", "pos": 87, "n": 149, "p": 0.0, "target": "2", "model": "3", "before": " 7 = 1.\n5 September 2048 to 4 October 2048: "}
+{"step": 750, "id": "h_coding-val-9", "fam": "h_coding", "pos": 0, "n": 159, "p": 0.0, "target": "W", "model": "Compare", "before": ""}
+{"step": 750, "id": "h_calendar-val-7", "fam": "h_calendar", "pos": 89, "n": 162, "p": 0.0, "target": "1", "model": "3", "before": " = 5.\n21 August 2048 to 11 January 2049: "}
+{"step": 750, "id": "h_coding-val-4", "fam": "h_coding", "pos": 8, "n": 174, "p": 0.0, "target": " R", "model": "2", "before": "TRAIN -> OJBSU: T"}
+{"step": 750, "id": "h_calendar-val-9", "fam": "h_calendar", "pos": 93, "n": 190, "p": 0.0, "target": "2", "model": "3", "before": " 7 = 5.\n9 October 1997 to 9 July 1998: "}
+{"step": 750, "id": "h_calendar-val-4", "fam": "h_calendar", "pos": 83, "n": 170, "p": 0.0, "target": "7", "model": "3", "before": " = 3.\n25 October 2019 to 10 July 2020: "}
+{"step": 750, "id": "h_calendar-val-5", "fam": "h_calendar", "pos": 72, "n": 179, "p": 0.0, "target": "7", "model": "3", "before": " = 2.\n25 January 2015 to 11 January 2016: "}
+{"step": 750, "id": "h_calendar-val-6", "fam": "h_calendar", "pos": 91, "n": 179, "p": 0.0, "target": "1", "model": "3", "before": " = 3.\n13 July 2050 to 10 April 2051: "}
+{"step": 750, "id": "h_coding-val-8", "fam": "h_coding", "pos": 9, "n": 190, "p": 0.0, "target": " O", "model": "6", "before": "FOREST -> VUGTQH: F"}
+{"step": 750, "id": "n_analogy-val-1", "fam": "n_analogy", "pos": 0, "n": 77, "p": 0.0001, "target": "P", "model": "Compare", "before": ""}
+{"step": 750, "id": "n_analogy-val-4", "fam": "n_analogy", "pos": 0, "n": 79, "p": 0.0001, "target": "Q", "model": "Compare", "before": ""}
+{"step": 750, "id": "h_coding-val-6", "fam": "h_coding", "pos": 0, "n": 165, "p": 0.0001, "target": "G", "model": "Compare", "before": ""}
+{"step": 750, "id": "h_direction-val-6", "fam": "h_direction", "pos": 114, "n": 135, "p": 0.0001, "target": "1", "model": "3", "before": "34, -10).\nNorth 10: (34, 0).\nDistance = sqrt("}
+{"step": 750, "id": "h_direction-val-8", "fam": "h_direction", "pos": 110, "n": 159, "p": 0.0001, "target": "North", "model": "East", "before": " 6: (-16, -14).\nSouth 2: (-16, -16).\n"}
+{"step": 750, "id": "n_analogy-val-5", "fam": "n_analogy", "pos": 0, "n": 89, "p": 0.0002, "target": "VC", "model": "Compare", "before": ""}
+{"step": 750, "id": "h_coding-val-0", "fam": "h_coding", "pos": 12, "n": 166, "p": 0.0002, "target": "N", "model": "Q", "before": "MARKET -> QCLSYJ: M13->"}
+{"step": 750, "id": "h_coding-val-7", "fam": "h_coding", "pos": 0, "n": 186, "p": 0.0003, "target": "VAL", "model": "Compare", "before": ""}
+{"step": 750, "id": "n_analogy-val-0", "fam": "n_analogy", "pos": 0, "n": 75, "p": 0.0004, "target": "Z", "model": "Compare", "before": ""}
+{"step": 750, "id": "h_coding-val-5", "fam": "h_coding", "pos": 0, "n": 160, "p": 0.0004, "target": "VAL", "model": "Compare", "before": ""}
+{"step": 750, "id": "h_coding-val-2", "fam": "h_coding", "pos": 0, "n": 144, "p": 0.0004, "target": "T", "model": "Compare", "before": ""}
+{"step": 750, "id": "h_scheduling-val-2", "fam": "h_scheduling", "pos": 306, "n": 406, "p": 0.0004, "target": " Thu", "model": " Mon", "before": ": Tara in Wed/Thu.\nonly one left for Fri: Gaurav = Fri.\nonly one left for"}
+{"step": 750, "id": "n_word_test-val-9", "fam": "n_word_test", "pos": 2, "n": 21, "p": 0.0011, "target": " A", "model": " E", "before": "Sorted:"}
+{"step": 750, "id": "scheduling-676d93df4208", "fam": "scheduling", "pos": 45, "n": 165, "p": 0.0023, "target": "8", "model": "1", "before": " Manager = Fri.\nc1: Aditya cannot be on Wed, Tarun cannot be on Wed.\nc"}
+{"step": 750, "id": "h_arith-val-4", "fam": "h_arith", "pos": 62, "n": 78, "p": 0.0038, "target": "2", "model": "3", "before": " 72 = 279.\n92 x 100 / 279 = 3"}
+{"step": 750, "id": "h_calendar-val-8", "fam": "h_calendar", "pos": 81, "n": 139, "p": 0.0044, "target": "6", "model": "9", "before": " = 4.\n3 October 2038 to 19 October 2038: 1"}
+{"step": 750, "id": "n_syllogism-val-2", "fam": "n_syllogism", "pos": 76, "n": 100, "p": 0.0045, "target": "po", "model": "not", "before": "2) All poets are pilots: counterexample with only these kinds: [poets, not chairs, not pilots] ["}
+{"step": 750, "id": "n_knights-val-1", "fam": "n_knights", "pos": 28, "n": 386, "p": 0.006, "target": " Pri", "model": " H", "before": "-teller, F = liar. Try the cases.\nPriya=T Hana=T Harini=T Asha=T:"}
+{"step": 750, "id": "h_scheduling-val-8", "fam": "h_scheduling", "pos": 357, "n": 398, "p": 0.0061, "target": "9", "model": "5", "before": "jun = Sat.\nc3: Karthik = Mon.\nc6: Zoya = Fri.\nc"}
+{"step": 750, "id": "n_analogy-val-6", "fam": "n_analogy", "pos": 0, "n": 82, "p": 0.0074, "target": "SK", "model": "Compare", "before": ""}
+{"step": 750, "id": "scheduling-031c60696ebe", "fam": "scheduling", "pos": 29, "n": 65, "p": 0.0075, "target": "5", "model": "2", "before": " kind per day.\nc1: Siddharth = Tue.\nc3: Farhan = Wed.\nc"}
+{"step": 750, "id": "h_scheduling-val-3", "fam": "h_scheduling", "pos": 149, "n": 268, "p": 0.01, "target": " =", "model": " in", "before": "/Wed.\nc9: Pune in Mon/Tue, Jaipur in Tue/Wed.\nc1: Chess"}
+{"step": 750, "id": "coding-7114559f0ca6", "fam": "coding", "pos": 126, "n": 169, "p": 0.0104, "target": "U", "model": "S", "before": " for each number (read the letter counting from Z): 25->25->B, 6->6->"}
+{"step": 750, "id": "n_analogy-val-7", "fam": "n_analogy", "pos": 0, "n": 69, "p": 0.0108, "target": "AG", "model": "Compare", "before": ""}
+{"step": 750, "id": "h_scheduling-val-7", "fam": "h_scheduling", "pos": 195, "n": 517, "p": 0.011, "target": " Har", "model": " Tan", "before": "Thu/Fri/Sat.\nc6: Tanvi in Wed/Thu/Fri/Sat.\nc7:"}
+{"step": 750, "id": "coding-b003dd1a73be", "fam": "coding", "pos": 167, "n": 204, "p": 0.0157, "target": "6", "model": "2", "before": " (sum of reverse letter values (Z=1, ..., A=26)).\nNow SUMMER: 8+"}
+{"step": 750, "id": "coding-bb09b0c8fa02", "fam": "coding", "pos": 30, "n": 189, "p": 0.0181, "target": "3", "model": "5", "before": "1, B=2, ..., Z=26.\nLetter sums vs codes: FIELD (5 letters): sum "}
+{"step": 750, "id": "n_syllogism-val-5", "fam": "n_syllogism", "pos": 37, "n": 61, "p": 0.0233, "target": "s", "model": "not", "before": ".\nAll singers are apples: counterexample with only these kinds: [singers, not wizards, not apples] ["}
+{"step": 750, "id": "h_scheduling-val-6", "fam": "h_scheduling", "pos": 143, "n": 219, "p": 0.0236, "target": "4", "model": "6", "before": ", Isha = Fri.\nc2: Rohan = Sat.\nc5: Hindi = Thu.\nc"}
+{"step": 750, "id": "scheduling-2460eca0fefd", "fam": "scheduling", "pos": 85, "n": 158, "p": 0.0253, "target": "/", "model": ",", "before": " Ishaan cannot be on Fri, Vikram cannot be on Mon.\nc7: Vikram in Tue/Wed"}
+{"step": 750, "id": "scheduling-e58ab71cc553", "fam": "scheduling", "pos": 54, "n": 207, "p": 0.0264, "target": "5", "model": "1", "before": " Leela in Tue/Thu/Fri.\nc3: Pooja in Mon/Wed/Thu.\nc"}
+{"step": 750, "id": "n_word_test-val-5", "fam": "n_word_test", "pos": 23, "n": 36, "p": 0.0268, "target": ",", "model": " =", "before": "Word:   P L A N E T\nSorted: A E L N P T\nSame place: N"}
+{"step": 750, "id": "n_route-val-8", "fam": "n_route", "pos": 65, "n": 82, "p": 0.0268, "target": ".", "model": ",", "before": "+23=23.\nFix Elmsley (13): Dalton 13+6=19"}
+{"step": 750, "id": "h_seating-val-4", "fam": "h_seating", "pos": 31, "n": 293, "p": 0.0287, "target": "An", "model": "c", "before": " in seat 1; clockwise = left.\nc7 (Harini=1): Yash = 2.\n"}
+{"step": 750, "id": "seating-93f522ad7a31", "fam": "seating", "pos": 83, "n": 383, "p": 0.0326, "target": " can", "model": " could", "before": "2: since Neha is in seat 1, Imran must be in seat 5.\nSiddharth"}
+{"step": 750, "id": "n_dice-val-4", "fam": "n_dice", "pos": 12, "n": 25, "p": 0.0408, "target": "2", "model": "1", "before": "Inner cube: (8 - 2)^3 = "}
+{"step": 750, "id": "h_direction-val-7", "fam": "h_direction", "pos": 60, "n": 93, "p": 0.0412, "target": "West", "model": "North", "before": "5).\nNorth 5: (2, 0).\nEast 5: (7, 0).\n"}
+{"step": 750, "id": "seating-74dbc96e8b44", "fam": "seating", "pos": 83, "n": 301, "p": 0.0421, "target": "2", "model": "3", "before": "4: since Arjun is in seat 1, Bhavna must be in seat 7.\nClue "}
+{"step": 750, "id": "n_analogy-val-8", "fam": "n_analogy", "pos": 0, "n": 88, "p": 0.046, "target": "ZY", "model": "Compare", "before": ""}
+{"step": 750, "id": "h_seating-val-7", "fam": "h_seating", "pos": 47, "n": 201, "p": 0.0466, "target": "R", "model": "I", "before": "1): Pooja = 3.\nc3 (Swati=1): Tarun = 2.\n"}
+{"step": 750, "id": "h_seating-val-6", "fam": "h_seating", "pos": 153, "n": 279, "p": 0.0467, "target": "Pr", "model": "I", "before": "; so Aditya = 5.\nc1 (Aditya=5): Wei = 8.\n"}
+{"step": 750, "id": "n_syllogism-val-7", "fam": "n_syllogism", "pos": 75, "n": 99, "p": 0.0478, "target": "pil", "model": "not", "before": "2) All pilots are wizards: counterexample with only these kinds: [pilots, not roses, not wizards] ["}
+{"step": 750, "id": "n_knights-val-7", "fam": "n_knights", "pos": 75, "n": 148, "p": 0.0505, "target": " Z", "model": " R", "before": " Yash's statement is false but Yash is T. No.\nYash=T Ravi=F Zoya=T:"}
+{"step": 750, "id": "blood-1ac512404997", "fam": "blood", "pos": 17, "n": 94, "p": 0.0527, "target": "R", "model": "Pri", "before": "Chain of links: Ravi - Priya - Swati - Nikhil.\n"}
+{"step": 750, "id": "h_scheduling-val-1", "fam": "h_scheduling", "pos": 309, "n": 343, "p": 0.0542, "target": "left", "model": "c", "before": " Tue.\nc2: Hiring = Mon.\nleft: Sales = Tue.\nleft: Marketing = Thu.\n"}
+{"step": 750, "id": "n_count-val-8", "fam": "n_count", "pos": 16, "n": 46, "p": 0.0557, "target": " P", "model": " A", "before": "5 letters: 5! = 120.\nRepeats:"}
+{"step": 750, "id": "blood-53c3e2fc9980", "fam": "blood", "pos": 28, "n": 136, "p": 0.0573, "target": " sister", "model": " sibling", "before": ": Varun - Nisha - Kavya - Meera - Fatima.\nKavya is Meera's"}
+{"step": 750, "id": "coding-d891049ec63e", "fam": "coding", "pos": 127, "n": 183, "p": 0.0592, "target": " and", "model": " also", "before": "us', 'zi', 'mus', 'sal'. 'sal' is already the code for 'apple'. 'mus'"}
+{"step": 750, "id": "h_series-val-7", "fam": "h_series", "pos": 0, "n": 53, "p": 0.0603, "target": "Each", "model": "D", "before": ""}
+{"step": 750, "id": "n_knights-val-4", "fam": "n_knights", "pos": 105, "n": 128, "p": 0.0605, "target": " every", "model": " G", "before": "i's statement is false but Gauri is T. No.\nGauri=T Dev=F Yash=F:"}
+{"step": 750, "id": "h_scheduling-val-0", "fam": "h_scheduling", "pos": 239, "n": 329, "p": 0.0609, "target": "4", "model": "1", "before": ": Pranav = Mon.\nc8: Mumbai = Tue.\nc9: Hana = Tue.\nc"}
+{"step": 750, "id": "n_boxes-val-8", "fam": "n_boxes", "pos": 18, "n": 82, "p": 0.0715, "target": "grey", "model": "pink", "before": "blue = 1.\ngreen: 1 + 2 = 3.\n"}
+{"step": 750, "id": "scheduling-8d40b52c51e4", "fam": "scheduling", "pos": 47, "n": 77, "p": 0.0759, "target": "6", "model": "7", "before": " = Tue.\nc4: Chess = Wed.\nc1: Yoga = Thu, Drama = Fri.\nc"}
+{"step": 750, "id": "n_knights-val-6", "fam": "n_knights", "pos": 115, "n": 167, "p": 0.0799, "target": " Tar", "model": " Ad", "before": " is false but Swati is T. No.\nAditi=T Swati=T Shreya=F Tarun=F:"}
+{"step": 750, "id": "seating-2f62a6a65928", "fam": "seating", "pos": 73, "n": 289, "p": 0.0826, "target": "I", "model": "Cl", "before": "Clue 4: since Tarun is in seat 3, Gauri must be in seat 5.\n"}
+{"step": 750, "id": "h_scheduling-val-5", "fam": "h_scheduling", "pos": 199, "n": 256, "p": 0.0839, "target": "4", "model": "6", "before": "5: Painting = Tue.\nc2: Rohan = Wed.\nc1: Music = Wed.\nc"}
+{"step": 750, "id": "calendar-f7a6eaa69495", "fam": "calendar", "pos": 303, "n": 340, "p": 0.0853, "target": "5", "model": "1", "before": "244, 250. Total = 250; 250 mod 7 = "}
+{"step": 750, "id": "series-fe544fbfe4c6", "fam": "series", "pos": 57, "n": 148, "p": 0.0863, "target": "6", "model": "1", "before": " 7; 4 + 7 = 11; 7 + 11 = 18; "}
+{"step": 750, "id": "scheduling-ddb97dc47858", "fam": "scheduling", "pos": 50, "n": 123, "p": 0.0871, "target": "/", "model": "/W", "before": "\nc9: Manager = Fri.\nc1: Pune cannot be on Tue.\nc3: Pune in Mon"}
+{"step": 750, "id": "n_dice-val-6", "fam": "n_dice", "pos": 0, "n": 32, "p": 0.0925, "target": "Face", "model": "Edges", "before": ""}
+{"step": 750, "id": "scheduling-210a4b5f1bef", "fam": "scheduling", "pos": 64, "n": 103, "p": 0.0966, "target": "5", "model": "2", "before": " in Tue/Wed.\nc6: Lucknow = Wed.\nc4: Farhan = Tue.\nc"}
+{"step": 750, "id": "coding-def0a8f42d69", "fam": "coding", "pos": 159, "n": 194, "p": 0.1001, "target": "9", "model": "2", "before": ", ..., A=26) + (number of letters).\nNow CARPET: 24+26+"}
+{"step": 750, "id": "series-e02f5cdda92d", "fam": "series", "pos": 67, "n": 175, "p": 0.103, "target": "5", "model": "3", "before": " 2 + 3 = 17; 17 x 2 + 3 = 37; "}
+{"step": 750, "id": "n_dice-val-3", "fam": "n_dice", "pos": 0, "n": 30, "p": 0.1037, "target": "Face", "model": "Edges", "before": ""}
+{"step": 750, "id": "n_word_test-val-4", "fam": "n_word_test", "pos": 11, "n": 30, "p": 0.1081, "target": " WINDOW", "model": " W", "before": "Order: ORANGE, RIVER, ROCKET,"}
+{"step": 750, "id": "scheduling-123e5880cd35", "fam": "scheduling", "pos": 77, "n": 125, "p": 0.1117, "target": "2", "model": "1", "before": " Kochi in Wed/Thu/Fri.\nc4: Kochi = Fri, Imran = Tue.\nc"}
+{"step": 750, "id": "calendar-d55303a31c7c", "fam": "calendar", "pos": 272, "n": 329, "p": 0.1145, "target": "6", "model": "5", "before": "34, 244. Total = 244 days; 244 mod 7 = "}
+{"step": 750, "id": "h_seating-val-3", "fam": "h_seating", "pos": 48, "n": 222, "p": 0.115, "target": "6", "model": "5", "before": ",4,5,6,7; c1 rules out 3,4,5; c3 rules out "}
+{"step": 750, "id": "h_scheduling-val-4", "fam": "h_scheduling", "pos": 158, "n": 239, "p": 0.1199, "target": "3", "model": "5", "before": "9: Isha = Wed.\nc6: Logistics = Wed.\nc4: Security = Thu.\nc"}
+{"step": 750, "id": "n_syllogism-val-8", "fam": "n_syllogism", "pos": 32, "n": 112, "p": 0.1241, "target": "not", "model": "app", "before": "; Some pens are not farmers.\n(1) Some apples are not farmers: counterexample with only these kinds: ["}
+{"step": 750, "id": "n_boxes-val-5", "fam": "n_boxes", "pos": 6, "n": 82, "p": 0.1247, "target": "grey", "model": "blue", "before": "pink = 3.\n"}
+{"step": 750, "id": "h_series-val-9", "fam": "h_series", "pos": 13, "n": 76, "p": 0.1286, "target": " +", "model": ",", "before": "Compare with cubes: 125 = 5^3"}
+{"step": 750, "id": "h_seating-val-2", "fam": "h_seating", "pos": 45, "n": 159, "p": 0.1295, "target": "Le", "model": "c", "before": "anya=1): Rahul = 3.\nc4 (Rahul=3): Harsh = 6.\n"}
+{"step": 750, "id": "h_seating-val-8", "fam": "h_seating", "pos": 113, "n": 247, "p": 0.1299, "target": "4", "model": "1", "before": "): Rahul = 3.\nHana: free 1,2,4,5; c2 rules out "}
+{"step": 750, "id": "seating-e1aed524b907", "fam": "seating", "pos": 138, "n": 264, "p": 0.1329, "target": " seat", "model": " seats", "before": " must be in seat 2.\nTarun could only use the free seats 1, 4 and 5;"}
+{"step": 750, "id": "h_seating-val-1", "fam": "h_seating", "pos": 47, "n": 159, "p": 0.1329, "target": "Ar", "model": "N", "before": "): Shreya = 3.\nc4 (Shreya=3): Asha = 2.\n"}
+{"step": 750, "id": "coding-c0faf2edcf78", "fam": "coding", "pos": 272, "n": 329, "p": 0.1364, "target": " I", "model": " IL", "before": ", O15->L12, O15->L12, T20->G7, giving"}
+{"step": 750, "id": "n_boxes-val-9", "fam": "n_boxes", "pos": 6, "n": 82, "p": 0.1384, "target": "red", "model": "blue", "before": "black = 3.\n"}
+{"step": 750, "id": "h_scheduling-val-9", "fam": "h_scheduling", "pos": 99, "n": 170, "p": 0.1482, "target": "2", "model": "6", "before": " = Wed, Rahul = Tue.\nleft: Pune = Thu.\nc5: Meera = Mon.\nc"}
+{"step": 750, "id": "n_knights-val-2", "fam": "n_knights", "pos": 155, "n": 178, "p": 0.1542, "target": " every", "model": " Far", "before": "an's statement is false but Rohan is T. No.\nFarhan=F Rohan=T Gauri=F:"}
+{"step": 750, "id": "n_route-val-5", "fam": "n_route", "pos": 50, "n": 81, "p": 0.1567, "target": " no", "model": " Far", "before": "0+18=18, Dalton 0+20=20.\nFix Hilton (10):"}
+{"step": 750, "id": "n_clock-val-3", "fam": "n_clock", "pos": 1, "n": 18, "p": 0.1577, "target": " x", "model": "1", "before": "2"}
+{"step": 750, "id": "series-c7863afee25c", "fam": "series", "pos": 8, "n": 159, "p": 0.1581, "target": "1", "model": "2", "before": "Compare with squares: 4 = "}
+{"step": 750, "id": "coding-36dfd50e5d82", "fam": "coding", "pos": 190, "n": 212, "p": 0.169, "target": " RO", "model": " ROC", "before": "2=11 K, C3+2=5 E, R18+2=20 T, giving"}
+{"step": 750, "id": "seating-847569c201f2", "fam": "seating", "pos": 105, "n": 310, "p": 0.175, "target": "Ar", "model": "Cl", "before": "Clue 2: since Rohan is in seat 1, Kavya must be in seat 4.\n"}
+{"step": 750, "id": "n_route-val-7", "fam": "n_route", "pos": 60, "n": 100, "p": 0.1824, "target": ",", "model": ".", "before": " 0+17=17.\nFix Dalton (11): Hilton 11+4=15"}
+{"step": 750, "id": "calendar-d7518cd20d7d", "fam": "calendar", "pos": 15, "n": 68, "p": 0.1952, "target": "6", "model": "4", "before": "The 1st is a Friday, so the first Wednesday is the "}
+{"step": 750, "id": "n_route-val-4", "fam": "n_route", "pos": 37, "n": 72, "p": 0.1988, "target": " El", "model": " Gar", "before": " Alton 0+4=4.\nFix Alton (4): Corby 4+5=9,"}
+{"step": 750, "id": "h_seating-val-5", "fam": "h_seating", "pos": 100, "n": 266, "p": 0.2032, "target": "Im", "model": "S", "before": "): Yash = 4.\nc3 (Sneha=2): Karthik = 7.\n"}
+{"step": 750, "id": "n_inequality-val-8", "fam": "n_inequality", "pos": 9, "n": 31, "p": 0.2069, "target": " >", "model": " >=", "before": "Chain: C > A >= T >= B"}
+{"step": 750, "id": "calendar-098298510ca3", "fam": "calendar", "pos": 226, "n": 288, "p": 0.218, "target": "1", "model": "2", "before": "32, 141. Total = 141 days; 141 mod 7 = "}
+{"step": 750, "id": "coding-791a923d66f1", "fam": "coding", "pos": 13, "n": 319, "p": 0.2208, "target": "In", "model": "Compare", "before": "Work out the rule from MONKEY -> CIORSQ.\n"}
+{"step": 750, "id": "seating-477446ca549a", "fam": "seating", "pos": 93, "n": 209, "p": 0.2254, "target": "4", "model": "5", "before": " 3.\nDev could only use the free seats 1, 4 and 5; seats 1 and "}
+{"step": 750, "id": "scheduling-4dcca846eed2", "fam": "scheduling", "pos": 28, "n": 93, "p": 0.2337, "target": "4", "model": "2", "before": " each kind per day.\nc1: Tanvi = Tue.\nc3: Lucknow = Wed.\nc"}
+{"step": 750, "id": "n_boxes-val-1", "fam": "n_boxes", "pos": 6, "n": 69, "p": 0.2386, "target": "black", "model": "red", "before": "green = 2.\n"}
+{"step": 750, "id": "calendar-5226c0454003", "fam": "calendar", "pos": 20, "n": 87, "p": 0.2393, "target": "1", "model": "0", "before": "After the first leg (4 hours 35 minutes): 05:25 -> "}
+{"step": 750, "id": "n_ranking-val-9", "fam": "n_ranking", "pos": 188, "n": 198, "p": 0.2398, "target": " Har", "model": " Roh", "before": " > Isha > Harini > Suresh > Aditya > Varun.\n4th from the end is"}
+{"step": 750, "id": "seating-e47556f7c099", "fam": "seating", "pos": 108, "n": 326, "p": 0.2419, "target": "Sw", "model": "Tan", "before": "ue 4: since Siddharth is in seat 1, Pooja must be in seat 2.\n"}
+{"step": 750, "id": "seating-6fa5bc8d50d4", "fam": "seating", "pos": 52, "n": 302, "p": 0.2451, "target": "2", "model": "1", "before": "' means one seat number lower.\nClue 6 puts Gaurav in seat 2.\nClue "}
+{"step": 750, "id": "seating-2add4c6ce952", "fam": "seating", "pos": 123, "n": 235, "p": 0.2535, "target": "Le", "model": "Cl", "before": "\nClue 1: since Ravi is in seat 4, Harini must be in seat 5.\n"}
+{"step": 750, "id": "h_blood-val-4", "fam": "h_blood", "pos": 0, "n": 170, "p": 0.2591, "target": "Chain", "model": "The", "before": ""}
+{"step": 750, "id": "h_arith-val-5", "fam": "h_arith", "pos": 64, "n": 78, "p": 0.2603, "target": "0", "model": "\n", "before": "7 = 162.\n60 x 100 / 162 = 37."}
+{"step": 750, "id": "coding-930ee4006529", "fam": "coding", "pos": 159, "n": 162, "p": 0.2684, "target": "ILL", "model": "ILLA", "before": "1->1->A, 7->7->G, 5->5->E.\nANSWER: V"}
+{"step": 750, "id": "seating-e58e490c5fa3", "fam": "seating", "pos": 61, "n": 275, "p": 0.2748, "target": " seat", "model": " seats", "before": "oya could only use the free seats 1, 2, 3, 4, 5 and 6;"}
+{"step": 750, "id": "h_seating-val-9", "fam": "h_seating", "pos": 77, "n": 220, "p": 0.2749, "target": "6", "model": "2", "before": " 2,3,4,6,7; c2 rules out 3,4; c5 rules out "}
+{"step": 750, "id": "h_blood-val-3", "fam": "h_blood", "pos": 1, "n": 80, "p": 0.2783, "target": ":", "model": " of", "before": "Chain"}
+{"step": 750, "id": "blood-6a611ff720f1", "fam": "blood", "pos": 22, "n": 131, "p": 0.2802, "target": "S", "model": "Har", "before": "Chain of links: Meera - Harsh - Siddharth - Gaurav - Vikram.\n"}
+{"step": 750, "id": "scheduling-92665200de41", "fam": "scheduling", "pos": 57, "n": 91, "p": 0.2884, "target": " R", "model": " Painting", "before": ".\nc5: Cooking = Wed.\nc1: Drama = Tue, Riya = Tue.\nleft:"}
+{"step": 750, "id": "blood-1e930a35ebc9", "fam": "blood", "pos": 20, "n": 108, "p": 0.2898, "target": "B", "model": "S", "before": "Chain of links: Bhavna - Suresh - Nisha - Aditya.\n"}
+{"step": 750, "id": "h_seating-val-0", "fam": "h_seating", "pos": 108, "n": 214, "p": 0.2903, "target": "5", "model": "3", "before": "): Divya = 4.\nAarav: free 1,3,5; c3 rules out "}
+{"step": 750, "id": "n_route-val-1", "fam": "n_route", "pos": 34, "n": 85, "p": 0.2939, "target": " Cor", "model": " El", "before": " Alton (0): Dalton 0+18=18, Barton 0+20=20,"}
+{"step": 750, "id": "seating-ba923fb0d199", "fam": "seating", "pos": 70, "n": 220, "p": 0.2955, "target": "4", "model": "2", "before": "3.\nDiya could only use the free seats 1, 2, 4 and 5; seats "}
+{"step": 750, "id": "n_chain-val-8", "fam": "n_chain", "pos": 49, "n": 64, "p": 0.3037, "target": " -", "model": " (-", "before": "9 = -6.\nZ = -6 - 5 = -11.\nB = -11 +"}
+{"step": 750, "id": "n_syllogism-val-0", "fam": "n_syllogism", "pos": 39, "n": 109, "p": 0.3064, "target": "d", "model": "not", "before": "(1) No pilots are dancers: counterexample with only these kinds: [dancers, robots, not pilots] ["}
+{"step": 750, "id": "n_knights-val-8", "fam": "n_knights", "pos": 146, "n": 169, "p": 0.309, "target": " every", "model": " Maria", "before": " Sneha's statement is false but Sneha is T. No.\nMaria=F Sneha=T Kavya=F:"}
+{"step": 750, "id": "blood-07772ca2b9a7", "fam": "blood", "pos": 73, "n": 165, "p": 0.3141, "target": "G", "model": "Div", "before": "ya is Yash's wife and Yash is Vikram's father, so Diya is Vikram's mother.\n"}
+{"step": 750, "id": "blood-aef37863cd8b", "fam": "blood", "pos": 0, "n": 129, "p": 0.3158, "target": "Chain", "model": "The", "before": ""}
+{"step": 750, "id": "n_count-val-7", "fam": "n_count", "pos": 6, "n": 32, "p": 0.3268, "target": " /", "model": " =", "before": "16 x 15"}
+{"step": 750, "id": "n_one_truth-val-6", "fam": "n_one_truth", "pos": 13, "n": 78, "p": 0.3311, "target": " F", "model": " T", "before": "Need exactly 3 true.\nIf Elena: F T F"}
+{"step": 750, "id": "n_one_truth-val-4", "fam": "n_one_truth", "pos": 26, "n": 77, "p": 0.3381, "target": " T", "model": " F", "before": " exactly 1 true.\nIf Kabir: T F F F = 1 true. Fits.\nIf Dev:"}
+{"step": 750, "id": "seating-23dc84cb0d46", "fam": "seating", "pos": 84, "n": 273, "p": 0.3486, "target": "2", "model": "3", "before": "1: since Karthik is in seat 1, Priya must be in seat 2.\nClue "}
+{"step": 750, "id": "blood-ed9dc1994a10", "fam": "blood", "pos": 1, "n": 102, "p": 0.3666, "target": " of", "model": ":", "before": "Chain"}
+{"step": 750, "id": "series-d49a5b436d39", "fam": "series", "pos": 0, "n": 112, "p": 0.379, "target": "Rule", "model": "Rule", "before": ""}
+{"step": 750, "id": "n_one_truth-val-0", "fam": "n_one_truth", "pos": 14, "n": 65, "p": 0.3812, "target": " F", "model": " T", "before": "Need exactly 1 true.\nIf Aarav: F T"}
+{"step": 750, "id": "h_series-val-4", "fam": "h_series", "pos": 0, "n": 56, "p": 0.382, "target": "Products", "model": "D", "before": ""}
+{"step": 750, "id": "h_direction-val-3", "fam": "h_direction", "pos": 78, "n": 135, "p": 0.3846, "target": "North", "model": "South", "before": "\nSouth 5: (-10, -1).\nEast 12: (2, -1).\n"}
+{"step": 750, "id": "seating-31c6f621560e", "fam": "seating", "pos": 114, "n": 271, "p": 0.3848, "target": "6", "model": "2", "before": "2, 3, 5 and 6; seats 3 and 5 would break clue 1; seat "}
+{"step": 750, "id": "coding-e29f00bb6f6b", "fam": "coding", "pos": 13, "n": 254, "p": 0.3904, "target": "Compare", "model": "Compare", "before": "Work out the rule from LAPTOP -> OWSPRL.\n"}
+{"step": 750, "id": "n_grid_paths-val-2", "fam": "n_grid_paths", "pos": 94, "n": 107, "p": 0.396, "target": "3", "model": "4", "before": "1 4 10 20 35\nRow 5: 1 5 15 "}
+{"step": 750, "id": "coding-b1a6e6cd7496", "fam": "coding", "pos": 317, "n": 319, "p": 0.4402, "target": " HOUSE", "model": " HOUSE", "before": "1->U, 40->19->S, 12->5->E.\nANSWER:"}
+{"step": 750, "id": "n_route-val-9", "fam": "n_route", "pos": 14, "n": 111, "p": 0.4422, "target": " Hilton", "model": " El", "before": "Start Alton = 0.\nFix Alton (0):"}
+{"step": 750, "id": "n_route-val-3", "fam": "n_route", "pos": 37, "n": 73, "p": 0.4509, "target": " Dalton", "model": " Dalton", "before": " Alton 0+18=18, Hilton 0+4=4.\nFix Hilton (4):"}
+{"step": 750, "id": "scheduling-0930719c47e6", "fam": "scheduling", "pos": 37, "n": 65, "p": 0.4569, "target": "1", "model": "5", "before": " Swimming = Tue.\nc4: Ishaan = Wed.\nc2: Harini = Thu.\nc"}
+{"step": 750, "id": "calendar-d94b53c06783", "fam": "calendar", "pos": 88, "n": 308, "p": 0.4683, "target": " (", "model": ",", "before": " year from 1965 to 1975: 1968, 1972"}
+{"step": 750, "id": "series-17b17dbfcf4f", "fam": "series", "pos": 5, "n": 104, "p": 0.4805, "target": " the", "model": " ", "before": "Rule: each term is"}
+{"step": 750, "id": "n_word_test-val-8", "fam": "n_word_test", "pos": 6, "n": 21, "p": 0.4921, "target": " R", "model": " W", "before": "Sorted: E F L O"}
+{"step": 750, "id": "h_series-val-5", "fam": "h_series", "pos": 0, "n": 55, "p": 0.4939, "target": "Each", "model": "Each", "before": ""}
+{"step": 750, "id": "n_boxes-val-2", "fam": "n_boxes", "pos": 18, "n": 82, "p": 0.5027, "target": "black", "model": "black", "before": "blue = 4.\ngrey: 4 + 1 = 5.\n"}
+{"step": 750, "id": "n_clock-val-5", "fam": "n_clock", "pos": 1, "n": 18, "p": 0.5063, "target": " x", "model": " x", "before": "2"}
+{"step": 750, "id": "scheduling-579966799269", "fam": "scheduling", "pos": 27, "n": 91, "p": 0.5393, "target": "3", "model": "3", "before": " of each kind per day.\nc1: Imran = Tue.\nc5: Tester = Wed.\nc"}
+{"step": 750, "id": "n_dice-val-1", "fam": "n_dice", "pos": 0, "n": 25, "p": 0.5438, "target": "Opp", "model": "Opp", "before": ""}
+{"step": 754, "id": "h_calendar-val-2", "fam": "h_calendar", "pos": 87, "n": 149, "p": 0.0, "target": "2", "model": "3", "before": " 7 = 1.\n5 September 2048 to 4 October 2048: "}
+{"step": 754, "id": "h_coding-val-9", "fam": "h_coding", "pos": 0, "n": 159, "p": 0.0, "target": "W", "model": "Compare", "before": ""}
+{"step": 754, "id": "h_calendar-val-7", "fam": "h_calendar", "pos": 89, "n": 162, "p": 0.0, "target": "1", "model": "3", "before": " = 5.\n21 August 2048 to 11 January 2049: "}
+{"step": 754, "id": "h_coding-val-4", "fam": "h_coding", "pos": 8, "n": 174, "p": 0.0, "target": " R", "model": "2", "before": "TRAIN -> OJBSU: T"}
+{"step": 754, "id": "h_calendar-val-9", "fam": "h_calendar", "pos": 93, "n": 190, "p": 0.0, "target": "2", "model": "3", "before": " 7 = 5.\n9 October 1997 to 9 July 1998: "}
+{"step": 754, "id": "h_direction-val-6", "fam": "h_direction", "pos": 114, "n": 135, "p": 0.0, "target": "1", "model": "3", "before": "34, -10).\nNorth 10: (34, 0).\nDistance = sqrt("}
+{"step": 754, "id": "h_calendar-val-4", "fam": "h_calendar", "pos": 83, "n": 170, "p": 0.0, "target": "7", "model": "3", "before": " = 3.\n25 October 2019 to 10 July 2020: "}
+{"step": 754, "id": "h_calendar-val-5", "fam": "h_calendar", "pos": 72, "n": 179, "p": 0.0, "target": "7", "model": "3", "before": " = 2.\n25 January 2015 to 11 January 2016: "}
+{"step": 754, "id": "h_calendar-val-6", "fam": "h_calendar", "pos": 91, "n": 179, "p": 0.0, "target": "1", "model": "3", "before": " = 3.\n13 July 2050 to 10 April 2051: "}
+{"step": 754, "id": "h_coding-val-8", "fam": "h_coding", "pos": 9, "n": 190, "p": 0.0, "target": " O", "model": "6", "before": "FOREST -> VUGTQH: F"}
+{"step": 754, "id": "n_analogy-val-1", "fam": "n_analogy", "pos": 0, "n": 77, "p": 0.0001, "target": "P", "model": "Compare", "before": ""}
+{"step": 754, "id": "n_analogy-val-4", "fam": "n_analogy", "pos": 0, "n": 79, "p": 0.0001, "target": "Q", "model": "Compare", "before": ""}
+{"step": 754, "id": "h_coding-val-6", "fam": "h_coding", "pos": 0, "n": 165, "p": 0.0001, "target": "G", "model": "Compare", "before": ""}
+{"step": 754, "id": "h_direction-val-8", "fam": "h_direction", "pos": 110, "n": 159, "p": 0.0001, "target": "North", "model": "East", "before": " 6: (-16, -14).\nSouth 2: (-16, -16).\n"}
+{"step": 754, "id": "n_analogy-val-5", "fam": "n_analogy", "pos": 0, "n": 89, "p": 0.0002, "target": "VC", "model": "Compare", "before": ""}
+{"step": 754, "id": "h_coding-val-0", "fam": "h_coding", "pos": 12, "n": 166, "p": 0.0002, "target": "N", "model": "Q", "before": "MARKET -> QCLSYJ: M13->"}
+{"step": 754, "id": "h_coding-val-7", "fam": "h_coding", "pos": 0, "n": 186, "p": 0.0003, "target": "VAL", "model": "Compare", "before": ""}
+{"step": 754, "id": "n_analogy-val-0", "fam": "n_analogy", "pos": 0, "n": 75, "p": 0.0004, "target": "Z", "model": "Compare", "before": ""}
+{"step": 754, "id": "h_coding-val-5", "fam": "h_coding", "pos": 0, "n": 160, "p": 0.0004, "target": "VAL", "model": "Compare", "before": ""}
+{"step": 754, "id": "h_coding-val-2", "fam": "h_coding", "pos": 0, "n": 144, "p": 0.0004, "target": "T", "model": "Compare", "before": ""}
+{"step": 754, "id": "h_scheduling-val-2", "fam": "h_scheduling", "pos": 306, "n": 406, "p": 0.0004, "target": " Thu", "model": " Mon", "before": ": Tara in Wed/Thu.\nonly one left for Fri: Gaurav = Fri.\nonly one left for"}
+{"step": 754, "id": "n_word_test-val-9", "fam": "n_word_test", "pos": 2, "n": 21, "p": 0.0011, "target": " A", "model": " E", "before": "Sorted:"}
+{"step": 754, "id": "scheduling-676d93df4208", "fam": "scheduling", "pos": 45, "n": 165, "p": 0.0023, "target": "8", "model": "1", "before": " Manager = Fri.\nc1: Aditya cannot be on Wed, Tarun cannot be on Wed.\nc"}
+{"step": 754, "id": "h_arith-val-4", "fam": "h_arith", "pos": 62, "n": 78, "p": 0.0037, "target": "2", "model": "3", "before": " 72 = 279.\n92 x 100 / 279 = 3"}
+{"step": 754, "id": "h_calendar-val-8", "fam": "h_calendar", "pos": 81, "n": 139, "p": 0.0042, "target": "6", "model": "9", "before": " = 4.\n3 October 2038 to 19 October 2038: 1"}
+{"step": 754, "id": "n_syllogism-val-2", "fam": "n_syllogism", "pos": 76, "n": 100, "p": 0.0044, "target": "po", "model": "not", "before": "2) All poets are pilots: counterexample with only these kinds: [poets, not chairs, not pilots] ["}
+{"step": 754, "id": "n_knights-val-1", "fam": "n_knights", "pos": 28, "n": 386, "p": 0.006, "target": " Pri", "model": " H", "before": "-teller, F = liar. Try the cases.\nPriya=T Hana=T Harini=T Asha=T:"}
+{"step": 754, "id": "h_scheduling-val-8", "fam": "h_scheduling", "pos": 357, "n": 398, "p": 0.0062, "target": "9", "model": "5", "before": "jun = Sat.\nc3: Karthik = Mon.\nc6: Zoya = Fri.\nc"}
+{"step": 754, "id": "n_analogy-val-6", "fam": "n_analogy", "pos": 0, "n": 82, "p": 0.0074, "target": "SK", "model": "Compare", "before": ""}
+{"step": 754, "id": "scheduling-031c60696ebe", "fam": "scheduling", "pos": 29, "n": 65, "p": 0.0078, "target": "5", "model": "2", "before": " kind per day.\nc1: Siddharth = Tue.\nc3: Farhan = Wed.\nc"}
+{"step": 754, "id": "h_scheduling-val-3", "fam": "h_scheduling", "pos": 149, "n": 268, "p": 0.0103, "target": " =", "model": " in", "before": "/Wed.\nc9: Pune in Mon/Tue, Jaipur in Tue/Wed.\nc1: Chess"}
+{"step": 754, "id": "coding-7114559f0ca6", "fam": "coding", "pos": 126, "n": 169, "p": 0.0105, "target": "U", "model": "S", "before": " for each number (read the letter counting from Z): 25->25->B, 6->6->"}
+{"step": 754, "id": "n_analogy-val-7", "fam": "n_analogy", "pos": 0, "n": 69, "p": 0.0108, "target": "AG", "model": "Compare", "before": ""}
+{"step": 754, "id": "h_scheduling-val-7", "fam": "h_scheduling", "pos": 195, "n": 517, "p": 0.0115, "target": " Har", "model": " Tan", "before": "Thu/Fri/Sat.\nc6: Tanvi in Wed/Thu/Fri/Sat.\nc7:"}
+{"step": 754, "id": "coding-b003dd1a73be", "fam": "coding", "pos": 167, "n": 204, "p": 0.0165, "target": "6", "model": "2", "before": " (sum of reverse letter values (Z=1, ..., A=26)).\nNow SUMMER: 8+"}
+{"step": 754, "id": "coding-bb09b0c8fa02", "fam": "coding", "pos": 30, "n": 189, "p": 0.0175, "target": "3", "model": "5", "before": "1, B=2, ..., Z=26.\nLetter sums vs codes: FIELD (5 letters): sum "}
+{"step": 754, "id": "n_syllogism-val-5", "fam": "n_syllogism", "pos": 37, "n": 61, "p": 0.0219, "target": "s", "model": "not", "before": ".\nAll singers are apples: counterexample with only these kinds: [singers, not wizards, not apples] ["}
+{"step": 754, "id": "h_scheduling-val-6", "fam": "h_scheduling", "pos": 143, "n": 219, "p": 0.024, "target": "4", "model": "6", "before": ", Isha = Fri.\nc2: Rohan = Sat.\nc5: Hindi = Thu.\nc"}
+{"step": 754, "id": "scheduling-2460eca0fefd", "fam": "scheduling", "pos": 85, "n": 158, "p": 0.0249, "target": "/", "model": ",", "before": " Ishaan cannot be on Fri, Vikram cannot be on Mon.\nc7: Vikram in Tue/Wed"}
+{"step": 754, "id": "n_route-val-8", "fam": "n_route", "pos": 65, "n": 82, "p": 0.0256, "target": ".", "model": ",", "before": "+23=23.\nFix Elmsley (13): Dalton 13+6=19"}
+{"step": 754, "id": "scheduling-e58ab71cc553", "fam": "scheduling", "pos": 54, "n": 207, "p": 0.0264, "target": "5", "model": "1", "before": " Leela in Tue/Thu/Fri.\nc3: Pooja in Mon/Wed/Thu.\nc"}
+{"step": 754, "id": "n_word_test-val-5", "fam": "n_word_test", "pos": 23, "n": 36, "p": 0.0272, "target": ",", "model": " =", "before": "Word:   P L A N E T\nSorted: A E L N P T\nSame place: N"}
+{"step": 754, "id": "h_seating-val-4", "fam": "h_seating", "pos": 31, "n": 293, "p": 0.0287, "target": "An", "model": "c", "before": " in seat 1; clockwise = left.\nc7 (Harini=1): Yash = 2.\n"}
+{"step": 754, "id": "seating-93f522ad7a31", "fam": "seating", "pos": 83, "n": 383, "p": 0.0321, "target": " can", "model": " could", "before": "2: since Neha is in seat 1, Imran must be in seat 5.\nSiddharth"}
+{"step": 754, "id": "n_dice-val-4", "fam": "n_dice", "pos": 12, "n": 25, "p": 0.0396, "target": "2", "model": "1", "before": "Inner cube: (8 - 2)^3 = "}
+{"step": 754, "id": "seating-74dbc96e8b44", "fam": "seating", "pos": 83, "n": 301, "p": 0.0408, "target": "2", "model": "3", "before": "4: since Arjun is in seat 1, Bhavna must be in seat 7.\nClue "}
+{"step": 754, "id": "h_direction-val-7", "fam": "h_direction", "pos": 60, "n": 93, "p": 0.0437, "target": "West", "model": "North", "before": "5).\nNorth 5: (2, 0).\nEast 5: (7, 0).\n"}
+{"step": 754, "id": "n_analogy-val-8", "fam": "n_analogy", "pos": 0, "n": 88, "p": 0.0453, "target": "ZY", "model": "Compare", "before": ""}
+{"step": 754, "id": "h_seating-val-6", "fam": "h_seating", "pos": 153, "n": 279, "p": 0.046, "target": "Pr", "model": "I", "before": "; so Aditya = 5.\nc1 (Aditya=5): Wei = 8.\n"}
+{"step": 754, "id": "h_seating-val-7", "fam": "h_seating", "pos": 47, "n": 201, "p": 0.0466, "target": "R", "model": "I", "before": "1): Pooja = 3.\nc3 (Swati=1): Tarun = 2.\n"}
+{"step": 754, "id": "n_syllogism-val-7", "fam": "n_syllogism", "pos": 75, "n": 99, "p": 0.0479, "target": "pil", "model": "not", "before": "2) All pilots are wizards: counterexample with only these kinds: [pilots, not roses, not wizards] ["}
+{"step": 754, "id": "n_knights-val-7", "fam": "n_knights", "pos": 75, "n": 148, "p": 0.0503, "target": " Z", "model": " R", "before": " Yash's statement is false but Yash is T. No.\nYash=T Ravi=F Zoya=T:"}
+{"step": 754, "id": "h_scheduling-val-1", "fam": "h_scheduling", "pos": 309, "n": 343, "p": 0.0534, "target": "left", "model": "c", "before": " Tue.\nc2: Hiring = Mon.\nleft: Sales = Tue.\nleft: Marketing = Thu.\n"}
+{"step": 754, "id": "h_series-val-7", "fam": "h_series", "pos": 0, "n": 53, "p": 0.0536, "target": "Each", "model": "D", "before": ""}
+{"step": 754, "id": "blood-1ac512404997", "fam": "blood", "pos": 17, "n": 94, "p": 0.0543, "target": "R", "model": "Pri", "before": "Chain of links: Ravi - Priya - Swati - Nikhil.\n"}
+{"step": 754, "id": "n_count-val-8", "fam": "n_count", "pos": 16, "n": 46, "p": 0.0556, "target": " P", "model": " A", "before": "5 letters: 5! = 120.\nRepeats:"}
+{"step": 754, "id": "coding-d891049ec63e", "fam": "coding", "pos": 127, "n": 183, "p": 0.0558, "target": " and", "model": " also", "before": "us', 'zi', 'mus', 'sal'. 'sal' is already the code for 'apple'. 'mus'"}
+{"step": 754, "id": "blood-53c3e2fc9980", "fam": "blood", "pos": 28, "n": 136, "p": 0.0565, "target": " sister", "model": " sibling", "before": ": Varun - Nisha - Kavya - Meera - Fatima.\nKavya is Meera's"}
+{"step": 754, "id": "n_knights-val-4", "fam": "n_knights", "pos": 105, "n": 128, "p": 0.0614, "target": " every", "model": " G", "before": "i's statement is false but Gauri is T. No.\nGauri=T Dev=F Yash=F:"}
+{"step": 754, "id": "h_scheduling-val-0", "fam": "h_scheduling", "pos": 239, "n": 329, "p": 0.0618, "target": "4", "model": "1", "before": ": Pranav = Mon.\nc8: Mumbai = Tue.\nc9: Hana = Tue.\nc"}
+{"step": 754, "id": "n_boxes-val-8", "fam": "n_boxes", "pos": 18, "n": 82, "p": 0.0704, "target": "grey", "model": "pink", "before": "blue = 1.\ngreen: 1 + 2 = 3.\n"}
+{"step": 754, "id": "scheduling-8d40b52c51e4", "fam": "scheduling", "pos": 47, "n": 77, "p": 0.0759, "target": "6", "model": "7", "before": " = Tue.\nc4: Chess = Wed.\nc1: Yoga = Thu, Drama = Fri.\nc"}
+{"step": 754, "id": "seating-2f62a6a65928", "fam": "seating", "pos": 73, "n": 289, "p": 0.0808, "target": "I", "model": "Cl", "before": "Clue 4: since Tarun is in seat 3, Gauri must be in seat 5.\n"}
+{"step": 754, "id": "n_knights-val-6", "fam": "n_knights", "pos": 115, "n": 167, "p": 0.0809, "target": " Tar", "model": " Ad", "before": " is false but Swati is T. No.\nAditi=T Swati=T Shreya=F Tarun=F:"}
+{"step": 754, "id": "h_scheduling-val-5", "fam": "h_scheduling", "pos": 199, "n": 256, "p": 0.085, "target": "4", "model": "6", "before": "5: Painting = Tue.\nc2: Rohan = Wed.\nc1: Music = Wed.\nc"}
+{"step": 754, "id": "scheduling-ddb97dc47858", "fam": "scheduling", "pos": 50, "n": 123, "p": 0.0857, "target": "/", "model": "/W", "before": "\nc9: Manager = Fri.\nc1: Pune cannot be on Tue.\nc3: Pune in Mon"}
+{"step": 754, "id": "calendar-f7a6eaa69495", "fam": "calendar", "pos": 303, "n": 340, "p": 0.0865, "target": "5", "model": "1", "before": "244, 250. Total = 250; 250 mod 7 = "}
+{"step": 754, "id": "series-fe544fbfe4c6", "fam": "series", "pos": 57, "n": 148, "p": 0.0869, "target": "6", "model": "1", "before": " 7; 4 + 7 = 11; 7 + 11 = 18; "}
+{"step": 754, "id": "scheduling-210a4b5f1bef", "fam": "scheduling", "pos": 64, "n": 103, "p": 0.0926, "target": "5", "model": "2", "before": " in Tue/Wed.\nc6: Lucknow = Wed.\nc4: Farhan = Tue.\nc"}
+{"step": 754, "id": "n_dice-val-6", "fam": "n_dice", "pos": 0, "n": 32, "p": 0.0943, "target": "Face", "model": "Edges", "before": ""}
+{"step": 754, "id": "coding-def0a8f42d69", "fam": "coding", "pos": 159, "n": 194, "p": 0.0979, "target": "9", "model": "2", "before": ", ..., A=26) + (number of letters).\nNow CARPET: 24+26+"}
+{"step": 754, "id": "n_dice-val-3", "fam": "n_dice", "pos": 0, "n": 30, "p": 0.1042, "target": "Face", "model": "Edges", "before": ""}
+{"step": 754, "id": "series-e02f5cdda92d", "fam": "series", "pos": 67, "n": 175, "p": 0.1042, "target": "5", "model": "3", "before": " 2 + 3 = 17; 17 x 2 + 3 = 37; "}
+{"step": 754, "id": "n_word_test-val-4", "fam": "n_word_test", "pos": 11, "n": 30, "p": 0.1066, "target": " WINDOW", "model": " W", "before": "Order: ORANGE, RIVER, ROCKET,"}
+{"step": 754, "id": "scheduling-123e5880cd35", "fam": "scheduling", "pos": 77, "n": 125, "p": 0.1117, "target": "2", "model": "1", "before": " Kochi in Wed/Thu/Fri.\nc4: Kochi = Fri, Imran = Tue.\nc"}
+{"step": 754, "id": "h_seating-val-3", "fam": "h_seating", "pos": 48, "n": 222, "p": 0.1122, "target": "6", "model": "5", "before": ",4,5,6,7; c1 rules out 3,4,5; c3 rules out "}
+{"step": 754, "id": "calendar-d55303a31c7c", "fam": "calendar", "pos": 272, "n": 329, "p": 0.114, "target": "6", "model": "5", "before": "34, 244. Total = 244 days; 244 mod 7 = "}
+{"step": 754, "id": "h_scheduling-val-4", "fam": "h_scheduling", "pos": 158, "n": 239, "p": 0.12, "target": "3", "model": "5", "before": "9: Isha = Wed.\nc6: Logistics = Wed.\nc4: Security = Thu.\nc"}
+{"step": 754, "id": "n_boxes-val-5", "fam": "n_boxes", "pos": 6, "n": 82, "p": 0.1214, "target": "grey", "model": "blue", "before": "pink = 3.\n"}
+{"step": 754, "id": "n_syllogism-val-8", "fam": "n_syllogism", "pos": 32, "n": 112, "p": 0.1225, "target": "not", "model": "app", "before": "; Some pens are not farmers.\n(1) Some apples are not farmers: counterexample with only these kinds: ["}
+{"step": 754, "id": "h_series-val-9", "fam": "h_series", "pos": 13, "n": 76, "p": 0.1238, "target": " +", "model": ",", "before": "Compare with cubes: 125 = 5^3"}
+{"step": 754, "id": "h_seating-val-8", "fam": "h_seating", "pos": 113, "n": 247, "p": 0.1282, "target": "4", "model": "1", "before": "): Rahul = 3.\nHana: free 1,2,4,5; c2 rules out "}
+{"step": 754, "id": "h_seating-val-2", "fam": "h_seating", "pos": 45, "n": 159, "p": 0.1302, "target": "Le", "model": "c", "before": "anya=1): Rahul = 3.\nc4 (Rahul=3): Harsh = 6.\n"}
+{"step": 754, "id": "h_seating-val-1", "fam": "h_seating", "pos": 47, "n": 159, "p": 0.132, "target": "Ar", "model": "N", "before": "): Shreya = 3.\nc4 (Shreya=3): Asha = 2.\n"}
+{"step": 754, "id": "n_boxes-val-9", "fam": "n_boxes", "pos": 6, "n": 82, "p": 0.1366, "target": "red", "model": "blue", "before": "black = 3.\n"}
+{"step": 754, "id": "coding-c0faf2edcf78", "fam": "coding", "pos": 272, "n": 329, "p": 0.1383, "target": " I", "model": " IL", "before": ", O15->L12, O15->L12, T20->G7, giving"}
+{"step": 754, "id": "seating-e1aed524b907", "fam": "seating", "pos": 138, "n": 264, "p": 0.1384, "target": " seat", "model": " seats", "before": " must be in seat 2.\nTarun could only use the free seats 1, 4 and 5;"}
+{"step": 754, "id": "h_scheduling-val-9", "fam": "h_scheduling", "pos": 99, "n": 170, "p": 0.1389, "target": "2", "model": "6", "before": " = Wed, Rahul = Tue.\nleft: Pune = Thu.\nc5: Meera = Mon.\nc"}
+{"step": 754, "id": "n_clock-val-3", "fam": "n_clock", "pos": 1, "n": 18, "p": 0.1444, "target": " x", "model": "1", "before": "2"}
+{"step": 754, "id": "n_route-val-5", "fam": "n_route", "pos": 50, "n": 81, "p": 0.1569, "target": " no", "model": " Far", "before": "0+18=18, Dalton 0+20=20.\nFix Hilton (10):"}
+{"step": 754, "id": "n_knights-val-2", "fam": "n_knights", "pos": 155, "n": 178, "p": 0.158, "target": " every", "model": " Far", "before": "an's statement is false but Rohan is T. No.\nFarhan=F Rohan=T Gauri=F:"}
+{"step": 754, "id": "series-c7863afee25c", "fam": "series", "pos": 8, "n": 159, "p": 0.1581, "target": "1", "model": "2", "before": "Compare with squares: 4 = "}
+{"step": 754, "id": "seating-847569c201f2", "fam": "seating", "pos": 105, "n": 310, "p": 0.1673, "target": "Ar", "model": "Cl", "before": "Clue 2: since Rohan is in seat 1, Kavya must be in seat 4.\n"}
+{"step": 754, "id": "coding-36dfd50e5d82", "fam": "coding", "pos": 190, "n": 212, "p": 0.1701, "target": " RO", "model": " ROC", "before": "2=11 K, C3+2=5 E, R18+2=20 T, giving"}
+{"step": 754, "id": "n_route-val-7", "fam": "n_route", "pos": 60, "n": 100, "p": 0.1778, "target": ",", "model": ".", "before": " 0+17=17.\nFix Dalton (11): Hilton 11+4=15"}
+{"step": 754, "id": "calendar-d7518cd20d7d", "fam": "calendar", "pos": 15, "n": 68, "p": 0.1953, "target": "6", "model": "4", "before": "The 1st is a Friday, so the first Wednesday is the "}
+{"step": 754, "id": "n_route-val-4", "fam": "n_route", "pos": 37, "n": 72, "p": 0.1963, "target": " El", "model": " Gar", "before": " Alton 0+4=4.\nFix Alton (4): Corby 4+5=9,"}
+{"step": 754, "id": "h_seating-val-5", "fam": "h_seating", "pos": 100, "n": 266, "p": 0.2017, "target": "Im", "model": "S", "before": "): Yash = 4.\nc3 (Sneha=2): Karthik = 7.\n"}
+{"step": 754, "id": "n_inequality-val-8", "fam": "n_inequality", "pos": 9, "n": 31, "p": 0.2043, "target": " >", "model": " >=", "before": "Chain: C > A >= T >= B"}
+{"step": 754, "id": "calendar-098298510ca3", "fam": "calendar", "pos": 226, "n": 288, "p": 0.218, "target": "1", "model": "2", "before": "32, 141. Total = 141 days; 141 mod 7 = "}
+{"step": 754, "id": "coding-791a923d66f1", "fam": "coding", "pos": 13, "n": 319, "p": 0.2198, "target": "In", "model": "Compare", "before": "Work out the rule from MONKEY -> CIORSQ.\n"}
+{"step": 754, "id": "seating-477446ca549a", "fam": "seating", "pos": 93, "n": 209, "p": 0.2227, "target": "4", "model": "5", "before": " 3.\nDev could only use the free seats 1, 4 and 5; seats 1 and "}
+{"step": 754, "id": "calendar-5226c0454003", "fam": "calendar", "pos": 20, "n": 87, "p": 0.2337, "target": "1", "model": "0", "before": "After the first leg (4 hours 35 minutes): 05:25 -> "}
+{"step": 754, "id": "seating-6fa5bc8d50d4", "fam": "seating", "pos": 52, "n": 302, "p": 0.2337, "target": "2", "model": "1", "before": "' means one seat number lower.\nClue 6 puts Gaurav in seat 2.\nClue "}
+{"step": 754, "id": "n_boxes-val-1", "fam": "n_boxes", "pos": 6, "n": 69, "p": 0.2358, "target": "black", "model": "red", "before": "green = 2.\n"}
+{"step": 754, "id": "scheduling-4dcca846eed2", "fam": "scheduling", "pos": 28, "n": 93, "p": 0.2365, "target": "4", "model": "2", "before": " each kind per day.\nc1: Tanvi = Tue.\nc3: Lucknow = Wed.\nc"}
+{"step": 754, "id": "n_ranking-val-9", "fam": "n_ranking", "pos": 188, "n": 198, "p": 0.2395, "target": " Har", "model": " Roh", "before": " > Isha > Harini > Suresh > Aditya > Varun.\n4th from the end is"}
+{"step": 754, "id": "seating-e47556f7c099", "fam": "seating", "pos": 108, "n": 326, "p": 0.242, "target": "Sw", "model": "Tan", "before": "ue 4: since Siddharth is in seat 1, Pooja must be in seat 2.\n"}
+{"step": 754, "id": "seating-2add4c6ce952", "fam": "seating", "pos": 123, "n": 235, "p": 0.2519, "target": "Le", "model": "Cl", "before": "\nClue 1: since Ravi is in seat 4, Harini must be in seat 5.\n"}
+{"step": 754, "id": "h_blood-val-4", "fam": "h_blood", "pos": 0, "n": 170, "p": 0.2591, "target": "Chain", "model": "The", "before": ""}
+{"step": 754, "id": "coding-930ee4006529", "fam": "coding", "pos": 159, "n": 162, "p": 0.2642, "target": "ILL", "model": "ILLA", "before": "1->1->A, 7->7->G, 5->5->E.\nANSWER: V"}
+{"step": 754, "id": "h_arith-val-5", "fam": "h_arith", "pos": 64, "n": 78, "p": 0.2647, "target": "0", "model": "\n", "before": "7 = 162.\n60 x 100 / 162 = 37."}
+{"step": 754, "id": "seating-e58e490c5fa3", "fam": "seating", "pos": 61, "n": 275, "p": 0.2779, "target": " seat", "model": " seats", "before": "oya could only use the free seats 1, 2, 3, 4, 5 and 6;"}
+{"step": 754, "id": "h_seating-val-9", "fam": "h_seating", "pos": 77, "n": 220, "p": 0.278, "target": "6", "model": "2", "before": " 2,3,4,6,7; c2 rules out 3,4; c5 rules out "}
+{"step": 754, "id": "blood-6a611ff720f1", "fam": "blood", "pos": 22, "n": 131, "p": 0.2803, "target": "S", "model": "Har", "before": "Chain of links: Meera - Harsh - Siddharth - Gaurav - Vikram.\n"}
+{"step": 754, "id": "h_blood-val-3", "fam": "h_blood", "pos": 1, "n": 80, "p": 0.2814, "target": ":", "model": " of", "before": "Chain"}
+{"step": 754, "id": "h_seating-val-0", "fam": "h_seating", "pos": 108, "n": 214, "p": 0.2903, "target": "5", "model": "3", "before": "): Divya = 4.\nAarav: free 1,3,5; c3 rules out "}
+{"step": 754, "id": "blood-1e930a35ebc9", "fam": "blood", "pos": 20, "n": 108, "p": 0.2931, "target": "B", "model": "S", "before": "Chain of links: Bhavna - Suresh - Nisha - Aditya.\n"}
+{"step": 754, "id": "n_route-val-1", "fam": "n_route", "pos": 34, "n": 85, "p": 0.2939, "target": " Cor", "model": " El", "before": " Alton (0): Dalton 0+18=18, Barton 0+20=20,"}
+{"step": 754, "id": "scheduling-92665200de41", "fam": "scheduling", "pos": 57, "n": 91, "p": 0.2946, "target": " R", "model": " Painting", "before": ".\nc5: Cooking = Wed.\nc1: Drama = Tue, Riya = Tue.\nleft:"}
+{"step": 754, "id": "seating-ba923fb0d199", "fam": "seating", "pos": 70, "n": 220, "p": 0.2956, "target": "4", "model": "2", "before": "3.\nDiya could only use the free seats 1, 2, 4 and 5; seats "}
+{"step": 754, "id": "n_chain-val-8", "fam": "n_chain", "pos": 49, "n": 64, "p": 0.3037, "target": " -", "model": " (-", "before": "9 = -6.\nZ = -6 - 5 = -11.\nB = -11 +"}
+{"step": 754, "id": "blood-aef37863cd8b", "fam": "blood", "pos": 0, "n": 129, "p": 0.3124, "target": "Chain", "model": "The", "before": ""}
+{"step": 754, "id": "n_syllogism-val-0", "fam": "n_syllogism", "pos": 39, "n": 109, "p": 0.313, "target": "d", "model": "not", "before": "(1) No pilots are dancers: counterexample with only these kinds: [dancers, robots, not pilots] ["}
+{"step": 754, "id": "n_knights-val-8", "fam": "n_knights", "pos": 146, "n": 169, "p": 0.3134, "target": " every", "model": " Maria", "before": " Sneha's statement is false but Sneha is T. No.\nMaria=F Sneha=T Kavya=F:"}
+{"step": 754, "id": "blood-07772ca2b9a7", "fam": "blood", "pos": 73, "n": 165, "p": 0.3142, "target": "G", "model": "Div", "before": "ya is Yash's wife and Yash is Vikram's father, so Diya is Vikram's mother.\n"}
+{"step": 754, "id": "n_count-val-7", "fam": "n_count", "pos": 6, "n": 32, "p": 0.3303, "target": " /", "model": " =", "before": "16 x 15"}
+{"step": 754, "id": "n_one_truth-val-6", "fam": "n_one_truth", "pos": 13, "n": 78, "p": 0.3311, "target": " F", "model": " T", "before": "Need exactly 3 true.\nIf Elena: F T F"}
+{"step": 754, "id": "n_one_truth-val-4", "fam": "n_one_truth", "pos": 26, "n": 77, "p": 0.3381, "target": " T", "model": " F", "before": " exactly 1 true.\nIf Kabir: T F F F = 1 true. Fits.\nIf Dev:"}
+{"step": 754, "id": "seating-23dc84cb0d46", "fam": "seating", "pos": 84, "n": 273, "p": 0.3558, "target": "2", "model": "3", "before": "1: since Karthik is in seat 1, Priya must be in seat 2.\nClue "}
+{"step": 754, "id": "series-d49a5b436d39", "fam": "series", "pos": 0, "n": 112, "p": 0.3663, "target": "Rule", "model": "Rule", "before": ""}
+{"step": 754, "id": "n_one_truth-val-0", "fam": "n_one_truth", "pos": 14, "n": 65, "p": 0.3702, "target": " F", "model": " T", "before": "Need exactly 1 true.\nIf Aarav: F T"}
+{"step": 754, "id": "blood-ed9dc1994a10", "fam": "blood", "pos": 1, "n": 102, "p": 0.3702, "target": " of", "model": ":", "before": "Chain"}
+{"step": 754, "id": "h_series-val-4", "fam": "h_series", "pos": 0, "n": 56, "p": 0.3784, "target": "Products", "model": "D", "before": ""}
+{"step": 754, "id": "h_direction-val-3", "fam": "h_direction", "pos": 78, "n": 135, "p": 0.3846, "target": "North", "model": "South", "before": "\nSouth 5: (-10, -1).\nEast 12: (2, -1).\n"}
+{"step": 754, "id": "coding-e29f00bb6f6b", "fam": "coding", "pos": 13, "n": 254, "p": 0.3909, "target": "Compare", "model": "Compare", "before": "Work out the rule from LAPTOP -> OWSPRL.\n"}
+{"step": 754, "id": "n_grid_paths-val-2", "fam": "n_grid_paths", "pos": 94, "n": 107, "p": 0.3922, "target": "3", "model": "4", "before": "1 4 10 20 35\nRow 5: 1 5 15 "}
+{"step": 754, "id": "seating-31c6f621560e", "fam": "seating", "pos": 114, "n": 271, "p": 0.3923, "target": "6", "model": "2", "before": "2, 3, 5 and 6; seats 3 and 5 would break clue 1; seat "}
+{"step": 754, "id": "coding-b1a6e6cd7496", "fam": "coding", "pos": 317, "n": 319, "p": 0.4366, "target": " HOUSE", "model": " HOUSE", "before": "1->U, 40->19->S, 12->5->E.\nANSWER:"}
+{"step": 754, "id": "calendar-d94b53c06783", "fam": "calendar", "pos": 88, "n": 308, "p": 0.4413, "target": " (", "model": ",", "before": " year from 1965 to 1975: 1968, 1972"}
+{"step": 754, "id": "n_route-val-9", "fam": "n_route", "pos": 14, "n": 111, "p": 0.4461, "target": " Hilton", "model": " El", "before": "Start Alton = 0.\nFix Alton (0):"}
+{"step": 754, "id": "series-17b17dbfcf4f", "fam": "series", "pos": 5, "n": 104, "p": 0.4533, "target": " the", "model": " ", "before": "Rule: each term is"}
+{"step": 754, "id": "n_route-val-3", "fam": "n_route", "pos": 37, "n": 73, "p": 0.4604, "target": " Dalton", "model": " Dalton", "before": " Alton 0+18=18, Hilton 0+4=4.\nFix Hilton (4):"}
+{"step": 754, "id": "scheduling-0930719c47e6", "fam": "scheduling", "pos": 37, "n": 65, "p": 0.4608, "target": "1", "model": "5", "before": " Swimming = Tue.\nc4: Ishaan = Wed.\nc2: Harini = Thu.\nc"}
+{"step": 754, "id": "h_series-val-5", "fam": "h_series", "pos": 0, "n": 55, "p": 0.468, "target": "Each", "model": "D", "before": ""}
+{"step": 754, "id": "n_word_test-val-8", "fam": "n_word_test", "pos": 6, "n": 21, "p": 0.4961, "target": " R", "model": " W", "before": "Sorted: E F L O"}
+{"step": 754, "id": "n_clock-val-5", "fam": "n_clock", "pos": 1, "n": 18, "p": 0.5063, "target": " x", "model": " x", "before": "2"}
+{"step": 754, "id": "n_boxes-val-2", "fam": "n_boxes", "pos": 18, "n": 82, "p": 0.5066, "target": "black", "model": "black", "before": "blue = 4.\ngrey: 4 + 1 = 5.\n"}
+{"step": 754, "id": "scheduling-579966799269", "fam": "scheduling", "pos": 27, "n": 91, "p": 0.5355, "target": "3", "model": "3", "before": " of each kind per day.\nc1: Imran = Tue.\nc5: Tester = Wed.\nc"}
+{"step": 754, "id": "n_dice-val-1", "fam": "n_dice", "pos": 0, "n": 25, "p": 0.5399, "target": "Opp", "model": "Opp", "before": ""}
