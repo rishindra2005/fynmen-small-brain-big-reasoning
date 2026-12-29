@@ -1,0 +1,6 @@
+# packages of the submitted training run (Kaggle T4 x2, Python 3.13, torch 2.11 preinstalled)
+transformers==5.19.0
+peft==0.22.0
+flash-linear-attention
+einops
+hf_transfer

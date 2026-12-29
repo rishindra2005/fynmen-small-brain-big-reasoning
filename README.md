@@ -5,6 +5,8 @@ A 1.88B-parameter text-only model (Qwen3.5-2B, vision and MTP weights removed) f
 - **Weights:** https://huggingface.co/risheendra/fynmen-qwen3.5-2b-puzzles (fixed revision: `v1.0, commit c7272ece75c90fb655f06728894ef230b78007ec`) · parameters **1,881,825,088** (tied embeddings counted once) · SHA-256 of `base/model.safetensors`: `5e6885da519d3bf6b6b706b5fb70811f0ff8f831fb24ae7146ee0c3f20ad3cee`
 - **Report:** `report/report.pdf` · **Logs of the submitted run:** `logs/stage1_f_joint/` (configuration, seed, loss and learning rate per step, hardware, GPU hours; weights hash in `logs/SHA256SUMS`)
 
+**New here?** `./setup.sh && ./run_demo.sh`, or follow the step-by-step guides in [`docs/WALKTHROUGH.md`](docs/WALKTHROUGH.md). A ready-to-run Kaggle notebook is in `notebook/`.
+
 ## Run inference
 ```
 pip install -r requirements.txt
