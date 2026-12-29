@@ -1,0 +1,23 @@
+"""Narration, one entry per beat. Every number comes from the report or the saved runs."""
+V = dict(
+a1="Here is a puzzle. In a secret code, CLOUD becomes G J S S H. So what does SILVER become?",
+a2="You would line the letters up. C to G is plus four. L to J is minus two. Then plus four, minus two, plus four. There's the rule!",
+a3="Now give that puzzle to a tiny neural network. No calculator, no code, no search. It can only think out loud, for about a thousand tokens. Can a small brain reason?",
+b1="Our small brain is Qwen three point five, with one point nine billion parameters. Out of the box, it failed 120 of our first 205 puzzles.",
+b2="But look at how it failed. In 82 of those 120, it never finished. It rambled until it ran out of room. So the fix looks obvious. Teach it to be brief!",
+c1="So we did, and a new kind of mistake appeared. The model wrote: G to Q, plus fourteen. It's actually plus ten. Why would it miss something so easy?",
+c2="Because that one little number hides three jobs. Find G. Find Q. Subtract. A network does only a fixed amount of work per token, so when we squeeze three steps into one, it guesses.",
+c3="Now write the hidden work down. G is 7. Q is 17. 17 minus 7 is 10. Each step is easy again.",
+c4="That became our one big idea. Compress whatever repeats the puzzle. Spell out whatever computes.",
+c5="But how do you find where a chain of thought breaks? We rewound the wrong answers and looked for the moment the model was least sure. In one family puzzle it chose brother over sister with just 43 percent confidence. That's the crack.",
+d0="There was a trap, though. When we trained only on the competition's puzzles, then after just 36 steps, its score on unfamiliar kinds of puzzle fell from 0.66 to 0.54. It was getting narrower.",
+d1="So we mixed it up. We gathered about 27 thousand worked examples: the competition's puzzles, harder ones from our own generators, open datasets, and puzzles the model had solved by itself, kept only when the answer was right.",
+d2="Then we trained small adapters, under two percent of the model's size, for three and a half hours on two free Kaggle GPUs. On our own test of 1,240 puzzles, the score went from 0.39 to 0.74.",
+e1="Not everything worked. We tried JEPA, where the model's thought after reading a question should point toward its solution. The training loss fell beautifully. The score did not improve.",
+e2="So we looked inside. The model had found a shortcut: point every puzzle in almost the same direction. Different puzzles had become 95 percent similar. The loss was happy, and nothing was learned.",
+f1="Then, on the last evening, we drilled its weakest skill: secret codes. Harder codes jumped from 10 out of 30, to 23!",
+f2="But seating puzzles fell, and number series fell. Overall, it got worse, even though its loss was 43 percent lower. So we threw that model away. Trust the answers, not the loss.",
+g1="One last trick. Ask three times. If all three answers agree, stop. If they don't, ask again, and let the majority decide. That took us from 0.74 to 0.79. And it all runs offline, from one command.",
+h1="And one honest limit. On puzzle types it had never trained on, an earlier version only matched the original model. Learning to reason about something truly new is still the hard part.",
+h2="But here's what we learned. A small brain doesn't need to think longer. It needs to write down the right steps.",
+)

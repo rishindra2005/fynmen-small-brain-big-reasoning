@@ -1,0 +1,17 @@
+{
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "wall_seconds": 12139,
+ "gpu_hours": 6.74,
+ "global_steps": 1121,
+ "planned_steps": 1121,
+ "skipped_steps": 2,
+ "target_tokens": 3829156,
+ "weight_sha256": {
+  "ckpt-400/adapter_model.safetensors": "cb3e6650d69741daca48f5ced85e1094f6501bc6937d3e1daf0aabc2baec4195",
+  "ckpt-800/adapter_model.safetensors": "47ba477fb983614114a7a6fe6e7f420df04ed37384703c1ddf8050daf705c527",
+  "adapter/adapter_model.safetensors": "30d513c39ab885bdeb48fddda565b16fc4793c58cb595a7b77e3b0f64a5d3a50"
+ }
+}

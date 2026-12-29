@@ -1,0 +1,53 @@
+{
+ "greedy": {
+  "objective": 0.6504,
+  "seen": 0.719,
+  "harder": 0.694,
+  "unseen": 0.575
+ },
+ "vote": {
+  "objective": 0.6841,
+  "seen": 0.706,
+  "harder": 0.719,
+  "unseen": 0.644
+ },
+ "greedy_wrong": {
+  "n": 162,
+  "cap": 5,
+  "no_answer": 0
+ },
+ "mean_tokens_greedy": 146,
+ "any_sample_right": 0.794,
+ "families": {
+  "seen": {
+   "arith": "18/20",
+   "blood": "18/20",
+   "calendar": "13/20",
+   "coding": "12/20",
+   "direction": "15/20",
+   "scheduling": "11/20",
+   "seating": "11/20",
+   "series": "15/20"
+  },
+  "harder": {
+   "h_arith": "18/20",
+   "h_blood": "20/20",
+   "h_calendar": "12/20",
+   "h_coding": "6/20",
+   "h_direction": "20/20",
+   "h_scheduling": "11/20",
+   "h_seating": "11/20",
+   "h_series": "17/20"
+  },
+  "unseen": {
+   "n_ages": "20/20",
+   "n_knights": "10/20",
+   "n_one_truth": "8/20",
+   "n_ranking": "13/20",
+   "n_row_rank": "8/20",
+   "n_schedule_len": "13/20",
+   "n_syllogism": "14/20",
+   "n_venn": "17/20"
+  }
+ }
+}

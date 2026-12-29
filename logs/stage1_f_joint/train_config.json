@@ -1,0 +1,50 @@
+{
+ "command": "entry/train.py --train /kaggle/input/datasets/KAGGLE_USER/innov-sbbr-f/train.jsonl --val /kaggle/input/datasets/KAGGLE_USER/innov-sbbr-f/val.jsonl --epochs 1 --lr 2e-4 --rank 32 --step-seqs 24 --val-every 250 --save-every 400 --time-limit 7 --jepa 0.5 --out /kaggle/working/run",
+ "args": {
+  "model": "Qwen/Qwen3.5-2B",
+  "train": "/kaggle/input/datasets/KAGGLE_USER/innov-sbbr-f/train.jsonl",
+  "val": "/kaggle/input/datasets/KAGGLE_USER/innov-sbbr-f/val.jsonl",
+  "out": "/kaggle/working/run",
+  "n": 0,
+  "epochs": 1.0,
+  "lr": 0.0002,
+  "rank": 32,
+  "alpha": 32,
+  "warmup": 0.03,
+  "step_seqs": 24,
+  "mb_tokens": 6144,
+  "max_len": 1536,
+  "jepa": 0.5,
+  "jepa_p": 0.5,
+  "val_every": 250,
+  "save_every": 400,
+  "time_limit": 7.0,
+  "seed": 0,
+  "init_adapter": null
+ },
+ "targets": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj",
+  "in_proj_qkv",
+  "in_proj_z",
+  "in_proj_a",
+  "in_proj_b",
+  "out_proj"
+ ],
+ "base_model": "Qwen/Qwen3.5-2B",
+ "data_sha256": {
+  "/kaggle/input/datasets/KAGGLE_USER/innov-sbbr-f/train.jsonl": "3b5bb8be6f00b45fc5b55c83310b5502151b93c94a30557763922f61bca1fcae",
+  "/kaggle/input/datasets/KAGGLE_USER/innov-sbbr-f/val.jsonl": "eb7abdcbda7c18f3f77b05d90c08ccf9d45e09a896bb8cb36e823c92ac40c655"
+ },
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.19.0",
+  "peft": "0.22.0"
+ }
+}

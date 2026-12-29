@@ -1,0 +1,77 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.9cm]{geometry}\usepackage{booktabs,tabularx,hyperref,enumitem,microtype}
+\setlist{nosep,leftmargin=*}\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}
+\title{\vspace{-1.6cm}\textbf{Explicit steps, short traces:\\teaching a 1.9B model to solve aptitude puzzles}}\author{Team fynmen}\date{29 December 2026}
+\begin{document}\maketitle\vspace{-0.7cm}
+\section{Approach}
+\textbf{Model.} Qwen3.5-2B, text-only, thinking off: 1,881,825,088 parameters, no vision or MTP weights. In a zero-shot comparison on 205 puzzles it reached 41.5\% [34.9, 48.3], against 36.1\% for Ouro-1.4B and 30.2\% for LFM3. The gap to Ouro is within noise; Qwen was also the only one of the three that ran unpatched on the organisers' vLLM version. With thinking on, Qwen hit the 1,024-token limit on 97\% of puzzles.
+
+\textbf{Main idea: no hidden work.} 82 of the base model's 120 errors were answers cut off by the token limit, not false statements. We therefore train on \emph{short} traces, but reading the errors of our first models showed that short is not enough: when one written token hides several operations, the model guesses. It wrote \texttt{G->Q (+14)} (the shift is +10), ``9 days left in April'' for 8, or announced a code rule before comparing any letters. Each such error came from a trace \emph{we} had designed badly. Our rule for traces became: compress everything that restates the puzzle, spell out everything that computes.
+\begin{itemize}
+\item \textbf{Compressed:} ``By clue 7, Kabir's exam is on Thursday'' becomes \texttt{c7: Kabir = Thu}.
+\item \textbf{Explicit:} \texttt{G7->Q17 (+10)}; \texttt{30-22=8 (rest of Apr)} followed by a running sum; \texttt{Wednesday=3, 3+5=8, 8-7=1, Monday}; compass turns listed in steps of 45 degrees; words spelled out before reversal.
+\item \textbf{Evidence before conclusion:} code puzzles first list all differences, then try reversal, then sums, and only then state the rule.
+\end{itemize}
+A program rewrites the traces and recomputes every rewritten step; of the 50,000 kit solutions 8,071 were rewritten, with no mismatch in the steps it covers. Steps outside those patterns are not checked. \textbf{Which model used what:} the submitted run was trained on traces with letter positions and, in part, written-out month arithmetic. The evidence-first code traces, weekday numbers and clock carries were written after reading its errors, and only the rejected continuations in Section 3 were trained on them.
+
+\textbf{Data.} (i) kit training puzzles; (ii) our generators: harder versions of the 8 kit families and 25 new types, each with a program-written trace; (iii) Reasoning Gym and Udgam puzzles solved by the base model itself, keeping only solutions with the correct answer (5,044 of 10,200 puzzles solved in at least one of 3 tries); (iv) GSM8K and AQuA-RAT solutions, kept only if the final answer matches and every simple equation in them is true. Sources (iii) and (iv) are there for variety.
+
+\textbf{Training.} LoRA (rank 32, all attention, DeltaNet and MLP projections), learning rate $2\cdot10^{-4}$ with cosine decay, 24 puzzles per step, one epoch, fp16 on two T4s. The loss is cross-entropy on the solution plus an LLM-JEPA term: the hidden state after the question should match the hidden state after its own solution. The submitted model is this single run; two later continuations were rejected (Section 3).
+
+\textbf{Inference.} Three samples per puzzle, the first greedy. Only puzzles whose samples disagree get more, up to five; the majority answer wins and ties go to the greedy one. The program never inspects the puzzle text.
+
+\section{Results and ablations}
+Both test sets are our own proxies, scored with the official formula. T1 has 480 puzzles (160 seen, 160 harder, 160 from 8 types excluded from training). T2 has 1,240, with 760 puzzles from 19 further types, 11 of them written by others. After the experiments we found that one of these 19, clock angles, also occurs in the kit's calendar family (192 training rows), so for B we also report the mean over the other 18. ``Harder'' uses the same generators as training, so it is optimistic. No test puzzle appears in training. The bootstrap 95\% range of the objective on T1 is about $\pm$0.04, so smaller gaps are not evidence.
+
+\begin{center}\small\begin{tabular}{llccccr}\toprule
+Model (LoRA strength) & Test & Seen & Harder & Unseen & Objective & Tokens\\\midrule
+Base, greedy & T1 & .275 & .219 & .662 & .365 & 694\\
+36 steps on kit data only, greedy & T1 & .312 & .219 & .544 & .350 & 262\\
+A: SFT (1.00) & T1 & .719 & .725 & .575 & .659 & 150\\
+A: SFT (0.85) & T1 & .706 & .719 & .644 & .684 & 146\\
+A: SFT (0.70) & T1 & .650 & .681 & .606 & .641 & 153\\
+A: SFT + cosine JEPA (1.00) & T1 & .719 & .719 & .519 & .631 & 149\\
+A: average of the two & T1 & .688 & .719 & .544 & .634 & 143\\\midrule
+Base, greedy & T2 & .329 & .254 & .591 & .385 & 674\\
+B: more varied data, contrastive JEPA (1.00) & T2 & .738 & .717 & .658 & .699 & 197\\
+B: same (0.85) & T2 & .733 & .717 & .686 & .709 & 210\\
+B: average with F & T2 & .742 & .725 & .742$^\dagger$ & .737 & 199\\\midrule
+F: all types, cosine JEPA, stage 1 (1.00) & T2 & .787 & .721 & .846$^\dagger$ & .789 & 212\\
+F: last four layers continued & T2 & .775 & .708 & .836$^\dagger$ & .777 & 216\\
+F: targeted stage 2, all layers & T2 & .733 & .750 & .808$^\dagger$ & .767 & 202\\
+F: halfway between F and the targeted run & T2 & .754 & .717 & .832$^\dagger$ & .772 & 204\\
+F: up to nine votes instead of five & T2 & .767 & .700 & .861$^\dagger$ & .781 & 212\\
+\bottomrule\end{tabular}\end{center}
+{\small Voted scores with up to 5 samples unless marked. Tokens: mean length of the greedy answer. A and B had the unseen types removed from training. $^\dagger$ Trained on all types, so its ``unseen'' score is not a measure of generalisation.}
+
+\begin{itemize}
+\item \textbf{Unseen types: no measurable gain from training alone.} Training on kit data only lowered the unseen score from .662 to .544 within 36 steps. With varied data the loss disappeared, but we did not beat the base model: greedy against greedy, B scores .595 and the base .591. With voting B reaches .686 (.668 without clock angles). We did not run the base model with voting, so this is not evidence that training improved transfer. The gains on kit families (.329 to .733) are far outside the noise.
+\item \textbf{Voting} raised B (0.85) from .652 to .709, for 3 to 5 times the tokens. For F on T2, one, three and five votes give .740, .770 and .789 (212, 626 and 827 tokens per puzzle in total). A separate run with up to nine votes gave .781 at 1,180 tokens, so we stop at five.
+\item \textbf{LoRA strength.} Lower strength moves the model towards the base: better on unseen types, worse on seen ones. The differences between 0.85 and 1.00 are within noise.
+\item \textbf{JEPA did not measurably help.} On identical data, SFT + JEPA minus SFT was $-0.027$ [$-0.070$, $+0.016$]. We looked for the reason: with the cosine loss, hidden states of \emph{different} puzzles became 95\% similar (16\% with plain SFT) and the loss fell below 0.01 after 100 steps, so it had nothing left to teach. We replaced it with a contrastive form in which each question must pick out its own solution within the batch. That version cannot be satisfied by collapse; we have no controlled comparison that isolates its effect.
+\end{itemize}
+
+\section{Error analysis}
+On T2, the stage-1 model F makes 304 greedy errors; 35 of them hit the token limit and none lacks an answer line. In 90\% of puzzles at least one of up to five samples is right, against an objective of .789 after voting, so many errors are unstable rather than systematic (this 90\% is an oracle bound, not an achievable score). Voted accuracy is lowest on:
+\begin{center}\small\begin{tabular}{lcccccc}\toprule
+& codes & calendar & scheduling & seating & knight moves & digit counting\\\midrule
+kit dev & 16/30 & 19/30 & 23/30 & 24/30 & -- & --\\
+harder / other & 10/30 & 17/30 & 19/30 & 20/30 & 15/40 & 27/40\\\bottomrule\end{tabular}\end{center}
+\begin{itemize}
+\item \textbf{Codes: conclusion before evidence.} For \texttt{CLOUD} $\to$ \texttt{GJSSH} the model wrote ``C3+4=7 G, L12-4=8 H'', although the second code letter is J. It had been trained on traces that state the rule while comparing, so it learned to announce a plausible rule and ignore the given code.
+\item \textbf{Dates: one-token arithmetic.} Days left in a month and sums of up to twelve months were off by a few days; all later steps were correct.
+\item \textbf{Seating and scheduling: lost state.} The model places two people in one seat, or repeats constraint lines until the token limit.
+\end{itemize}
+\textbf{Lower loss is not better reasoning.} Updating only the last four layers on the new traces cut validation loss by 31\%, yet the T2 objective went from .789 to .777: at three votes it fixed 51 answers and broke 78. A second attempt trained all layers for 350 steps on 4,380 puzzles aimed at our weakest types. Loss fell by 43\% and harder codes rose from 10/30 to 23/30, which supports the ``evidence before conclusion'' fix. But seating fell from 24/30 to 18/30 and series from 25/30 to 20/30, and the objective ended at .767, a change of $-0.022$ [$-0.047$, $+0.003$]. Merging at half strength did not rescue it (.772). We rejected all three, and select on generated answers, never on loss.
+
+\textbf{Finding shaky steps.} \texttt{probe.py} re-scores a wrong answer, finds the token with the smallest margin over its runner-up, and traces that decision back with gradient$\times$input. The shaky tokens were informative (choosing ``brother'' over ``sister'' at 43\%, or a wrong sum at 16\%). The word-level attributions were diffuse, and we used them only as hints. During training we also logged the least certain tokens of validation traces, which exposed the ``answer first'' flaw in our odd-one-out traces.
+
+\section{Compute}
+Stage 1 (the run behind the submitted weights) took 3.4 hours on two T4s, 6.7 GPU-hours, for 1,121 steps and 3.8M target tokens. All our Kaggle sessions together, including the ablations and their scoring, took 15.8 session-hours of the free weekly quota of 30. The rejected continuations ran on an RTX 4070 Laptop GPU (6 and 37 minutes). Inference takes 977\,s for 1,240 puzzles on an RTX 4070 Laptop GPU (8\,GB), which extrapolates to about 26 minutes for 2,000 puzzles.
+
+\section{Limitations}
+Our proxies are not the hidden test, and the final model was trained on all 33 of our puzzle types, so we cannot measure its transfer to new ones. We chose settings on the same sets we report, which makes the best rows slightly optimistic. Scheduling, seating and code puzzles remain the weakest seen families.
+
+\section*{Sources}
+{\small Compact solver-written traces, LoRA rank 32 and the minimum-probability token analysis follow ideas from public write-ups of the NVIDIA Nemotron reasoning challenge; no code was copied. LLM-JEPA: arXiv 2509.14252. Data: starter kit, Reasoning Gym (Apache-2.0), Udgam Logic Puzzles (CC-BY-4.0), GSM8K (MIT), AQuA-RAT (Apache-2.0). Models: Qwen3.5-2B (Apache-2.0). An AI coding assistant (Claude) helped write the code and this report.}
+\end{document}
