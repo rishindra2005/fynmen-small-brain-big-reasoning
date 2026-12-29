@@ -44,6 +44,8 @@ python merge.py --base $BASE_DIR --adapter run1/adapter --out weights/base
 
 An AI coding assistant (Claude) was used to write code and documentation.
 
+The submitted command scores **0.763** on our 480-puzzle set and **0.789** (0.782 in a second run) on our 1,240-puzzle set. `score.py`, `stats.py` and `votes.py` need the starter kit next to this repo; `solve.py` does not.
+
 ## Rejected experiments (kept for the ablations)
 | Experiment | Code | Data | Records | Result on our 1,240-puzzle set |
 |---|---|---|---|---|

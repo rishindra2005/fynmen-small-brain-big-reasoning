@@ -1,0 +1,31 @@
+{
+ "n_params": 1881825088,
+ "weight_sha256": {
+  "base/model.safetensors": "5e6885da519d3bf6b6b706b5fb70811f0ff8f831fb24ae7146ee0c3f20ad3cee"
+ },
+ "n_puzzles": 480,
+ "n_answered": 480,
+ "samples": 1700,
+ "mean_generated_tokens": 526.6875,
+ "settings": {
+  "input": "test_inputs.jsonl",
+  "output_dir": "out/",
+  "weights_dir": "weights/",
+  "first": 3,
+  "most": 5,
+  "temperature": 0.6,
+  "max_new": 1024,
+  "time_limit": 95,
+  "mem": 0.85,
+  "max_seqs": 192,
+  "dtype": "bfloat16"
+ },
+ "gpus": [
+  "NVIDIA GeForce RTX 4070 Laptop GPU"
+ ],
+ "torch": "2.13.0+cu130",
+ "transformers": "5.19.0",
+ "vllm": "0.32.0",
+ "python": "3.14.4",
+ "wall_seconds": 286.4
+}
