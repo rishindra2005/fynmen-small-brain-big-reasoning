@@ -1,0 +1,32 @@
+{
+ "n_params": 1915463488,
+ "weight_sha256": {
+  "adapter/adapter_model.safetensors": "30d513c39ab885bdeb48fddda565b16fc4793c58cb595a7b77e3b0f64a5d3a50",
+  "base/model.safetensors": "c1a5c3ae408fb25123e3ed98a2da14922600009b392a63a9e83457d9c0971521"
+ },
+ "n_puzzles": 120,
+ "n_answered": 120,
+ "samples": 453,
+ "asked_original": 31,
+ "mean_generated_tokens": 1152.825,
+ "settings": {
+  "input": "test_inputs.jsonl",
+  "output_dir": "out/",
+  "weights_dir": "weights/",
+  "samples": 3,
+  "temperature": 0.6,
+  "max_new": 1024,
+  "time_limit": 95,
+  "mem": 0.8,
+  "max_seqs": 96,
+  "dtype": "bfloat16"
+ },
+ "gpus": [
+  "NVIDIA GeForce RTX 4070 Laptop GPU"
+ ],
+ "torch": "2.13.0+cu130",
+ "transformers": "5.19.0",
+ "vllm": "0.32.0",
+ "python": "3.14.4",
+ "wall_seconds": 172.5
+}
