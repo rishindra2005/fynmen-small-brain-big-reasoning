@@ -79,7 +79,7 @@ harder / other & 10/30 & 17/30 & 19/30 & 20/30 & 15/40 & 27/40\\\bottomrule\end{
 \end{itemize}
 \textbf{Lower loss is not better reasoning.} Updating only the last four layers on the new traces cut validation loss by 31\%, yet the T2 objective went from .789 to .777: at three votes it fixed 51 answers and broke 78. A second attempt trained all layers for 350 steps on 4,380 puzzles aimed at our weakest types. Loss fell by 43\% and harder codes rose from 10/30 to 23/30, which supports the ``evidence before conclusion'' fix. But seating fell from 24/30 to 18/30 and series from 25/30 to 20/30, and the objective ended at .767, a change of $-0.022$ [$-0.047$, $+0.003$]. Merging at half strength did not rescue it (.772). We rejected all three, and select on generated answers, never on loss.
 
-\textbf{Finding shaky steps.} \texttt{probe.py} re-scores a wrong answer, finds the token with the smallest margin over its runner-up, and traces that decision back with gradient$\times$input. The shaky tokens were informative (choosing ``brother'' over ``sister'' at 43\%, or a wrong sum at 16\%). The word-level attributions were diffuse, and we used them only as hints. During training we also logged the least certain tokens of validation traces, which exposed the ``answer first'' flaw in our odd-one-out traces.
+\textbf{Finding shaky steps.} \texttt{probe.py} re-scores a wrong answer, finds the token with the smallest margin over its runner-up, and traces that decision back with gradient$\times$input. The shaky tokens were informative (choosing ``brother'' over ``sister'' at 43\%, or a wrong sum at 16\%). During training we also logged the least certain tokens of validation traces, which exposed the ``answer first'' flaw in our odd-one-out traces.
 
 \section{Compute}
 Stage 1 (the run behind the submitted weights) took 3.4 hours on two T4s, 6.7 GPU-hours, for 1,121 steps and 3.8M target tokens. The rejected round G took 4.3 GPU-hours. All our Kaggle sessions together, including the ablations and their scoring but not G, took 15.8 session-hours of the free weekly quota of 30. The rejected continuations ran on an RTX 4070 Laptop GPU (6 and 37 minutes). Submitted inference takes 1423\,s for 960 puzzles on an RTX 4070 Laptop GPU (8\,GB), about 49 minutes for 2,000, at 1652 tokens per puzzle; 530 of the 960 went to the original model.
@@ -87,7 +87,7 @@ Stage 1 (the run behind the submitted weights) took 3.4 hours on two T4s, 6.7 GP
 \section{Limitations}
 Our proxies are not the hidden test. T3 has only 10 types, written by us in one evening. We chose settings on the same sets we report, which makes the best rows slightly optimistic. Scheduling, seating and code puzzles remain the weakest seen families.
 
-\enlargethispage{3\baselineskip}
+\vspace{-1.2em}
 \section*{Sources}
 {\small Compact solver-written traces, LoRA rank 32 and the minimum-probability token analysis follow ideas from public write-ups of the NVIDIA Nemotron reasoning challenge; no code was copied. LLM-JEPA: arXiv 2509.14252. Data: starter kit, Reasoning Gym (Apache-2.0), Udgam Logic Puzzles (CC-BY-4.0), GSM8K (MIT), AQuA-RAT (Apache-2.0). Models: Qwen3.5-2B (Apache-2.0). An AI coding assistant (Claude) helped write the code and this report.}
 \end{document}
