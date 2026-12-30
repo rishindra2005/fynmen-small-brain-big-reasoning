@@ -17,8 +17,8 @@ e2="So we looked inside. The model had found a shortcut: point every puzzle in a
 f1="Then, on the last evening, we drilled its weakest skill: secret codes. Harder codes jumped from 10 out of 30, to 23!",
 f2="But seating puzzles fell, and number series fell. Overall, it got worse, even though its loss was 43 percent lower. So we threw that model away. Trust the answers, not the loss.",
 h1="Then we asked the uncomfortable question. Is it reasoning, or just remembering? We wrote ten kinds of puzzle it had never seen. The original model got 70 percent. Ours got 46. Our training had made it narrower.",
-h4="We even trained a second round. Familiar puzzles got better. New ones got worse, from 41 percent down to 33. So we left it out.",
+h4="So we trained once more, on 127 kinds of puzzle, half of it solved by the original model in its own words. This time, new puzzles got better too, from 44 percent to 52. Still not enough.",
 g1="So when can we trust it? Ask three times. On familiar puzzles, when all three answers agreed, it was right more than nine times in ten. When they disagree, we're probably somewhere new.",
-h3="And our training is only a small add-on. We can switch it off! So if the three answers agree, we keep them. If not, the original model takes over. On new puzzles, that took us from 46 percent to 66, and familiar ones stayed almost as good.",
+h3="And our training is only an add-on. We can switch it off! If the answers agree, keep them. If not, the original model answers too, compares all the candidates, and everyone votes. New puzzles went from 46 percent to 71. Harder ones, from 72 to 80.",
 h2="But here's what we learned. A small brain doesn't need to think longer. It needs to write down the right steps.",
 )

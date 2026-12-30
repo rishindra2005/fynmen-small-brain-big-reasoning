@@ -1,0 +1,36 @@
+{
+ "n_params": 1915463488,
+ "weight_sha256": {
+  "adapter/adapter_model.safetensors": "8b375de1f287b7a2d42961cca291afa3c932b3419583af1fa8b787197da94b95",
+  "base/model.safetensors": "c1a5c3ae408fb25123e3ed98a2da14922600009b392a63a9e83457d9c0971521"
+ },
+ "n_puzzles": 360,
+ "n_answered": 357,
+ "samples": 3063,
+ "asked_original": 231,
+ "mean_generated_tokens": 4724.7861111111115,
+ "settings": {
+  "input": "inputs.jsonl",
+  "output_dir": "/kaggle/working/B",
+  "weights_dir": "B",
+  "samples": 3,
+  "temperature": 0.6,
+  "max_new": 1024,
+  "compare": 2,
+  "extra_tuned": 3,
+  "extra_original": 6,
+  "stop": 0.6,
+  "time_limit": 108,
+  "mem": 0.8,
+  "max_seqs": 96,
+  "dtype": "float16"
+ },
+ "gpus": [
+  "Tesla T4"
+ ],
+ "torch": "2.13.0+cu130",
+ "transformers": "5.19.0",
+ "vllm": "0.32.0",
+ "python": "3.13.16",
+ "wall_seconds": 2642.9
+}

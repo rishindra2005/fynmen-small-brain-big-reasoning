@@ -27,13 +27,13 @@ Open the notebook `notebook/fynmen_walkthrough.ipynb` (also on Kaggle as *fynmen
 1. `solve.py` puts the puzzle in a fixed prompt. The text is never parsed.
 2. With our adapter **on**, the model writes three solutions: one greedy, two sampled at temperature 0.6.
 3. If all three agree, that is the answer. On familiar puzzles, unanimous answers were right more than nine times in ten.
-4. If they disagree, the adapter is switched **off** and the original model writes three solutions. The majority wins; ties go to the greedy one.
+4. If they disagree, the adapter is switched **off** and the original model writes three solutions. Then it gets the puzzle together with the different answers and decides which one is right, twice; these count double. If no answer has 60% of the votes, nine more solutions are added (six original, three with the adapter). The most votes win.
 5. An answer is whatever follows the last `ANSWER:` the model wrote.
 
 Why: our training made the model much better on familiar puzzle types and worse on types it had never seen. Disagreement is the sign that a puzzle is unfamiliar.
 
 ## 4. The training data
-`data/stage1/train.jsonl` has the exact 26,921 rows of the submitted run. To rebuild data from scratch, put the organisers' starter kit in `../starter_kit/small_brain_big_reasoning_starter_kit/` and run:
+`data/stage1/train.jsonl` has the exact 26,921 rows of the first training round, `data/breadth/train.jsonl` the 17,885 rows of the second. To rebuild the first round's data from scratch, put the organisers' starter kit in `../starter_kit/small_brain_big_reasoning_starter_kit/` and run:
 
 | Step | Script | Makes |
 |---|---|---|
@@ -43,17 +43,18 @@ Why: our training made the model much better on familiar puzzle types and worse 
 | 4 | `build_data.py`, `build_final.py` | the mixed training file |
 | 5 | `build_topup.py`, `build_targeted.py` | the data of the rejected continuations |
 
-`datagen/gen.py` and `gen2.py` are our puzzle generators; `python datagen/check.py gen 200 -q` tests them. They were improved after the submitted run, so a rebuild differs slightly from the included file. Use the included file to reproduce the weights.
+`datagen/gen.py` and `gen2.py` are our puzzle generators; `python datagen/check.py gen 200 -q` tests them. They were improved after the first round, so a rebuild differs slightly from the included file. Use the included file to reproduce the weights.
 
 ## 5. Train and assemble
-On Kaggle T4 x2, about 3.4 hours. Download `Qwen/Qwen3.5-2B` to `$BASE_DIR` first.
+On Kaggle T4 x2, about 3.4 hours for the first round and 2.4 for the second. Download `Qwen/Qwen3.5-2B` to `$BASE_DIR` first.
 ```
 pip install -r requirements-train.txt
 torchrun --nproc_per_node 2 train_submitted.py --model $BASE_DIR --train data/stage1/train.jsonl --val data/stage1/val.jsonl --epochs 1 --lr 2e-4 --rank 32 --step-seqs 24 --val-every 250 --save-every 400 --time-limit 7 --jepa 0.5 --out run1
 python merge.py --base $BASE_DIR --out weights/base     # original model, text part
-cp -r run1/adapter weights/adapter
+torchrun --nproc_per_node 2 train.py --model $BASE_DIR --train data/breadth/train.jsonl --val data/breadth/val.jsonl --init-adapter run1/adapter --epochs 1 --lr 1e-4 --rank 32 --step-seqs 24 --val-every 250 --save-every 300 --time-limit 3.8 --jepa 0.1 --jepa-p 0.25 --jepa-mode nce --out run2
+cp -r run2/adapter weights/adapter
 ```
-Loss, learning rate and hardware are written to `run1/logs/`; ours are in `logs/stage1_f_joint/`. A rerun on other hardware gives similar, not bit-identical, weights.
+Loss, learning rate and hardware are written to `run1/logs/` and `run2/logs/`; ours are in `logs/stage1_f_joint/` and `logs/breadth_b/`. A rerun on other hardware gives similar, not bit-identical, weights.
 
 ## 6. Measure it
 These need the starter kit next to the repo, because they use the organisers' scoring code.

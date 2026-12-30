@@ -1,0 +1,22 @@
+$ python score_full.py votes_full votes_B
+old   v2.0         known 0.783 harder 0.692 new 0.657 combined 0.704 vs v2.0 +0.000 [+0.000,+0.000] missing 0
+old   votes_full   known 0.804 harder 0.733 new 0.700 combined 0.740 vs v2.0 +0.036 [+0.014,+0.057] missing 0
+old   votes_B      known 0.800 harder 0.796 new 0.708 combined 0.760 vs v2.0 +0.057 [+0.031,+0.082] missing 0
+fresh v2.0         known 0.717 harder 0.683 new 0.690 combined 0.696 vs v2.0 +0.000 [+0.000,+0.000] missing 0
+fresh votes_full   known 0.792 harder 0.692 new 0.745 combined 0.742 vs v2.0 +0.046 [+0.023,+0.069] missing 0
+fresh votes_B      known 0.771 harder 0.792 new 0.741 combined 0.765 vs v2.0 +0.069 [+0.040,+0.095] missing 0
+
+$ python b_vs_f.py
+old+fresh together: B (0.7623137642264427, {'unseen': 0.7231801801801802, 'seen': 0.7854166666666667, 'harder': 0.79375}) F (0.7388952977228493, {'unseen': 0.7168040540540541, 'seen': 0.7979166666666666, 'harder': 0.7125})
+combined [+0.004, +0.043]
+known [-0.044, +0.017]
+harder [+0.042, +0.119]
+new [-0.023, +0.034]
+held-out: only B right 26 only F right 27
+
+$ python novel_check.py logs/held/F logs/held/B
+v2.0             0.644 +0.000 [+0.000,+0.000]  league 28 fence 11 cards 22 bottles 11 snail 28 sticks 22 code 30 wordops 16 meeting 30 rule 7 ferry 6 fold 21
+F + new voting   0.697 +0.053 [+0.022,+0.083]  league 27 fence 11 cards 24 bottles 19 snail 30 sticks 27 code 30 wordops 18 meeting 30 rule 8 ferry 4 fold 23
+B + v2.0 voting  0.633 -0.011 [-0.047,+0.025]  league 25 fence 12 cards 18 bottles 10 snail 30 sticks 25 code 27 wordops 16 meeting 28 rule 9 ferry 5 fold 23
+B + new voting   0.694 +0.050 [+0.008,+0.094]  league 25 fence 12 cards 24 bottles 13 snail 30 sticks 28 code 28 wordops 18 meeting 30 rule 11 ferry 5 fold 26
+

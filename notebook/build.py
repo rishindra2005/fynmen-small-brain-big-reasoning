@@ -39,14 +39,14 @@ for f in os.listdir(WEIGHTS):
 rows = lambda p: [json.loads(l) for l in open(p)]
 print("code:", CODE); print("weights:", WEIGHTS)
 """)
-md("## 2. Solve some puzzles\n48 puzzles, two from each of 24 types, taken from our own test set. The solver sees only the question. Our add-on answers each puzzle three times. If the answers disagree, it is switched off and the original model answers instead.")
+md("## 2. Solve some puzzles\n48 puzzles, two from each of 24 types, taken from our own test set. The solver sees only the question. Our add-on answers each puzzle three times. If the answers disagree, it is switched off, the original model answers too and compares the candidates, and all answers vote.")
 py("""
 env = "CUDA_VISIBLE_DEVICES=0 PATH=/tmp/env/bin:$PATH"
 sh(f"{env} python {CODE}/solve.py --input {CODE}/examples/puzzles.jsonl --output-dir /kaggle/working/out --weights-dir /tmp/weights --dtype float16")
 
 info = json.load(open("/kaggle/working/out/run_info.json"))
 assert info["weight_sha256"]["base/model.safetensors"] == "c1a5c3ae408fb25123e3ed98a2da14922600009b392a63a9e83457d9c0971521"
-assert info["weight_sha256"]["adapter/adapter_model.safetensors"] == "30d513c39ab885bdeb48fddda565b16fc4793c58cb595a7b77e3b0f64a5d3a50"
+assert info["weight_sha256"]["adapter/adapter_model.safetensors"] == "8b375de1f287b7a2d42961cca291afa3c932b3419583af1fa8b787197da94b95"
 print(f"{info['n_params']:,} parameters, weights hashes match")
 print(f"{info['n_answered']} of {info['n_puzzles']} answered, {info['mean_generated_tokens']:.0f} tokens per puzzle, {info['wall_seconds']:.0f} s including loading")
 """)
@@ -74,10 +74,10 @@ seen = set()
 for r in T[T.correct].itertuples():
     if r.answered_by == "tuned" and r.type in ("coding", "h_direction", "blood", "u_ages") and r.type not in seen: seen.add(r.type); show(r.id)
 """)
-md("### When it is unsure, it asks the original model\nTraining made the model better at familiar puzzles and worse at new ones. Three different answers are the sign of a new one. Then the add-on is switched off.")
+md("### When it is unsure, it asks the original model\nAnswers that disagree are the sign of an unfamiliar puzzle. Then the original model answers, looks at all the different answers and picks one (`compares`, counted double). If it is still close, both answer some more. The most votes win.")
 py("""
 def answer(t): return t.rsplit("ANSWER:", 1)[-1].strip() if "ANSWER:" in t else "(none)"
-V = pd.DataFrame([dict(type=r.type, tuned=" | ".join(answer(g["text"]) for g in G[r.id] if g["model"] == "tuned"), original=" | ".join(answer(g["text"]) for g in G[r.id] if g["model"] == "original"), final=r.model, answer=r.answer, correct=r.correct) for r in T.itertuples() if r.answered_by == "original"], columns=["type", "tuned", "original", "final", "answer", "correct"])
+V = pd.DataFrame([dict(type=r.type, tuned=" | ".join(answer(g["text"]) for g in G[r.id] if g["model"] == "tuned"), original=" | ".join(answer(g["text"]) for g in G[r.id] if g["model"] == "original"), compares=" | ".join(answer(g["text"]) for g in G[r.id] if g["model"] == "compare"), final=r.model, answer=r.answer, correct=r.correct) for r in T.itertuples() if r.answered_by == "original"], columns=["type", "tuned", "original", "compares", "final", "answer", "correct"])
 pd.set_option("display.max_colwidth", 120); V
 """)
 md("### A mistake, in full\nMost wrong solutions break at one step and then follow it faithfully.")
@@ -88,8 +88,9 @@ show(wrong.iloc[0].id, k=len(G[wrong.iloc[0].id]) - 3) if len(wrong) else print(
 md("""
 ## 4. How it was trained
 * **Base:** Qwen3.5-2B (Apache-2.0), text part only.
-* **Data:** 26,921 worked solutions: competition puzzles, our own generators, open datasets, and puzzles the base model solved correctly by itself.
-* **Method:** LoRA (rank 32), one pass, 3.4 hours on Kaggle's two free T4 GPUs.
+* **Round 1:** 26,921 worked solutions: competition puzzles, our own generators, open datasets, and puzzles the base model solved correctly by itself. 3.4 hours on Kaggle's two free T4 GPUs.
+* **Round 2, for breadth:** 17,885 solutions over 127 puzzle types, half of them in the original model's own words. 2.4 hours.
+* **Method:** LoRA (rank 32), one pass each. The plot shows round 1.
 """)
 py("""
 steps = pd.DataFrame(rows(f"{CODE}/logs/stage1_f_joint/steps.jsonl"))
@@ -106,21 +107,21 @@ display(Markdown(ex["question"])); print(ex["solution"])
 """)
 md("## 5. Measured results\n880 puzzles: 240 known, 240 harder, and 400 of 10 types that appear in no training file.")
 py("""
-S = pd.DataFrame(dict(split=["Known types", "Harder", "Never trained on"], tuned=[0.787, 0.721, 0.463], both=[0.783, 0.692, 0.657]))
+S = pd.DataFrame(dict(split=["Known types", "Harder", "Never trained on"], tuned=[0.787, 0.721, 0.463], both=[0.800, 0.796, 0.708]))
 fig, ax = plt.subplots(figsize=(8, 3.6), facecolor="white"); w = .36
-for k, (c, col, lab) in enumerate((("tuned", "#257de0", "our training only"), ("both", "#f47230", "submitted: original model steps in when unsure"))):
+for k, (c, col, lab) in enumerate((("tuned", "#257de0", "first round of training only"), ("both", "#f47230", "submitted: second round + voting with the original"))):
     b = ax.bar([i + (k - .5) * (w + .02) for i in range(3)], S[c], w, color=col, label=lab); ax.bar_label(b, fmt="%.2f", padding=3, color="#191919")
 ax.set_xticks(range(3), S.split); ax.set_ylim(0, 1.05); ax.set_yticks([]); ax.spines[["top", "right", "left"]].set_visible(False); ax.tick_params(bottom=False, colors="#191919")
 ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(.5, -.1), ncol=2); plt.show()
 """)
-md("Combined with the competition's formula: **0.620** for our training alone, **0.704** for the submitted version. On the never-trained types, the original model alone scores 0.700.")
+md("Combined with the competition's formula: **0.620** for the first round alone, **0.760** for the submitted version. On the never-trained types, the original model alone scores 0.700.")
 md("""
 **What we learned**
 * **Short is not enough.** When one written step hides three operations, a small model guesses. Compress what repeats the puzzle; spell out what computes.
-* **Lower loss is not better reasoning.** Two of the rejected models had lower validation loss than the one we submitted.
-* **Training can teach recognition instead of reasoning.** On types it had never seen, our trained model scored 0.46 and the original 0.70. So we let the original decide whenever ours disagrees with itself.
+* **Lower loss is not better reasoning.** Two of the rejected models had lower validation loss than the one they started from.
+* **Training can teach recognition instead of reasoning.** On types it had never seen, our first trained model scored 0.46 and the original 0.70. So the original model gets a say whenever ours disagrees with itself, and the second round trained on many more kinds of puzzle.
 
-These are our own test sets. The rule was found on the same puzzles, so the true gain may be smaller. Differences of a few hundredths are within noise.
+These are our own test sets. The voting rule was chosen on the same puzzles, so the true gain may be smaller; on 360 held-out puzzles it was 69% against 64% for our previous version. Differences of a few hundredths are within noise.
 
 **More:** the attached code dataset has the full report (`report/report.pdf`), step-by-step guides (`docs/WALKTHROUGH.md`), all training data and the logs.
 """)

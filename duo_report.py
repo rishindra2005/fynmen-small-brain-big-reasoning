@@ -1,6 +1,6 @@
 """duo_report.py: combined solver vs F100 voted, same 960 puzzles, official formula, paired bootstrap; and other ways to combine the same answers."""
 import json, csv, random, collections
-from solve import key, extract_answer, vote, unanimous, decide
+from solve_v2 import key, extract_answer, vote, unanimous, decide
 E = [e for e in map(json.loads, open("data/novel.jsonl")) if e["family"] not in ("x_letter_pos", "x_handshakes")] + [e for e in map(json.loads, open("data/eval2.jsonl")) if e["split"] != "unseen"]; T, O = collections.defaultdict(list), collections.defaultdict(list)
 for x in map(json.loads, open("runs/duo/generations.jsonl")): (T if x["model"] == "tuned" else O)[x["id"]].append((extract_answer(x["text"]), x["n_tokens"], x["text"]))
 P = dict(csv.reader(open("runs/duo/predictions.csv"))); assert all(P[e["id"]] == decide(T[e["id"]], O[e["id"]]) for e in E); F1 = {**dict(csv.reader(open("runs/f100-eval2-local/predictions.csv"))), **dict(csv.reader(open("runs/nov-f100/predictions.csv")))}

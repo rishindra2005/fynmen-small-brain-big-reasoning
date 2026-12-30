@@ -1,6 +1,6 @@
 """g_report.py: adapter G vs adapter F inside the submitted solver, same 960 puzzles. Before G's own original-model rounds finish, reuse the original model's saved answers."""
 import json, csv, random, collections, sys
-sys.path.insert(0, "../submission"); from solve import key, extract_answer, vote, unanimous
+sys.path.insert(0, "../submission"); from solve_v2 import key, extract_answer, vote, unanimous
 E = [e for e in map(json.loads, open("data/novel.jsonl")) if e["family"] not in ("x_letter_pos", "x_handshakes")] + [e for e in map(json.loads, open("data/eval2.jsonl")) if e["split"] != "unseen"]
 def load(r):
     T, O = collections.defaultdict(list), collections.defaultdict(list)
