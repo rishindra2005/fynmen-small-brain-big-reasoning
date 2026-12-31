@@ -77,6 +77,8 @@ The voting rule was chosen on these two sets, so its gain is somewhat optimistic
 
 **Held-out check.** 360 puzzles of 12 further types, written before the last experiments and used once, at the end: version 2.0 64.4%, new voting 69.7% with the first-round adapter and 69.4% with the second (250 right against 251). We had planned to change the adapter only if it was not lower here. We took one puzzle (26 only one solves, 27 only the other) as a tie. Details: `logs/final_solver_v3/comparison.txt`. `solve_v2.py` is the earlier solver. `score.py` and `stats.py` need the starter kit next to this repo; `solve.py` does not.
 
+**After version 3.0: DPO and GRPO (`reinforcement/`).** We trained a second adapter to replace the original model in the vote. It gives better single answers, but not a better solver: on 300 further puzzles of 12 new types, written after all training, it solves 68.7% against 70.0% for the submitted solver. The submitted model is unchanged since version 3.0.
+
 ## Earlier and rejected experiments (kept for the ablations)
 | Experiment | Code | Data | Records | Result on our 1,240-puzzle set |
 |---|---|---|---|---|

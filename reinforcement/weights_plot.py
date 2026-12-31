@@ -1,0 +1,11 @@
+import json, sys, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+D = json.load(open("runs/weights_look.json")); C = {"B (v3.0)": "#f47230", "SFT": "#257de0"}; ink, mute = "#191919", "#666666"; plt.rcParams.update({"font.size": 10, "text.color": ink, "axes.labelcolor": mute, "xtick.color": mute, "ytick.color": mute})
+fig, ax = plt.subplots(1, 3, figsize=(13, 4), facecolor="white")
+for n, c in C.items(): y = D[n]["layers"]; ax[0].plot(range(1, len(y) + 1), y, color=c, lw=2); ax[0].annotate("v3.0 adapter" if "B" in n else "new SFT", (len(y), y[-1]), xytext=(4, 0), textcoords="offset points", color=ink, va="center")
+ax[0].set_title("Size of the change, by layer", loc="left"); ax[0].set_xlabel("layer"); ax[0].set_ylim(0); ax[0].set_xlim(1, 31); ax[0].set_xticks([1, 8, 16, 24])
+b = ax[1].barh([1, 0], [D["B (v3.0)"]["rank"], D["SFT"]["rank"]], color=list(C.values()), height=.5); ax[1].bar_label(b, fmt="%.1f", padding=4, color=ink); ax[1].set_yticks([1, 0], ["v3.0 adapter", "new SFT"]); ax[1].set_xlim(0, 32); ax[1].set_xlabel("effective directions (32 possible)"); ax[1].set_title("How many directions the change uses", loc="left")
+d = sorted((int(k.split("-")[-1]), v["size"]) for k, v in D.items() if k.startswith("dpo-ckpt")); g = sorted((int(k.split("-")[-1]) * 4, v["size"]) for k, v in D.items() if k.startswith("grpo-it"))
+for q, c, n, k in ((d, "#257de0", "DPO", 0), (g, "#f47230", "GRPO", 0)): ax[2].plot([0] + [a for a, _ in q], [0] + [s for _, s in q], color=c, lw=2, marker="o", ms=5); ax[2].annotate(n, q[-1], xytext=(6, 4), textcoords="offset points", color=ink)
+ax[2].set_title("Distance moved since SFT", loc="left"); ax[2].set_xlabel("weight updates"); ax[2].set_ylim(0); ax[2].set_xlim(0, max(a for a, _ in d + g) * 1.15)
+for a in ax: a.spines[["top", "right"]].set_visible(False); a.grid(axis="x" if a is ax[1] else "y", color="#e6e6e6", lw=.8); a.set_axisbelow(True)
+fig.tight_layout(w_pad=3); fig.savefig(sys.argv[1], dpi=130)
